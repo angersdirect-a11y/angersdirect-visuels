@@ -4054,5 +4054,17 @@
       "https://fr.euronews.com/video/2026/11/28/linfo-du-jour-28-novembre-2026-soir"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-28-ukraine-frappes-russes-10-morts",
+    "titre": "Ukraine : au moins 10 morts dans des frappes russes",
+    "portee": "international",
+    "detectee_le": "2026-11-28T20:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, bilan non officiel cumulé",
+    "sources": [
+      "https://www.wsls.com/news/world/2026/11/28/at-least-9-reported-killed-across-ukraine-as-russia-downs-near-record-number-of-drones/"
+    ],
+    "plannerUrls": []
   }
 ]
