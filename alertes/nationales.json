@@ -4004,5 +4004,55 @@
       "https://www.franceinfo.fr/sports/la-star-du-catch-bronson-reed-decede-a-38-ans_8304387.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-28-los-angeles-seisme-5-0",
+    "titre": "Séisme de magnitude 5,0 au large de Manhattan Beach, ressenti à Los Angeles",
+    "portee": "international",
+    "detectee_le": "2026-11-28T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime ni dégât structurel signalé, pas de risque de tsunami",
+    "sources": [
+      "https://www.cbsnews.com/losangeles/news/4-7-earthquake-manhattan-beach/",
+      "https://www.foxweather.com/weather-news/earthquakes-shake-los-angeles-no-tsunami-danger",
+      "https://cnn.com/2026/11/28/us/earthquake-california"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-28-albanie-tirana-manifestation",
+    "titre": "Albanie : heurts à Tirana lors d'une manifestation contre Edi Rama",
+    "portee": "international",
+    "detectee_le": "2026-11-28T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : manifestation dans une série en cours, aucun bilan",
+    "sources": [
+      "https://fr.euronews.com/video/2026/11/28/linfo-du-jour-28-novembre-2026-soir"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-28-yemen-cargo-pris-controle",
+    "titre": "Yémen : des hommes armés prennent le contrôle d'un cargo",
+    "portee": "international",
+    "detectee_le": "2026-11-28T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source : navire et équipage non identifiés",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-28-novembre-2026-18-h/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-28-crete-gavdos-migrants",
+    "titre": "Grèce : plus de 1 000 migrants arrivés en 24 heures en Crète et à Gavdos",
+    "portee": "international",
+    "detectee_le": "2026-11-28T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun bilan humain, faible impact pour le public français",
+    "sources": [
+      "https://fr.euronews.com/video/2026/11/28/linfo-du-jour-28-novembre-2026-soir"
+    ],
+    "plannerUrls": []
   }
 ]
