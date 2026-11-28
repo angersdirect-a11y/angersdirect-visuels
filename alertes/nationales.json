@@ -4078,5 +4078,18 @@
       "https://news24online.com/india/breaking-news-live-updates-november-28-pm-modi-cm-yogi-rahul-gandhi-up-polls-2027-congress-bjp-special-parliament-session-delimitation-bill-donald-trump-tarrif-elon-musk-nvidia-jensen-huag-alice-huang/957597"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-28-los-angeles-second-seisme",
+    "titre": "Second séisme ressenti à Los Angeles dans la même journée",
+    "portee": "international",
+    "detectee_le": "2026-11-28T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : réplique après le séisme de magnitude 5,0 déjà écarté à 19h25, aucune victime ni dégât signalé",
+    "sources": [
+      "https://weather.com/2026/11/28/news/weather/earthquake-in-los-angeles-shakes-the-city",
+      "https://www.yahoo.com/news/second-earthquake-jolts-los-angeles-144622183.html"
+    ],
+    "plannerUrls": []
   }
 ]
