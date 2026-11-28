@@ -4066,5 +4066,17 @@
       "https://www.wsls.com/news/world/2026/11/28/at-least-9-reported-killed-across-ukraine-as-russia-downs-near-record-number-of-drones/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-28-ormuz-mine-teheran",
+    "titre": "Ormuz : Téhéran fait état d'une attaque à la mine, frappe américaine sur un navire en mer d'Oman",
+    "portee": "international",
+    "detectee_le": "2026-11-28T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : suite d'une guerre en cours, aucun bilan, déjà écarté à 7h25 pour le blocus",
+    "sources": [
+      "https://news24online.com/india/breaking-news-live-updates-november-28-pm-modi-cm-yogi-rahul-gandhi-up-polls-2027-congress-bjp-special-parliament-session-delimitation-bill-donald-trump-tarrif-elon-musk-nvidia-jensen-huag-alice-huang/957597"
+    ],
+    "plannerUrls": []
   }
 ]
