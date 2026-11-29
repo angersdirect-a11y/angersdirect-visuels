@@ -4260,5 +4260,29 @@
       "https://abcnews.com/Business/wireStory/gunmen-kill-11-ambush-vehicles-carrying-coal-miners-138512656"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-irak-condamnations-francais-ei",
+    "titre": "Irak : neuf Français condamnés pour appartenance à l'État islamique",
+    "portee": "international",
+    "detectee_le": "2026-11-29T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : suite d'une série de procès en cours depuis octobre",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-29-novembre-2026-18-h/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-suisse-votations",
+    "titre": "Suisse : rejet de la hausse de TVA pour financer la 13e rente AVS",
+    "portee": "international",
+    "detectee_le": "2026-11-29T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : votation sans impact pour le public français",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-29-novembre-2026-18-h/"
+    ],
+    "plannerUrls": []
   }
 ]
