@@ -4224,5 +4224,17 @@
       "https://france3-regions.franceinfo.fr/normandie/seine-maritime/rouen/deux-morts-et-une-blessee-dans-un-incendie-d-appartement-a-grand-quevilly-3457103.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-georgie-manifestation-europe",
+    "titre": "Géorgie : des dizaines de milliers de manifestants pour un retour sur la voie européenne",
+    "portee": "international",
+    "detectee_le": "2026-11-29T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : manifestation sans bilan, faible impact pour le public français",
+    "sources": [
+      "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-midday"
+    ],
+    "plannerUrls": []
   }
 ]
