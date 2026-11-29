@@ -4296,5 +4296,17 @@
       "https://mistertravel.news/2026/11/29/semaine-du-30-novembre-au-6-decembre-greve-le-1er-en-france-litalie-en-greve-le-4/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-espagne-legislatives-resultats",
+    "titre": "Espagne : résultats des élections générales",
+    "portee": "international",
+    "detectee_le": "2026-11-29T20:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : élection législative à l'étranger, hors critères (pas de chef d'État renversé), résultats officiels non disponibles à 20h25",
+    "sources": [
+      "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour"
+    ],
+    "plannerUrls": []
   }
 ]
