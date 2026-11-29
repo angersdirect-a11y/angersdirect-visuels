@@ -1,0 +1,24 @@
+{
+ "rubrique": "SPORT",
+ "chiffre": "24 H",
+ "titre": "Défi24h pour le Téléthon à Angers",
+ "paragraphes": [
+  {
+   "label": "QUAND",
+   "texte": "Du vendredi 4 décembre 16h au samedi 5 décembre 16h, de jour comme de nuit."
+  },
+  {
+   "label": "OÙ",
+   "texte": "Étang Saint-Nicolas, départ de l'esplanade Saint-Jacques. Trois parcours, dont un accessible aux personnes à mobilité réduite."
+  },
+  {
+   "label": "COMMENT",
+   "texte": "Marche ou course dès 1 km, inscription sur defi24h.fr. Participation à distance possible."
+  },
+  {
+   "label": "EN 2025",
+   "texte": "Près de 5 000 participants et plus de 60 000 km parcourus."
+  }
+ ],
+ "page": ""
+}
