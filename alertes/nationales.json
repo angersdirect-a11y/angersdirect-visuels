@@ -4346,5 +4346,17 @@
       "https://www.news4jax.com/news/world/2026/11/29/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-turquie-drone-rize",
+    "titre": "Turquie : un drone présenté comme ukrainien s'écrase à Cayeli (Rize), sans blessé",
+    "portee": "international",
+    "detectee_le": "2026-11-29T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : aucun blessé, dégâts matériels limités",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/apparent-ukrainian-drone-crashes-turkey-191124913.html"
+    ],
+    "plannerUrls": []
   }
 ]
