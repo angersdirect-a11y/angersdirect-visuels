@@ -4284,5 +4284,17 @@
       "https://libnanews.com/lessentiel-en-5-minutes-29-novembre-2026-18-h/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-greve-interprofessionnelle-annonce",
+    "titre": "Grève annoncée le 1er décembre (trains, avions, écoles)",
+    "portee": "france",
+    "detectee_le": "2026-11-29T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : mouvement annoncé pour mardi, pas d'événement de dernière minute ni de paralysie en cours",
+    "sources": [
+      "https://mistertravel.news/2026/11/29/semaine-du-30-novembre-au-6-decembre-greve-le-1er-en-france-litalie-en-greve-le-4/"
+    ],
+    "plannerUrls": []
   }
 ]
