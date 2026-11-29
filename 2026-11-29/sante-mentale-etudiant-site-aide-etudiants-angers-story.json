@@ -1,0 +1,29 @@
+{
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Santé mentale des étudiants : un site pour s'orienter",
+ "points": [
+  {
+   "chiffre": "7",
+   "texte": "Situations, du stress à la solitude"
+  },
+  {
+   "chiffre": "1 quiz",
+   "texte": "Pour trouver l'aide adaptée selon l'urgence"
+  },
+  {
+   "chiffre": "Proches",
+   "texte": "Un espace pour aider un étudiant qui va mal"
+  },
+  {
+   "chiffre": "3114",
+   "texte": "Numéro national de prévention du suicide, 24h/24"
+  }
+ ],
+ "photo": "outils/sel/sante-mentale-etudiant-site-aide-etudiants-angers.jpg",
+ "credit": "",
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ },
+ "logo": "bas"
+}

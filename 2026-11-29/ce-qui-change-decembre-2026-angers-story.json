@@ -1,0 +1,28 @@
+{
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Ce qui change en décembre à Angers",
+ "points": [
+  {
+   "chiffre": "1er déc.",
+   "texte": "Smic revalorisé, gaz en hausse de 5,8 %"
+  },
+  {
+   "chiffre": "10 déc.",
+   "texte": "Dernier jour pour modifier l'avance de crédits d'impôt"
+  },
+  {
+   "chiffre": "17 déc.",
+   "texte": "Ouverture de Parcoursup"
+  },
+  {
+   "chiffre": "19 déc.",
+   "texte": "Début des vacances de Noël"
+  }
+ ],
+ "photo": "outils/sel/ce-qui-change-decembre-2026-angers.jpg",
+ "credit": "",
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
