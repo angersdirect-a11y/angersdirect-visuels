@@ -4322,5 +4322,29 @@
       "https://www.espn.com/rugby/story/_/id/50592622/france-south-africa-rugby-nations-championship-final"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "bangladesh-heurts-politiques-2026-11-29",
+    "titre": "Bangladesh : deux morts dans des heurts sur fond de tensions politiques",
+    "portee": "international",
+    "detectee_le": "2026-11-29T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : heurts à l'étranger, faible impact pour le public français",
+    "sources": [
+      "https://www.bloomberg.com/news/articles/2026-11-29/two-killed-in-bangladesh-clashes-as-political-tension-escalates"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "ukraine-russie-frappes-2026-11-29-soir",
+    "titre": "Ukraine et Russie : au moins 4 morts dans des attaques, Moscou dit avoir abattu plus de 1 000 drones",
+    "portee": "international",
+    "detectee_le": "2026-11-29T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, bilan non officiel",
+    "sources": [
+      "https://www.news4jax.com/news/world/2026/11/29/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/"
+    ],
+    "plannerUrls": []
   }
 ]
