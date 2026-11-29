@@ -4176,5 +4176,41 @@
       "https://api.finexus.net/api/news/events/6a0ba364-7184-4ac0-ba74-7db882948dbb/html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-namur-incendie-hotel-de-ville",
+    "titre": "Belgique : incendie à l'hôtel de ville de Namur, un pompier blessé",
+    "portee": "international",
+    "detectee_le": "2026-11-29T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : un blessé léger, faible impact pour le public français",
+    "sources": [
+      "https://libnanews.com/namur-lhotel-de-ville-endommage-par-un-incendie-les-guichets-a-reorganiser/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-espagne-legislatives-vote",
+    "titre": "Espagne : élections législatives ce dimanche",
+    "portee": "international",
+    "detectee_le": "2026-11-29T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : scrutin en cours, aucun résultat officiel avant ce soir",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-29-novembre-2026-12-h/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-krementchouk-frappe-drone",
+    "titre": "Krementchouk : une femme tuée et six blessés par une frappe de drone russe",
+    "portee": "international",
+    "detectee_le": "2026-11-29T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : suite d'une guerre en cours",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-29-novembre-2026-12-h/"
+    ],
+    "plannerUrls": []
   }
 ]
