@@ -4152,5 +4152,29 @@
       "https://libnanews.com/lessentiel-en-5-minutes-29-novembre-2026-minuit/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-pakistan-troupes-arabie-saoudite",
+    "titre": "Le Pakistan annonce l'envoi de troupes en Arabie saoudite face aux attaques houthies",
+    "portee": "international",
+    "detectee_le": "2026-11-29T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : déploiement annoncé sans effectifs ni date, suite d'une guerre en cours",
+    "sources": [
+      "https://ksat.com/news/2026/11/29/pakistan-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-zaporijjia-frappe-1-mort",
+    "titre": "Zaporijjia : un mort et deux blessés dans des bombardements russes",
+    "portee": "international",
+    "detectee_le": "2026-11-29T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : suite d'une guerre en cours",
+    "sources": [
+      "https://api.finexus.net/api/news/events/6a0ba364-7184-4ac0-ba74-7db882948dbb/html"
+    ],
+    "plannerUrls": []
   }
 ]
