@@ -4236,5 +4236,29 @@
       "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-midday"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-birmanie-frappes-moe-bye-mrauk-u",
+    "titre": "Birmanie : une cinquantaine de morts dans des frappes aériennes à Moe Bye et Mrauk-U",
+    "portee": "international",
+    "detectee_le": "2026-11-29T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source : bilan non officiel (témoins, associations locales), chiffres divergents",
+    "sources": [
+      "https://actu.orange.fr/monde/birmanie-une-cinquantaine-de-morts-apres-des-frappes-aeriennes-CNT000002u6RV0.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-pakistan-kohlu-embuscade-mineurs",
+    "titre": "Pakistan : 11 mineurs tués dans une embuscade dans le district de Kohlu (Baloutchistan)",
+    "portee": "international",
+    "detectee_le": "2026-11-29T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : attaque à l'étranger dans un conflit en cours, faible impact pour le public français",
+    "sources": [
+      "https://abcnews.com/Business/wireStory/gunmen-kill-11-ambush-vehicles-carrying-coal-miners-138512656"
+    ],
+    "plannerUrls": []
   }
 ]
