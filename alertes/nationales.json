@@ -4128,5 +4128,29 @@
       "https://kiosknews.app/article/23083fe927cfe1d4"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-odessa-frappe-immeuble-1-morte",
+    "titre": "Odessa : une femme tuée par une frappe russe sur un immeuble",
+    "portee": "international",
+    "detectee_le": "2026-11-29T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : suite d'une guerre en cours",
+    "sources": [
+      "https://libnanews.com/ukraine-une-femme-tuee-apres-une-frappe-sur-un-immeuble-a-odessa/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-taiwan-referendum-nucleaire",
+    "titre": "Taïwan : le oui l'emporte au référendum sur le nucléaire",
+    "portee": "international",
+    "detectee_le": "2026-11-29T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français, résultat de samedi hors fenêtre",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-29-novembre-2026-minuit/"
+    ],
+    "plannerUrls": []
   }
 ]
