@@ -4091,5 +4091,42 @@
       "https://www.yahoo.com/news/second-earthquake-jolts-los-angeles-144622183.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-deces-mike-love-beach-boys",
+    "titre": "Décès de Mike Love, cofondateur des Beach Boys, à 85 ans",
+    "portee": "international",
+    "detectee_le": "2026-11-29T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : personnalité qui n'est pas de tout premier plan pour le public français",
+    "sources": [
+      "https://www.billboard.com/music/pop/mike-love-beach-boys-dead-1236358912/",
+      "https://www.hollywoodreporter.com/music/music-news/mike-love-dead-beach-boys-co-founder-85-1236764493/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-inde-jharkhand-accident-13-morts",
+    "titre": "Inde : 13 morts dans une collision sur la route Ranchi-Patna (Jharkhand)",
+    "portee": "international",
+    "detectee_le": "2026-11-29T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : accident de la route à l'étranger, une seule source, faible impact pour le public français",
+    "sources": [
+      "https://kiosknews.app/article/23083fe927cfe1d4"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-delhi-incendie-vishwas-nagar",
+    "titre": "Inde : incendie meurtrier à Vishwas Nagar, est de Delhi (4 morts)",
+    "portee": "international",
+    "detectee_le": "2026-11-29T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : fait divers à l'étranger",
+    "sources": [
+      "https://kiosknews.app/article/23083fe927cfe1d4"
+    ],
+    "plannerUrls": []
   }
 ]
