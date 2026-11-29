@@ -4212,5 +4212,17 @@
       "https://libnanews.com/lessentiel-en-5-minutes-29-novembre-2026-12-h/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-grand-quevilly-incendie",
+    "titre": "Seine-Maritime : deux morts dans un incendie d'appartement à Grand-Quevilly",
+    "portee": "france",
+    "detectee_le": "2026-11-29T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional, une seule source",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/normandie/seine-maritime/rouen/deux-morts-et-une-blessee-dans-un-incendie-d-appartement-a-grand-quevilly-3457103.html"
+    ],
+    "plannerUrls": []
   }
 ]
