@@ -1,0 +1,28 @@
+{
+ "rubrique": "VILLE",
+ "titre": "RD 763 : Liré-Ancenis fermée dans un sens",
+ "points": [
+  {
+   "chiffre": "4 jours",
+   "texte": "Du lundi 7 au jeudi 10 décembre, entre Liré et Le Fourneau"
+  },
+  {
+   "chiffre": "1 sens",
+   "texte": "Ancenis vers Liré fermé, Liré vers Ancenis ouvert"
+  },
+  {
+   "chiffre": "Détour",
+   "texte": "Déviation par Oudon et Champtoceaux"
+  },
+  {
+   "chiffre": "Cars",
+   "texte": "Scolaires et lignes régulières maintenus"
+  }
+ ],
+ "photo": "outils/sel/rd-763-lire-ancenis-fermeture-travaux-decembre-2026.jpg",
+ "credit": "",
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
