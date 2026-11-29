@@ -4308,5 +4308,19 @@
       "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-rugby-xv-france-championnat-nations",
+    "titre": "Rugby : le XV de France remporte le premier Championnat des nations (40-34 contre l'Afrique du Sud à Twickenham)",
+    "portee": "international",
+    "detectee_le": "2026-11-29T21:25:00+01:00",
+    "statut": "proposee",
+    "sources": [
+      "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/au-bout-du-suspense-le-xv-de-france-remporte-le-premier-championnat-des-nations-face-a-l-afrique-du-sud_8306001.html",
+      "https://www.skysports.com/rugby-union/news/13617577/nations-championship-france-40-34-south-africa-theo-attissogbe-try-in-final-play-beats-springboks-in-epic-final-at-allianz-stadium-twickenham",
+      "https://www.france24.com/en/live-news/20261129-france-edge-springboks-in-nations-championship-final-thriller-1",
+      "https://www.espn.com/rugby/story/_/id/50592622/france-south-africa-rugby-nations-championship-final"
+    ],
+    "plannerUrls": []
   }
 ]
