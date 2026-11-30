@@ -4669,5 +4669,42 @@
       "https://www.ouest-france.fr/societe/faits-divers/en-normandie-une-lyceenne-en-attaque-une-autre-avec-un-cutter-une-alerte-intrusion-declenchee-dans-letablissement-13fab7b2-ecca-11f1-bb2d-c71dc7920c2a"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "estonie-fermeture-frontiere-russie-2026-11-30",
+    "titre": "Estonie : fermeture des postes-frontières routiers avec la Russie après un sabotage présumé",
+    "portee": "international",
+    "detectee_le": "2026-11-30T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur (pas de breaking news pour le grand public français, annoncé dans la journée)",
+    "sources": [
+      "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-",
+      "https://www.france24.com/en/live-news/20261130-estonia-set-to-close-border-with-russia-amid-mounting-tensions"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "bulgarie-neige-coupures-2026-11-30",
+    "titre": "Bulgarie : fortes chutes de neige, transports paralysés et coupures de courant",
+    "portee": "international",
+    "detectee_le": "2026-11-30T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://fr.euronews.com/video/2026/11/30/linfo-du-jour-30-novembre-2026-soir"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "rima-hassan-condamnation-2026-11-30",
+    "titre": "Condamnation d'une eurodéputée pour apologie du terrorisme",
+    "portee": "france",
+    "detectee_le": "2026-11-30T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://fr.euronews.com/video/2026/11/30/linfo-du-jour-30-novembre-2026-soir"
+    ],
+    "plannerUrls": []
   }
 ]
