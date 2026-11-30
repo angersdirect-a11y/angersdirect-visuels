@@ -48,6 +48,12 @@ METEO = "☁️&nbsp; 9&nbsp;°C à Angers · nuageux, max 13&nbsp;°C"
 DATE_TXT, EDITION = "Samedi 21 novembre 2026", "Édition n°&nbsp;1"
 PREHEADER = "Eclim reprise par ses salariés, les Ducs en série, Soleils d’Hiver arrive : l’essentiel de la semaine."
 
+# Contenu propre à une édition : {DATE}/contenu.py remplace les valeurs ci-dessus.
+import os
+_c = os.path.join(os.path.dirname(os.path.abspath(__file__)), DATE, "contenu.py")
+if os.path.exists(_c):
+    exec(open(_c, encoding="utf-8").read())
+
 # ---------- Blocs ----------
 une = f"""{entete(etiquette("À LA UNE",BLEU,degrade=("#1665D8",BLEU),angle=110))}<div style="height:18px;line-height:18px;font-size:0">&nbsp;</div>
 <a href="{UNE['url']}"><img src="{RAW}{UNE['img']}" width="512" alt="" style="display:block;width:100%;max-width:512px;height:auto;border:0"></a>
