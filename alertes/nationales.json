@@ -4551,5 +4551,27 @@
       "https://fr.euronews.com/video/2026/11/30/linfo-du-jour-30-novembre-2026-mi-journee"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-sarkozy-appel-financement-libyen",
+    "titre": "Nicolas Sarkozy condamné en appel dans l'affaire du financement libyen",
+    "portee": "france",
+    "detectee_le": "2026-11-30T16:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "déjà publié : publication programmée à la main dans Metricool à 16h05",
+    "sources": [],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-seisme-mexique-6-8",
+    "titre": "Séisme de magnitude 6,8 dans le sud du Mexique",
+    "portee": "international",
+    "detectee_le": "2026-11-30T16:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun dégât ni victime signalé",
+    "sources": [
+      "https://www.ouest-france.fr/monde/mexique/un-seisme-de-magnitude-6-8-frappe-le-sud-du-mexique-aucun-degat-na-ete-signale-dans-limmediat-93d8b5b8-ecc7-11f1-8e4e-f44a9b15a834"
+    ],
+    "plannerUrls": []
   }
 ]
