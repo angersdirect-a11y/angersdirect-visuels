@@ -20,6 +20,15 @@
   - `echange-logements-illustration.jpg` : illustration originale générée par `outils/illus_2026_11_30.py` (immeubles, clé, flèches d'échange), libre de droits, pour le logement social et les échanges de logements
   - `bande-dessinee-planches-illustration.jpg` : illustration originale générée par `outils/illus_2026_11_30.py` (planche de BD, bulles vides, livres, crayon), libre de droits, pour la bande dessinée
 
+## Stories avec lien vers un article : publication manuelle + alerte mail (règle de Valentin, 30 novembre 2026)
+
+**Cette règle prime sur toute consigne contraire d'une tâche** (y compris un « autoPublish TRUE » écrit pour les stories dans le texte d'une tâche).
+Toute story Instagram ou Facebook qui accompagne un article d'angersdirect.fr se programme en **publication manuelle** (`autoPublish: false`), pour que Valentin ajoute à chaque fois le sticker « Lien » vers l'article :
+- une seule publication Metricool avec les deux providers (instagramData type « STORY », facebookData type « STORY »), sans texte, `autoPublish: false`, `isAiGenerated: false` ;
+- le `mediaAltText` de la story contient toujours, à la fin, « Lien : https://angersdirect.fr/<rubrique>/<slug> » (c'est ce qui permet d'envoyer l'alerte) ;
+- l'alerte mail est envoyée à redaction@angersdirect.fr par la tâche « Stories à lien : alerte mail » (toutes les heures, de 6h50 à 22h50), avec le visuel de la story, l'heure et le lien à copier. Elle repasse aussi en manuel toute story liée à un article restée en publication automatique.
+Les stories sans article (météo, alertes, scores, carrousel du week-end sans article) restent en publication automatique.
+
 ## Une des matchs importants : modèle « UNE CHOC » (règle de Valentin, 27 novembre 2026)
 
 Le jour d'un match important, l'article d'avant-match passe en une toute la journée, avec comme photo de couverture le visuel « UNE CHOC » (validé sur Angers SCO - RC Lens, `2026-11-28/sco-lens-eclair.png`). Toujours ce même modèle, ne pas en inventer un autre :
@@ -93,11 +102,11 @@ Tout article publié sur angersdirect.fr a toujours : un post Facebook avec visu
 
 ## Chaque article : un visuel Instagram + une story (règle de Valentin, 20 novembre 2026)
 
-Tout article d'angersdirect.fr (y compris l'article du carrousel week-end) a toujours son visuel Instagram 1080x1350 (`visuel.py`, type `article` ou `sombre`, avec photo) et sa story 1080x1920 (`story_points.py`, même photo). Le post Instagram part en publication manuelle (voir la règle du 20 novembre ci-dessous), la story en publication automatique 5 minutes après. Exemple : `2026-11-20/week-end/article-instagram.json` et `article-story.json`.
+Tout article d'angersdirect.fr (y compris l'article du carrousel week-end) a toujours son visuel Instagram 1080x1350 (`visuel.py`, type `article` ou `sombre`, avec photo) et sa story 1080x1920 (`story_points.py`, même photo). Le post Instagram part en publication manuelle (voir la règle du 20 novembre ci-dessous), la story aussi, 5 minutes après (règle du 30 novembre : sticker « Lien » ajouté à la main). Exemple : `2026-11-20/week-end/article-instagram.json` et `article-story.json`.
 
 ## Posts Instagram des articles : publication manuelle (règle de Valentin, 20 novembre 2026)
 
-Tout post Instagram (fil) qui annonce un article d'angersdirect.fr se programme avec `autoPublish: false` dans Metricool : à l'heure prévue, Valentin reçoit une notification de l'appli Metricool sur son téléphone, ajoute le lien de l'article puis publie lui-même. Le lien complet de l'article est préparé à l'avance dans la légende, à la place de « Tous les détails sur angersdirect.fr » : « 👉 L'article : https://angersdirect.fr/<rubrique>/<slug> », pour qu'il n'ait qu'à le copier. Facebook, X, LinkedIn et les stories restent en publication automatique (sauf les scores, toujours en validation).
+Tout post Instagram (fil) qui annonce un article d'angersdirect.fr se programme avec `autoPublish: false` dans Metricool : à l'heure prévue, Valentin reçoit une notification de l'appli Metricool sur son téléphone, ajoute le lien de l'article puis publie lui-même. Le lien complet de l'article est préparé à l'avance dans la légende, à la place de « Tous les détails sur angersdirect.fr » : « 👉 L'article : https://angersdirect.fr/<rubrique>/<slug> », pour qu'il n'ait qu'à le copier. Facebook, X et LinkedIn restent en publication automatique (sauf les scores, toujours en validation). Les stories liées à un article partent en publication manuelle (règle du 30 novembre ci-dessus).
 
 ## Jamais « lien en bio »
 
