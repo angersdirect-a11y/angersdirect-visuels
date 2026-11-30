@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/ducs-angers-amiens-ligue-magnus-1er-decembre.jpg",
+ "credit": "",
+ "rubrique": "SPORT",
+ "titre": "Ducs - Amiens, le retour à l'IceParc",
+ "points": [
+  {
+   "chiffre": "20H30",
+   "texte": "Mardi 1er décembre, 20e journée de Ligue Magnus."
+  },
+  {
+   "chiffre": "8-2",
+   "texte": "Le score du 24 novembre, en Coupe de France."
+  },
+  {
+   "chiffre": "32 PTS",
+   "texte": "Pour les Ducs après 20 matchs."
+  },
+  {
+   "chiffre": "3-4",
+   "texte": "Défaite aux tirs au but contre Cergy vendredi."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}

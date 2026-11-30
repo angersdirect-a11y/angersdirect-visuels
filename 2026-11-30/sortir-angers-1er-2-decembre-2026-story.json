@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/sortir-angers-1er-2-decembre-2026.jpg",
+ "credit": "©AngersDirect",
+ "rubrique": "CULTURE",
+ "titre": "Sortir à Angers mardi et mercredi",
+ "points": [
+  {
+   "chiffre": "MARDI",
+   "texte": "Quintette à cordes au Grand-Théâtre, 20h."
+  },
+  {
+   "chiffre": "19H",
+   "texte": "Mercredi, « Éclats » au musée Jean-Lurçat."
+  },
+  {
+   "chiffre": "20H30",
+   "texte": "Mercredi, slam et rap au Joker's Pub."
+  },
+  {
+   "chiffre": "11H-20H",
+   "texte": "Le marché de Noël, place du Ralliement."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
