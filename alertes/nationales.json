@@ -4515,5 +4515,41 @@
       "https://fr.euronews.com/video/2026/11/30/linfo-du-jour-30-novembre-2026-mi-journee"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-espagne-sanchez-quitte-direction-psoe",
+    "titre": "Espagne : Pedro Sánchez quitte la direction du PSOE après les législatives",
+    "portee": "international",
+    "detectee_le": "2026-11-30T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : politique étrangère, pas de chute de chef d'État ni de gouvernement",
+    "sources": [
+      "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-midday"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-chili-athletes-francais-geoglyphe",
+    "titre": "Chili : 14 athlètes français arrêtés pour des dégâts présumés sur un géoglyphe",
+    "portee": "international",
+    "detectee_le": "2026-11-30T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source",
+    "sources": [
+      "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-midday"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-albanie-manifestation-premier-ministre",
+    "titre": "Albanie : manifestation pour la démission du Premier ministre",
+    "portee": "international",
+    "detectee_le": "2026-11-30T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : faible impact pour le public français",
+    "sources": [
+      "https://fr.euronews.com/video/2026/11/30/linfo-du-jour-30-novembre-2026-mi-journee"
+    ],
+    "plannerUrls": []
   }
 ]
