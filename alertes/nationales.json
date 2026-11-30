@@ -4621,5 +4621,41 @@
       "https://havanatimes.org/news/international-news-briefs-for-monday-november-30-2026/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-bronson-reed-deces",
+    "titre": "Décès annoncé du catcheur australien Bronson Reed (WWE)",
+    "portee": "international",
+    "detectee_le": "2026-11-30T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source : information non confirmée par la famille ou une source officielle, personnalité pas de tout premier plan",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-30-novembre-2026-18-h/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-panne-free-yvelines",
+    "titre": "Panne de l'opérateur Free dans les Yvelines",
+    "portee": "france",
+    "detectee_le": "2026-11-30T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : panne locale, pas de paralysie nationale",
+    "sources": [
+      "https://ouest-france.fr/high-tech/internet/panne-de-loperateur-free-dans-les-yvelines-des-milliers-de-foyers-prives-de-telephone-de-television-et-dinternet-db242ff6-eb69-11f1-bb2d-c71dc7920c2a"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-jour-rouge-tempo",
+    "titre": "Jour rouge Tempo EDF ce lundi",
+    "portee": "france",
+    "detectee_le": "2026-11-30T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : tarif d'électricité, pas d'événement de dernière minute",
+    "sources": [
+      "https://selectra.info/energie/actualites/marche/jour-rouge-tempo-2026-lundi-30-novembre"
+    ],
+    "plannerUrls": []
   }
 ]
