@@ -4430,5 +4430,66 @@
       "https://www.titrespresse.com/31050782603/chelles-paris-ile"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-29-birmanie-bus-lyceens-ravin",
+    "titre": "Birmanie : au moins 24 morts dans la chute d'un bus de lycéens dans un ravin près de Mandalay",
+    "portee": "international",
+    "detectee_le": "2026-11-30T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : accident à l'étranger survenu dimanche soir, hors fenêtre de 3 heures",
+    "sources": [
+      "https://www.dhnet.be/actu/monde/2026/11/30/terrible-accident-en-birmanie-24-morts-apres-la-chute-dun-bus-transportant-des-lyceens-S3JV6RE4LZEBNFPMS4OZF3XYHM/",
+      "https://democrata.es/fr/international/au-moins-24-morts-dont-16-eleves-apres-la-chute-d-un-autobus-scolaire-dans-un-ravin-au-myanmar"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-cpi-proces-duterte",
+    "titre": "CPI : ouverture du procès de l'ex-président philippin Rodrigo Duterte",
+    "portee": "international",
+    "detectee_le": "2026-11-30T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : procès attendu, faible impact pour le public français",
+    "sources": [
+      "https://www.10things.news/p/10-things-global-news-30th-november"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-rdc-ebola-6000-morts",
+    "titre": "RDC : l'épidémie d'Ebola dépasse 6 000 morts",
+    "portee": "international",
+    "detectee_le": "2026-11-30T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : épidémie en cours, déjà suivie, pas de fait de dernière minute",
+    "sources": [
+      "https://fr.euronews.com/2026/11/30/plus-de-6-000-morts-debola-en-rdc-une-violence-accrue-freine-la-riposte"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-thiais-incendie-immeuble",
+    "titre": "Incendie mortel dans un immeuble à Thiais (Val-de-Marne)",
+    "portee": "france",
+    "detectee_le": "2026-11-30T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : fait divers régional",
+    "sources": [
+      "https://fr.headtopics.com/news/une-personne-perd-la-vie-dans-un-incendie-d-immeuble-90306009"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-irak-sept-djihadistes-francais",
+    "titre": "Irak : sept djihadistes français condamnés à la perpétuité",
+    "portee": "international",
+    "detectee_le": "2026-11-30T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une série de procès déjà écartée le 29/11",
+    "sources": [
+      "https://www.euronews.com/2026/11/30/iraq-hands-life-terms-to-seven-more-french-nationals-over-islamic-state-membership"
+    ],
+    "plannerUrls": []
   }
 ]
