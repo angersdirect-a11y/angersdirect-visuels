@@ -4573,5 +4573,53 @@
       "https://www.ouest-france.fr/monde/mexique/un-seisme-de-magnitude-6-8-frappe-le-sud-du-mexique-aucun-degat-na-ete-signale-dans-limmediat-93d8b5b8-ecc7-11f1-8e4e-f44a9b15a834"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-bruay-ulm-crash",
+    "titre": "Crash d'ULM près de Bruay-la-Buissière, le pilote décédé",
+    "portee": "france",
+    "detectee_le": "2026-11-30T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/hauts-de-france/pas-calais/bethune/accident-d-ulm-le-pilote-est-decede-dans-le-crash-a-proximite-de-bruay-la-buissiere-3458390.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-liban-arrestation-bassam-al-hassan",
+    "titre": "Liban : interpellation de l'ex-général syrien Bassam al-Hassan sur mandat français",
+    "portee": "international",
+    "detectee_le": "2026-11-30T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : arrestation remontant à la semaine dernière",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-30-novembre-2026-18-h"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-sud-liban-tirs-israeliens",
+    "titre": "Tirs d'artillerie et drone israéliens au Sud-Liban",
+    "portee": "international",
+    "detectee_le": "2026-11-30T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-30-novembre-2026-18-h"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-usa-droits-douane-14-partenaires",
+    "titre": "États-Unis : nouveaux droits de douane prévus sur 14 partenaires",
+    "portee": "international",
+    "detectee_le": "2026-11-30T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : mesure prévue fin janvier, pas de fait de dernière minute",
+    "sources": [
+      "https://havanatimes.org/news/international-news-briefs-for-monday-november-30-2026/"
+    ],
+    "plannerUrls": []
   }
 ]
