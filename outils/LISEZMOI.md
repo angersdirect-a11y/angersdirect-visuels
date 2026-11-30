@@ -17,6 +17,9 @@
   - `tennis-court-dur-illustration.jpg` : illustration originale (court de tennis bleu en salle, balle, projecteurs), libre de droits, pour le tennis en salle
   - `ballon-basket.jpg` : illustration originale générée par `outils/ballon.py` (aucun droit tiers), pour le basket quand aucune photo libre n'est disponible
 
+  - `echange-logements-illustration.jpg` : illustration originale générée par `outils/illus_2026_11_30.py` (immeubles, clé, flèches d'échange), libre de droits, pour le logement social et les échanges de logements
+  - `bande-dessinee-planches-illustration.jpg` : illustration originale générée par `outils/illus_2026_11_30.py` (planche de BD, bulles vides, livres, crayon), libre de droits, pour la bande dessinée
+
 ## Une des matchs importants : modèle « UNE CHOC » (règle de Valentin, 27 novembre 2026)
 
 Le jour d'un match important, l'article d'avant-match passe en une toute la journée, avec comme photo de couverture le visuel « UNE CHOC » (validé sur Angers SCO - RC Lens, `2026-11-28/sco-lens-eclair.png`). Toujours ce même modèle, ne pas en inventer un autre :

@@ -61,5 +61,15 @@
   "license": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_1_-_Otter,_Owl,_and_Wildlife_Park.jpg",
   "title": "File:Sus scrofa 1 - Otter, Owl, and Wildlife Park.jpg"
+ },
+ "echange-logements-illustration": {
+  "source": "illustration originale (SVG dessiné par la rédaction, outils/illus_2026_11_30.py, outils/photos/echange-logements-illustration.jpg)",
+  "licence": "aucun droit tiers",
+  "usage": "2026-11-30/conseil-echange-logements-hlm"
+ },
+ "bande-dessinee-planches-illustration": {
+  "source": "illustration originale (SVG dessiné par la rédaction, outils/illus_2026_11_30.py, outils/photos/bande-dessinee-planches-illustration.jpg)",
+  "licence": "aucun droit tiers",
+  "usage": "2026-11-30/angers-bd-2026"
  }
 }
