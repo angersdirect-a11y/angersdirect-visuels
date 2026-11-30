@@ -24,7 +24,7 @@ SPORT = dict(sport="Football · Ligue 1", club="Angers SCO", logo="logo-angers-s
     p_ext=("Angers SCO","logo-angers-sco.png"),
     article=dict(url=SITE+"/sport/angers-sco-rc-lens-2-5-ligue-1-12e-journee",
         titre="Angers SCO - RC Lens (2-5) : Abdallah Sima marque cinq fois et fait tomber le SCO à Raymond-Kopa",
-        texte="Le doublé d’Amine El Ouazzani n’a pas suffi samedi au stade Raymond-Kopa : l’attaquant lensois a signé un quintuplé lors de la 12e journée de Ligue 1."))
+        texte="Le doublé d’Amine El Ouazzani n’a pas suffi le samedi 28 novembre au stade Raymond-Kopa : l’attaquant lensois a signé un quintuplé lors de la 12e journée de Ligue 1."))
 SORTIR = [("4","DÉC.","sortir-telethon.jpg","Téléthon : le Défi 24h","Étang Saint-Nicolas · 4 et 5 déc.",
            SITE+"/ville/telethon-angers-defi-24h-etang-saint-nicolas"),
           ("25","NOV.","sortir-village-noel.jpg","Village Santa Claus au Jardin du Mail","Grande roue et chalets · jusqu’au 3 janvier",
