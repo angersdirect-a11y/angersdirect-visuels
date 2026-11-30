@@ -1,0 +1,8 @@
+{"duree_scene": 3.2, "musique": true, "graine": 11,
+ "scenes": [
+  {"type": "photo", "photo": "outils/photos/sarkozy-conference.jpg", "cadrage": "48% 50%", "titre": "Sarkozy : [5 ans ferme] en appel", "sous_titre": "La cour d'appel de Paris a rendu sa décision ce lundi."},
+  {"type": "texte", "rubrique": "ACTU", "chiffre": "5 ans", "titre": "De prison ferme", "lignes": ["Pour association de malfaiteurs.", "La même peine qu'en 2025."]},
+  {"type": "photo", "photo": "outils/photos/sarkozy-conference.jpg", "cadrage": "40% 50%", "rubrique": "ACTU", "titre": "Pas de [mandat de dépôt]", "sous_titre": "Il ne retourne pas en prison immédiatement."},
+  {"type": "texte", "rubrique": "ACTU", "chiffre": "100 000 €", "titre": "D'amende confirmée", "lignes": ["Et cinq ans d'inéligibilité.", "Le parquet général demandait 7 ans."]},
+  {"type": "photo", "photo": "outils/photos/sarkozy-conference.jpg", "cadrage": "56% 50%", "rubrique": "ACTU", "titre": "Financement libyen de [2007]", "sous_titre": "Il peut encore se pourvoir en cassation."}
+ ]}
