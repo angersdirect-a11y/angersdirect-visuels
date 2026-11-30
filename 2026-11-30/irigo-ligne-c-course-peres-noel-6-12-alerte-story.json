@@ -1,0 +1,7 @@
+{"modele": "trafic", "format": "story", "tag": "TRAM · IRIGO",
+ "titre": "Course des Pères Noël : la ligne C de tram modifiée dimanche 6 décembre",
+ "blocs": [
+  {"label": "QUAND", "texte": "Dimanche 6 décembre, de 15h15 à 17h"},
+  {"label": "ARRÊT FERMÉ", "texte": "Les stations Ralliement ne sont pas desservies"},
+  {"label": "À LA PLACE", "texte": "Montez ou descendez à Molière ou à Foch Maison Bleue"}
+ ]}
