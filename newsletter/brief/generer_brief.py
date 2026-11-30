@@ -93,6 +93,11 @@ sport = f"""{entete(etiquette("SPORT",VERT[0],degrade=VERT,angle=110), lien_droi
 <div style="height:1px;background:#2C4060;margin:18px 0 0;line-height:1px;font-size:0">&nbsp;</div>
 {match("Prochain match · "+S['prochain'], S['p_dom'], "VS", S['p_ext'])}
 </td></tr></table></td></tr></table>"""
+if S.get('article'):
+    A = S['article']
+    sport += f"""<div style="height:20px"></div>
+<a href="{A['url']}" style="text-decoration:none"><div style="font-family:{FC};font-weight:600;font-size:21px;line-height:25px;color:{NUIT}">{A['titre']}</div></a>
+<div style="margin:8px 0 12px;font-family:{FT};font-size:15px;line-height:23px;color:#3A4656">{A['texte']}</div>{lien("Lire l’article",A['url'],"#16834A")}"""
 
 def carte_sortie(j, m, img, titre, lieu, url):
     return f'''<!--[if mso]><td width="250" valign="top"><![endif]--><div class="ad-rs" style="display:inline-block;width:100%;max-width:256px;vertical-align:top;text-align:left"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="padding:0 6px 12px">
