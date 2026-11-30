@@ -1,0 +1,28 @@
+{
+ "rubrique": "SPORT",
+ "titre": "Le XV de France sacré à Twickenham",
+ "points": [
+  {
+   "chiffre": "40-34",
+   "texte": "Victoire face à l'Afrique du Sud en finale"
+  },
+  {
+   "chiffre": "20-3",
+   "texte": "Le score à la pause"
+  },
+  {
+   "chiffre": "78e",
+   "texte": "Les Springboks passent devant (34-33)"
+  },
+  {
+   "chiffre": "Sirène",
+   "texte": "Théo Attissogbe marque l'essai du titre"
+  }
+ ],
+ "photo": "outils/photos/rugby-stade-de-france-nuit.jpg",
+ "credit": "",
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
