@@ -4657,5 +4657,17 @@
       "https://selectra.info/energie/actualites/marche/jour-rouge-tempo-2026-lundi-30-novembre"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-normandie-lyceenne-cutter",
+    "titre": "Normandie : une lycéenne en blesse une autre au cutter, alerte intrusion",
+    "portee": "france",
+    "detectee_le": "2026-11-30T20:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional",
+    "sources": [
+      "https://www.ouest-france.fr/societe/faits-divers/en-normandie-une-lyceenne-en-attaque-une-autre-avec-un-cutter-une-alerte-intrusion-declenchee-dans-letablissement-13fab7b2-ecca-11f1-bb2d-c71dc7920c2a"
+    ],
+    "plannerUrls": []
   }
 ]
