@@ -4491,5 +4491,29 @@
       "https://www.euronews.com/2026/11/30/iraq-hands-life-terms-to-seven-more-french-nationals-over-islamic-state-membership"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-cachemire-seisme-5-2",
+    "titre": "Séisme de magnitude 5,2 au Cachemire indien",
+    "portee": "international",
+    "detectee_le": "2026-11-30T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime ni dégât signalé",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/magnitude-5-2-earthquake-strikes-030513569.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-30-iran-effondrement-rial",
+    "titre": "Chute record du rial iranien",
+    "portee": "international",
+    "detectee_le": "2026-11-30T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact immédiat pour le public français",
+    "sources": [
+      "https://fr.euronews.com/video/2026/11/30/linfo-du-jour-30-novembre-2026-mi-journee"
+    ],
+    "plannerUrls": []
   }
 ]
