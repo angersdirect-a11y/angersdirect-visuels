@@ -1,0 +1,24 @@
+{
+ "photo": "/home/claude/angersdirect-visuels/outils/photos/eglise-saint-pierre-cherre.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Cherré : elle lègue toute sa fortune au village de son père",
+ "points": [
+  {
+   "chiffre": "101 ans",
+   "texte": "L'âge de Marie-Renée Arnoult à son décès, fin 2022"
+  },
+  {
+   "chiffre": "400 000",
+   "texte": "Euros environ, légués à la commune de Cherré"
+  },
+  {
+   "chiffre": "2 ans",
+   "texte": "Son âge quand son père, né au village, est mort"
+  }
+ ],
+ "encart": {
+  "label": "UNE SEULE CONDITION",
+  "texte": "Entretenir l'église du village"
+ }
+}
