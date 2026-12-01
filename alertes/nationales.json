@@ -4962,5 +4962,29 @@
       "https://fr.euronews.com/video/2026/12/01/linfo-du-jour-1er-decembre-2026-soir"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-accord-ecologistes-lfi-presidentielle",
+    "titre": "Présidentielle 2027 : accord entre les Écologistes et La France insoumise",
+    "portee": "france",
+    "detectee_le": "2026-12-01T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "campagne politique",
+    "sources": [
+      "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-chine-arme-spatiale-test",
+    "titre": "La Chine aurait testé une nouvelle arme spatiale en octobre",
+    "portee": "international",
+    "detectee_le": "2026-12-01T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source, trop mineur",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-01/exclusive-china-tested-new-space-weapon-in-orbit-in-october-sources-say"
+    ],
+    "plannerUrls": []
   }
 ]
