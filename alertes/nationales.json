@@ -4742,5 +4742,17 @@
       "https://www.10things.news/p/10-things-global-news-1st-december-21e"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-tokyo-femme-poussee-voies",
+    "titre": "Tokyo : une femme tuée après avoir été poussée sur les voies, un étudiant arrêté",
+    "portee": "international",
+    "detectee_le": "2026-12-01T08:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : fait divers à l'étranger",
+    "sources": [
+      "https://www.thestandard.com.hk/news/article/350073/Morning-Recap-December-1-2026"
+    ],
+    "plannerUrls": []
   }
 ]
