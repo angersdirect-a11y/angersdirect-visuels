@@ -4754,5 +4754,41 @@
       "https://www.thestandard.com.hk/news/article/350073/Morning-Recap-December-1-2026"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "ignoree-2026-12-01-sejong-ecole",
+    "titre": "Corée du Sud : attaque au couteau dans un collège de Sejong, un mort",
+    "portee": "international",
+    "detectee_le": "2026-12-01T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://news.sbs.co.kr/english/article.do?news_id=N1008871888"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "ignoree-2026-12-01-edimbourg-aeroport",
+    "titre": "Aéroport d'Édimbourg : vols suspendus après un incident sur un avion easyJet",
+    "portee": "international",
+    "detectee_le": "2026-12-01T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur / hors fenêtre 3h",
+    "sources": [
+      "https://dailydigest.com/archive/2026/12/01/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "ignoree-2026-12-01-afghanistan-ecole",
+    "titre": "Afghanistan : explosion dans une école",
+    "portee": "international",
+    "detectee_le": "2026-12-01T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source, bilan inconnu",
+    "sources": [
+      "https://news.theater-strategy.org/en/headlines/2026-12-01"
+    ],
+    "plannerUrls": []
   }
 ]
