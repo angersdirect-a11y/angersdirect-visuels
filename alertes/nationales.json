@@ -4865,5 +4865,41 @@
       "https://www.washingtonpost.com/world/2026/12/01/israel-un-lebanon-war-crimes-humanity/b9fa5c48-ed66-11f1-9a60-dca748881cec_story.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-deces-haloti-ngata",
+    "titre": "Décès de l'ancien joueur NFL Haloti Ngata",
+    "portee": "international",
+    "detectee_le": "2026-12-01T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : personnalité pas de tout premier plan pour le public français",
+    "sources": [
+      "https://sports.yahoo.com/nfl/articles/haloti-ngata-former-baltimore-ravens-083549204.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-deces-richard-drummie",
+    "titre": "Décès de Richard Drummie (groupe Go West)",
+    "portee": "international",
+    "detectee_le": "2026-12-01T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : personnalité pas de tout premier plan",
+    "sources": [
+      "https://www.wideopencountry.com/go-wests-richard-drummie-who-co-wrote-king-of-wishful-thinking-dies-at-67/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-deces-sho-sekihara",
+    "titre": "Décès du combattant MMA Sho Sekihara après un combat",
+    "portee": "international",
+    "detectee_le": "2026-12-01T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source",
+    "sources": [
+      "https://www.postwrestling.com/2026/12/01/mma-fighter-sho-sekihara-dies-at-35-following-head-injury-in-fight/"
+    ],
+    "plannerUrls": []
   }
 ]
