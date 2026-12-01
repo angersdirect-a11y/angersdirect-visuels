@@ -1,0 +1,24 @@
+{
+ "photo": "outils/photos/concert-scene-illustration.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Les adieux de Thiéfaine",
+ "points": [
+  {
+   "chiffre": "4 déc.",
+   "texte": "Vendredi, concert à 20h"
+  },
+  {
+   "chiffre": "Amphitéa",
+   "texte": "Au parc des expositions d'Angers"
+  },
+  {
+   "chiffre": "52 €",
+   "texte": "Le prix des premières places"
+  }
+ ],
+ "encart": {
+  "label": "BILLETS",
+  "texte": "Des places encore en vente ce mardi matin."
+ }
+}

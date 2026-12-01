@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/marche-noel-chalets-nuit.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Le marché de Noël verrois",
+ "points": [
+  {
+   "chiffre": "2 jours",
+   "texte": "Vendredi 4 décembre 17h30-21h, samedi 5 décembre 10h-18h30"
+  },
+  {
+   "chiffre": "18h30",
+   "texte": "Vendredi, défilé avec le Père Noël et une fanfare"
+  },
+  {
+   "chiffre": "18h45",
+   "texte": "Le sapin s'illumine place de la Mairie"
+  },
+  {
+   "chiffre": "Gratuit",
+   "texte": "Spectacles, ateliers et maison du Père Noël samedi"
+  }
+ ],
+ "encart": {
+  "label": "PRATIQUE",
+  "texte": "Place de la Mairie, Saint-Sylvain-d'Anjou. Stationnement interdit autour du 3 au 7 décembre."
+ }
+}
