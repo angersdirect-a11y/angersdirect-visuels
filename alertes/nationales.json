@@ -4841,5 +4841,17 @@
       "https://lequotidien.com/monde/2026/12/01/une-attaque-russe-en-ukraine-fait-six-morts-et-des-dizaines-de-blesses-IFMEHIT4KRH2LAIIMXP2Q4LEVA"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-trogneux-deces",
+    "titre": "Décès de Jean-Michel Trogneux, frère de Brigitte Macron",
+    "portee": "france",
+    "detectee_le": "2026-12-01T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : personnalité pas de tout premier plan, information d'ordre familial",
+    "sources": [
+      "https://fr.news.yahoo.com/sport/jean-michel-trogneux-fr%C3%A8re-brigitte-090030842.html"
+    ],
+    "plannerUrls": []
   }
 ]
