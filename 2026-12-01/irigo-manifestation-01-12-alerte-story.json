@@ -1,0 +1,28 @@
+{
+ "modele": "trafic",
+ "format": "story",
+ "tag": "TRAM · BUS · IRIGO",
+ "titre": "Manifestation : tram et bus perturbés aujourd'hui",
+ "blocs": [
+  {
+   "label": "QUAND",
+   "texte": "Aujourd'hui, dès 10h30"
+  },
+  {
+   "label": "OÙ",
+   "texte": "Centre-ville non desservi pendant la manifestation, réseau susceptible d'être interrompu"
+  },
+  {
+   "label": "TRAM",
+   "texte": "Lignes A, B et C : horaires adaptés"
+  },
+  {
+   "label": "BUS",
+   "texte": "Lignes 1 à 11 et E20 : horaires adaptés, la 12 circule normalement"
+  },
+  {
+   "label": "EXPRESS ET SUBURBAINS",
+   "texte": "Déviations à prévoir"
+  }
+ ]
+}
