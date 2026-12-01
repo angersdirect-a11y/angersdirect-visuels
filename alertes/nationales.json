@@ -4926,5 +4926,41 @@
       "https://france24.com/fr/moyen-orient/20261201-60-soldats-y%C3%A9m%C3%A9nites-tu%C3%A9s-dans-une-frappe-des-houthis-en-arabie-saoudite"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "kim-jong-un-pekin-2026-12-01",
+    "titre": "Kim Jong-un arrive à Pékin en train blindé avant des entretiens avec Xi Jinping",
+    "portee": "international",
+    "detectee_le": "2026-12-01T20:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : visite diplomatique, pas une breaking news pour le grand public",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/01/linfo-du-jour-1er-decembre-2026-soir"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "suede-kristersson-reelu-2026-12-01",
+    "titre": "Suède : Ulf Kristersson réélu Premier ministre par le Parlement",
+    "portee": "international",
+    "detectee_le": "2026-12-01T20:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour le public français",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/01/linfo-du-jour-1er-decembre-2026-soir"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "emilie-konig-condamnee-2026-12-01",
+    "titre": "Émilie König condamnée à 16 ans de prison",
+    "portee": "france",
+    "detectee_le": "2026-12-01T20:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : décision judiciaire, pas un événement de dernière minute majeur",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/01/linfo-du-jour-1er-decembre-2026-soir"
+    ],
+    "plannerUrls": []
   }
 ]
