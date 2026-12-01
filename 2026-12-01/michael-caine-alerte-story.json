@@ -1,0 +1,24 @@
+{
+ "modele": "info",
+ "tag": "INTERNATIONAL",
+ "titre": "Royaume-Uni : l'acteur Michael Caine est mort à 93 ans",
+ "blocs": [
+  {
+   "label": "QUOI",
+   "texte": "Le double oscarisé est mort mardi matin, chez lui, entouré de sa famille."
+  },
+  {
+   "label": "QUAND",
+   "texte": "Sa famille a annoncé son décès ce mardi 1er décembre."
+  },
+  {
+   "label": "SA CARRIÈRE",
+   "texte": "Des rôles cultes : Alfie, L'or se barre, Alfred dans la trilogie Batman."
+  },
+  {
+   "label": "SES OSCARS",
+   "texte": "Hannah et ses sœurs et L'Œuvre de Dieu, la part du Diable."
+  }
+ ],
+ "format": "story"
+}

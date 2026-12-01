@@ -4901,5 +4901,30 @@
       "https://www.postwrestling.com/2026/12/01/mma-fighter-sho-sekihara-dies-at-35-following-head-injury-in-fight/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-deces-michael-caine",
+    "titre": "Royaume-Uni : l'acteur Michael Caine est mort à 93 ans",
+    "portee": "international",
+    "detectee_le": "2026-12-01T19:25:00+01:00",
+    "statut": "proposee",
+    "sources": [
+      "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/",
+      "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93",
+      "https://www.franceinfo.fr/culture/cinema/l-acteur-britannique-oscarise-michael-caine-est-mort-a-l-age-de-93-ans_8309862.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-yemen-houthis-58-soldats",
+    "titre": "Yémen : au moins 58 soldats tués dans des attaques houthies",
+    "portee": "international",
+    "detectee_le": "2026-12-01T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'un conflit en cours, pas d'escalade majeure pour le public français",
+    "sources": [
+      "https://france24.com/fr/moyen-orient/20261201-60-soldats-y%C3%A9m%C3%A9nites-tu%C3%A9s-dans-une-frappe-des-houthis-en-arabie-saoudite"
+    ],
+    "plannerUrls": []
   }
 ]
