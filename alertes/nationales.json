@@ -4853,5 +4853,17 @@
       "https://fr.news.yahoo.com/sport/jean-michel-trogneux-fr%C3%A8re-brigitte-090030842.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-onu-liban-crimes",
+    "titre": "L'ONU évoque de possibles crimes contre l'humanité d'Israël au Liban",
+    "portee": "international",
+    "detectee_le": "2026-12-01T16:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://www.washingtonpost.com/world/2026/12/01/israel-un-lebanon-war-crimes-humanity/b9fa5c48-ed66-11f1-9a60-dca748881cec_story.html"
+    ],
+    "plannerUrls": []
   }
 ]
