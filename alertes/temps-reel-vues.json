@@ -1,0 +1,4 @@
+{
+ "description": "Alertes déjà traitées par l'agent « alertes en temps réel » (clé = identifiant stable de l'alerte : URL du communiqué, ou type+zone+date pour une vigilance). Ne jamais republier une alerte présente ici, sauf changement de niveau (ex. vigilance jaune -> orange).",
+ "vues": []
+}
