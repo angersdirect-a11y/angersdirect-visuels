@@ -4729,7 +4729,10 @@
     "sources": [
       "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html"
     ],
-    "plannerUrls": []
+    "plannerUrls": [],
+    "notes": [
+      "11h25 : SNCF et RATP annoncent pas d'impact sur les transports, toujours pas de paralysie nationale"
+    ]
   },
   {
     "id": "2026-12-01-russie-frappes-energie-ukraine",
@@ -4788,6 +4791,42 @@
     "raison": "une seule source, bilan inconnu",
     "sources": [
       "https://news.theater-strategy.org/en/headlines/2026-12-01"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-kiev-explosions",
+    "titre": "Explosions entendues à Kiev mardi matin",
+    "portee": "international",
+    "detectee_le": "2026-12-01T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : suite d'une guerre en cours, aucun bilan officiel",
+    "sources": [
+      "https://www.boursorama.com/actualite-economique/actualites/nouvelle-explosion-entendue-a-kyiv-1501ccf243280aca0ff75f7d00050a9e"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-seisme-5-0-los-angeles",
+    "titre": "Séisme de magnitude 5,0 au large de Los Angeles",
+    "portee": "international",
+    "detectee_le": "2026-12-01T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : aucune victime ni dégât signalé",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-1er-decembre-2026-12-h/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-petrolier-kairos-bulgarie",
+    "titre": "Pétrolier Kairos échoué près de Sozopol (Bulgarie)",
+    "portee": "international",
+    "detectee_le": "2026-12-01T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune fuite constatée, aucune victime",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-1er-decembre-2026-12-h/"
     ],
     "plannerUrls": []
   }
