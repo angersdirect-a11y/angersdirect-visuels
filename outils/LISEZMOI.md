@@ -19,6 +19,8 @@
 
   - `echange-logements-illustration.jpg` : illustration originale générée par `outils/illus_2026_11_30.py` (immeubles, clé, flèches d'échange), libre de droits, pour le logement social et les échanges de logements
   - `bande-dessinee-planches-illustration.jpg` : illustration originale générée par `outils/illus_2026_11_30.py` (planche de BD, bulles vides, livres, crayon), libre de droits, pour la bande dessinée
+  - `course-peres-noel-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_02.py` (rue la nuit, coureurs en Père Noël, arche d'arrivée), libre de droits, pour les courses déguisées de Noël
+  - `marche-noel-bougies-stand.jpg` : stand de bougies d'un marché de Noël, U.S. Air Force / Wikimedia Commons, domaine public
 
 ## Stories avec lien vers un article : publication manuelle + alerte mail (règle de Valentin, 30 novembre 2026)
 

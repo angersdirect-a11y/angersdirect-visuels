@@ -76,5 +76,18 @@
   "auteur": "Katrina_S",
   "licence": "Pixabay Content License",
   "url": "https://pixabay.com/fr/photos/jardin-denfants-%C3%A9cole-le-principal-2456159/"
+ },
+ "marche-noel-bougies-stand": {
+  "source": "wikimedia",
+  "author": "U.S. Air Force photo by Airman 1st Class Caleb Pierce",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Christmas_Market_Kaiserslautern_2009_Kerzenstand.JPG",
+  "usage": "2026-12-02/fete-hiver-murs-erigne-6-decembre",
+  "fichier": "outils/photos/marche-noel-bougies-stand.jpg"
+ },
+ "course-peres-noel-illustration": {
+  "source": "illustration originale (SVG dessiné par la rédaction, outils/illus_2026_12_02.py, outils/photos/course-peres-noel-illustration.jpg)",
+  "licence": "aucun droit tiers",
+  "usage": "2026-12-02/course-peres-noel-angers-6-decembre"
  }
 }

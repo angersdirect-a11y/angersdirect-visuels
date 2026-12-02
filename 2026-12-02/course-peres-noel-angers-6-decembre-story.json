@@ -1,0 +1,28 @@
+{
+ "photo": "outils/photos/course-peres-noel-illustration.jpg",
+ "credit": "",
+ "rubrique": "SPORT",
+ "titre": "La Course des Pères Noël",
+ "points": [
+  {
+   "chiffre": "15h30",
+   "texte": "Dimanche 6 décembre, esplanade de l'Hôtel de Ville"
+  },
+  {
+   "chiffre": "4,8 km",
+   "texte": "Un parcours dans le centre-ville, sans chrono"
+  },
+  {
+   "chiffre": "12 €",
+   "texte": "Réservation obligatoire, course réservée aux adultes"
+  },
+  {
+   "chiffre": "13h30",
+   "texte": "Retrait des dossards, pièce d'identité demandée"
+  }
+ ],
+ "encart": {
+  "label": "LA RÈGLE",
+  "texte": "Déguisement de Père ou Mère Noël, ou au minimum un bonnet. Prix aux trois plus beaux costumes."
+ }
+}

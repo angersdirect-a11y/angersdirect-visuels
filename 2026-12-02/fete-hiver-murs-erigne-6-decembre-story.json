@@ -1,0 +1,28 @@
+{
+ "photo": "outils/photos/marche-noel-bougies-stand.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Fête de l'hiver à Mûrs-Érigné",
+ "points": [
+  {
+   "chiffre": "10h-18h",
+   "texte": "Dimanche 6 décembre, salle Gaillard"
+  },
+  {
+   "chiffre": "Artisans",
+   "texte": "Marché des créateurs de la nouvelle boutique La Bicoque"
+  },
+  {
+   "chiffre": "Ateliers",
+   "texte": "Ateliers participatifs et métiers d'art à découvrir"
+  },
+  {
+   "chiffre": "Gratuit",
+   "texte": "Entrée libre, bar et restauration sur place"
+  }
+ ],
+ "encart": {
+  "label": "PRATIQUE",
+  "texte": "Salle Gaillard, 13 rue des Acacias, Mûrs-Érigné. Tout public."
+ }
+}
