@@ -5292,5 +5292,29 @@
       "https://united24media.com/war-in-ukraine/von-der-leyen-condemns-russian-strike-on-kyiv-after-german-embassy-damaged-24913"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-poliakov-chauvigny",
+    "titre": "Alexandre Poliakov retrouvé mort à Chauvigny-du-Perche",
+    "portee": "france",
+    "detectee_le": "2026-12-02T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers, une seule source",
+    "sources": [
+      "https://www.titrespresse.com/31470322603/alexandre-poliakov-chauvigny"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-grippe-deux-regions-epidemie",
+    "titre": "Grippe : deux régions en épidémie, huit en pré-épidémie",
+    "portee": "france",
+    "detectee_le": "2026-12-02T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : épidémie saisonnière, pas d'alerte sanitaire nationale",
+    "sources": [
+      "https://www.titrespresse.com/31466662603/grippe-regions-epidemie"
+    ],
+    "plannerUrls": []
   }
 ]
