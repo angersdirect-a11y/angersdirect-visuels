@@ -5060,5 +5060,29 @@
       "https://www.franceinfo.fr/monde/russie/la-russie-annonce-avoir-abattu-852-drones-ukrainiens-dans-une-vague-d-attaques-qui-a-fait-trois-morts_8310687.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-caraibes-frappe-bateau-six-morts",
+    "titre": "Caraïbes : frappe de l'armée américaine sur un bateau, six morts",
+    "portee": "international",
+    "detectee_le": "2026-12-02T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une série d'opérations en cours, pas une breaking news pour le public français",
+    "sources": [
+      "https://www.yahoo.com/news/us/articles/us-military-says-six-killed-062940123.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-barnegat-policier-tue",
+    "titre": "États-Unis : un policier tué à Barnegat (New Jersey)",
+    "portee": "international",
+    "detectee_le": "2026-12-02T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers à l'étranger",
+    "sources": [
+      "https://www.yahoo.com/news/us/articles/police-officer-killed-multiple-others-104907223.html"
+    ],
+    "plannerUrls": []
   }
 ]
