@@ -5206,5 +5206,54 @@
       "https://www.titrespresse.com/31455552603/var-sanary-mer"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-seisme-chiapas-6-8",
+    "titre": "Mexique : séisme de magnitude 6,8 au Chiapas, sept blessés",
+    "portee": "international",
+    "detectee_le": "2026-12-02T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre 3h (1er décembre), séisme profond, dégâts limités : trop mineur",
+    "sources": [
+      "https://libnanews.com/mexique-un-seisme-de-magnitude-68-secoue-le-chiapas/",
+      "https://mx.ibtimes.com/magnitude-6-8-earthquake-chiapas-4819"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-lecornu-budget-49-3",
+    "titre": "Budget 2027 : Sébastien Lecornu vise une adoption avant Noël, sans exclure le 49.3",
+    "portee": "france",
+    "detectee_le": "2026-12-02T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration politique, pas un événement institutionnel majeur",
+    "sources": [
+      "https://franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-chenu-diner-larcher",
+    "titre": "Présidentielle 2027 : Sébastien Chenu saisit la justice après le dîner organisé par Gérard Larcher",
+    "portee": "france",
+    "detectee_le": "2026-12-02T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "campagne politique",
+    "sources": [
+      "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-pape-taybeh-aboud",
+    "titre": "Le pape condamne les attaques contre des communautés chrétiennes de Cisjordanie",
+    "portee": "international",
+    "detectee_le": "2026-12-02T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-2-decembre-2026-18-h/"
+    ],
+    "plannerUrls": []
   }
 ]
