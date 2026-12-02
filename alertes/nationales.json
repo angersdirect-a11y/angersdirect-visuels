@@ -5158,5 +5158,29 @@
       "https://www.euronews.com/video/2026/12/02/latest-news-bulletin-december-2nd-2026-midday"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-kiev-drones-8-morts",
+    "titre": "Ukraine : au moins huit morts dans une attaque de drones russes sur Kiev, l'ambassade d'Allemagne endommagée",
+    "portee": "international",
+    "detectee_le": "2026-12-02T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade (bilan annoncé par Zelensky seul)",
+    "sources": [
+      "https://gvwire.com/2026/12/02/russian-drone-attacks-kill-eight-hit-city-center-zelenskiy-says/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-los-angeles-crues-eclair",
+    "titre": "Los Angeles : une tempête provoque des crues éclair en banlieue",
+    "portee": "international",
+    "detectee_le": "2026-12-02T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : aucun bilan, suite d'un événement déjà écarté",
+    "sources": [
+      "https://gvwire.com/2026/12/02/powerful-storm-hits-los-angeles-suburbs-bringing-flash-flooding/"
+    ],
+    "plannerUrls": []
   }
 ]
