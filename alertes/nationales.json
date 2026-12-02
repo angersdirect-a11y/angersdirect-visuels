@@ -5036,5 +5036,29 @@
       "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/pourquoi-les-remorqueurs-du-port-du-havre-font-greve-des-ce-mercredi-2-decembre-3458897.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-incendie-sant-boi-barcelone",
+    "titre": "Espagne : incendie d'un logement à Sant Boi de Llobregat, près de Barcelone, quatre morts",
+    "portee": "international",
+    "detectee_le": "2026-12-02T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers étranger, bilan non officiel",
+    "sources": [
+      "https://www.titrespresse.com/31398322603/barcelone-sant-boi"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-russie-852-drones",
+    "titre": "Russie : Moscou dit avoir abattu 852 drones ukrainiens, trois morts",
+    "portee": "international",
+    "detectee_le": "2026-12-02T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : suite d'une guerre en cours, revendication russe",
+    "sources": [
+      "https://www.franceinfo.fr/monde/russie/la-russie-annonce-avoir-abattu-852-drones-ukrainiens-dans-une-vague-d-attaques-qui-a-fait-trois-morts_8310687.html"
+    ],
+    "plannerUrls": []
   }
 ]
