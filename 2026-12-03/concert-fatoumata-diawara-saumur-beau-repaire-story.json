@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/concert-fatoumata-diawara-saumur-beau-repaire.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Fatoumata Diawara ce jeudi à Saumur",
+ "points": [
+  {
+   "chiffre": "20H30",
+   "texte": "Concert salle Le Beau Repaire, place Beaurepaire."
+  },
+  {
+   "chiffre": "19H",
+   "texte": "Ouverture des portes, bar sur place."
+  },
+  {
+   "chiffre": "29 €",
+   "texte": "Tarif normal, 24 € en tarif réduit."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
