@@ -5134,5 +5134,29 @@
       "https://libnanews.com/lessentiel-en-5-minutes-2-decembre-2026-12-h/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-estonie-ferme-frontiere-russie",
+    "titre": "L'Estonie ferme sa frontière avec la Russie, l'OTAN met en garde Moscou",
+    "portee": "international",
+    "detectee_le": "2026-12-02T16:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre 3h (1er décembre), pas d'escalade militaire confirmée",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/02/latest-news-bulletin-december-2nd-2026-midday"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-mobilisation-salaries-etudiants",
+    "titre": "Salariés et étudiants promettent de maintenir la pression malgré une affluence en baisse",
+    "portee": "france",
+    "detectee_le": "2026-12-02T16:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas de paralysie nationale",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/02/latest-news-bulletin-december-2nd-2026-midday"
+    ],
+    "plannerUrls": []
   }
 ]
