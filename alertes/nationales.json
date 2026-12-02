@@ -5277,5 +5277,20 @@
       "https://www.ktvu.com/news/faa-halting-installation-new-routers"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-ukraine-frappes-17-morts-ambassade-allemagne",
+    "titre": "Frappes russes en Ukraine : au moins 17 morts (Kiev, Kharkiv, Zaporijjia, Poltava), ambassade d'Allemagne endommagée à Kiev",
+    "portee": "international",
+    "detectee_le": "2026-12-02T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "déjà écarté à 17h25 (2026-12-02-kiev-drones-8-morts) ; bilan agrégé par les autorités locales, chiffres de Kiev discordants (8 à 10 morts), frappes de mi-journée hors fenêtre 3h ; pas d'escalade majeure",
+    "sources": [
+      "https://www.jpost.com/international/internationalrussia-ukraine-war/article-916889",
+      "https://uk.news.yahoo.com/russia-unleashes-deadly-drone-attack-163006427.html",
+      "https://mcetv.ouest-france.fr/2026/guerre-ukraine-17-morts-frappes-russes-ambassade-allemagne-kiev/",
+      "https://united24media.com/war-in-ukraine/von-der-leyen-condemns-russian-strike-on-kyiv-after-german-embassy-damaged-24913"
+    ],
+    "plannerUrls": []
   }
 ]
