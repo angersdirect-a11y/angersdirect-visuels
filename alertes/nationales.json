@@ -5109,5 +5109,30 @@
       "https://www.titrespresse.com/31412762603/thiers-plafond-lycee"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-kharkiv-gare-routiere",
+    "titre": "Ukraine : six morts dans une frappe russe sur une gare routière à Kharkiv",
+    "portee": "international",
+    "detectee_le": "2026-12-02T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade",
+    "sources": [
+      "https://www.boursorama.com/actualite-economique/actualites/ukraine-six-morts-dans-une-frappe-russe-sur-une-gare-routiere-a-kharkiv-c78c4a67e4788fe74d2ff68d56dcf43c",
+      "https://www.titrespresse.com/31425602603/ukraine-kharkiv-afp"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-loi-morin-essais-nucleaires",
+    "titre": "Adoption définitive de la réforme de la loi Morin sur l'indemnisation des victimes des essais nucléaires",
+    "portee": "france",
+    "detectee_le": "2026-12-02T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : décision parlementaire, pas une breaking news grand public",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-2-decembre-2026-12-h/"
+    ],
+    "plannerUrls": []
   }
 ]
