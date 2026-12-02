@@ -5084,5 +5084,30 @@
       "https://www.yahoo.com/news/us/articles/police-officer-killed-multiple-others-104907223.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-ormuz-deux-petroliers-mines",
+    "titre": "Ormuz : deux pétroliers en feu après avoir heurté des mines, selon les Gardiens de la révolution",
+    "portee": "international",
+    "detectee_le": "2026-12-02T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source (revendication iranienne), suite d'événements déjà écartés dans une guerre en cours, aucun bilan officiel confirmé",
+    "sources": [
+      "https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/",
+      "https://www.omanobserver.om/article/1200543/world/region/2-oil-tankers-hit-sea-mines-in-hormuz"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-lycee-thiers-plafond",
+    "titre": "Effondrement d'un plafond au lycée Thiers devant les élèves",
+    "portee": "france",
+    "detectee_le": "2026-12-02T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers local, aucune victime signalée",
+    "sources": [
+      "https://www.titrespresse.com/31412762603/thiers-plafond-lycee"
+    ],
+    "plannerUrls": []
   }
 ]
