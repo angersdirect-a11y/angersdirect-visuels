@@ -1,0 +1,19 @@
+{"duree_scene": 3.5,
+ "musique": true,
+ "graine": 11,
+ "scenes": [
+  {"type": "photo", "photo": "outils/photos/village-noel-jardin-du-mail-redaction.jpg", "cadrage": "62% 50%",
+   "titre": "Ce qui change [en décembre]", "sous_titre": "Smic, gaz, prime de Noël, vélos dans le train : on fait le point."},
+  {"type": "photo", "photo": "outils/photos/carte-bancaire-ordinateur.jpg", "cadrage": "45% 50%", "rubrique": "ÉCONOMIE",
+   "titre": "Le Smic augmente [de 1,6 %]", "sous_titre": "1 501,94 € net par mois à temps plein, depuis le 1er décembre."},
+  {"type": "photo", "photo": "outils/photos/energies-fossiles-illustration.jpg", "mode": "haut", "rubrique": "ÉCONOMIE",
+   "titre": "Le gaz grimpe [de 5,8 %]", "sous_titre": "206,26 € le MWh. Les contrats à prix fixe ne sont pas directement touchés."},
+  {"type": "photo", "photo": "outils/photos/jouets.jpg", "cadrage": "50% 50%", "rubrique": "SOCIÉTÉ",
+   "titre": "Prime de Noël [dès le 15]", "sous_titre": "RSA, ASS, AER : versée automatiquement, sans démarche."},
+  {"type": "photo", "photo": "outils/photos/tgv-m-rame-essai.jpg", "mode": "haut", "rubrique": "ACTU",
+   "titre": "Vélos dans le train : [ça se durcit]", "sous_titre": "Dès le 13 décembre, fatbikes et vélos de plus de 185 cm refusés en TGV INOUI et Intercités."},
+  {"type": "photo", "photo": "outils/photos/voit3.jpg", "cadrage": "50% 40%", "rubrique": "ÉCONOMIE",
+   "titre": "Aide carburant : [100 €]", "sous_titre": "Pour ceux qui roulent beaucoup pour le travail. Demande sur impots.gouv.fr."},
+  {"type": "photo", "photo": "outils/photos/avis-impot-redaction.jpg", "cadrage": "55% 50%", "rubrique": "SOCIÉTÉ",
+   "titre": "[Taxe d'habitation]", "sous_titre": "Résidences secondaires et logements vacants : paiement en ligne jusqu'au 20 décembre, minuit."}
+ ]}
