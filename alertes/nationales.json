@@ -5255,5 +5255,27 @@
       "https://libnanews.com/lessentiel-en-5-minutes-2-decembre-2026-18-h/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-cyberattaque-bred",
+    "titre": "Cyberattaque à la BRED Banque Populaire",
+    "portee": "france",
+    "detectee_le": "2026-12-02T20:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "déjà traitée : visuel alerte produit par une autre tâche le 02/12 vers 19h30, ne pas doubler",
+    "sources": [],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-11-16-faa-routeurs-ground-stop",
+    "titre": "États-Unis : la FAA attribue la paralysie du trafic aérien à des routeurs",
+    "portee": "international",
+    "detectee_le": "2026-12-02T20:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre 3h (mi-novembre), trop mineur pour le public français",
+    "sources": [
+      "https://www.ktvu.com/news/faa-halting-installation-new-routers"
+    ],
+    "plannerUrls": []
   }
 ]
