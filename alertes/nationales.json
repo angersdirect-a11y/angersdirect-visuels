@@ -5182,5 +5182,29 @@
       "https://gvwire.com/2026/12/02/powerful-storm-hits-los-angeles-suburbs-bringing-flash-flooding/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-pacte-defense-arabie-saoudite-qatar",
+    "titre": "Arabie saoudite et Qatar signent un pacte de défense",
+    "portee": "international",
+    "detectee_le": "2026-12-02T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : accord diplomatique, pas d'événement de dernière minute",
+    "sources": [
+      "https://www.aljazeera.com/news/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-sanary-corps-camion-poubelle",
+    "titre": "Var : le corps d'une femme découvert dans un camion poubelle à Sanary-sur-Mer",
+    "portee": "france",
+    "detectee_le": "2026-12-02T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers, une seule source",
+    "sources": [
+      "https://www.titrespresse.com/31455552603/var-sanary-mer"
+    ],
+    "plannerUrls": []
   }
 ]
