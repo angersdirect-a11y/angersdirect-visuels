@@ -5316,5 +5316,53 @@
       "https://www.titrespresse.com/31466662603/grippe-regions-epidemie"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-zacatecas-explosions",
+    "titre": "Mexique : deux explosions dans l'État de Zacatecas",
+    "portee": "international",
+    "detectee_le": "2026-12-02T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.aljazeera.com/news/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-canada-cyberattaque-affaires-mondiales",
+    "titre": "Canada : 125 000 dossiers d'Affaires mondiales piratés",
+    "portee": "international",
+    "detectee_le": "2026-12-02T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.aljazeera.com/news/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-incendie-studios-paris",
+    "titre": "Paris : incendie aux abords de studios de télévision",
+    "portee": "france",
+    "detectee_le": "2026-12-02T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.ouest-france.fr/faits-divers/incendie/un-incendie-se-declare-aux-abords-des-studios-de-plusieurs-emissions-dont-quotidien-et-quelle-epoque-a-paris-fc6cdb24-ee50-11f1-a017-cdc15e202018"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-eisenkot-gouvernement",
+    "titre": "Israël : crise de dernière minute autour du gouvernement Eisenkot",
+    "portee": "international",
+    "detectee_le": "2026-12-02T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://www.boursorama.com/actualite-economique/actualites/israel-une-crise-de-derniere-minute-complique-la-voie-d-eisenkot-vers-un-gouvernement-f505914d9b84c4e9b9e5c32c90a588a4"
+    ],
+    "plannerUrls": []
   }
 ]
