@@ -4986,5 +4986,19 @@
       "https://www.usnews.com/news/world/articles/2026-12-01/exclusive-china-tested-new-space-weapon-in-orbit-in-october-sources-say"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-deces-warren-buffett",
+    "titre": "États-Unis : l'investisseur Warren Buffett est mort à 96 ans",
+    "portee": "international",
+    "detectee_le": "2026-12-02T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre 3h : annonce de Berkshire Hathaway dans la nuit (vers minuit, heure de Paris), plus de 7 heures au moment du passage ; personnalité économique, pas de tout premier plan pour le grand public",
+    "sources": [
+      "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
+      "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96",
+      "https://www.franceinfo.fr/monde/usa/l-investisseur-americain-warren-buffett-l-un-des-hommes-les-plus-riches-de-la-planete-est-mort-a-l-age-de-96-ans_8310447.html"
+    ],
+    "plannerUrls": []
   }
 ]
