@@ -5486,5 +5486,54 @@
       "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-nepal-disparus-declares-morts",
+    "titre": "Népal : 3 915 disparus des inondations d'août déclarés morts, bilan officiel à 5 366 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-03T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : régularisation administrative d'une catastrophe d'août, pas un événement de dernière minute",
+    "sources": [
+      "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/inondations-au-nepal-3-915-personnes-portees-disparues-sont-declarees-mortes_8312307.html",
+      "https://parismatch.be/actualites/monde/2026/12/03/inondations-au-nepal-les-pres-de-4-000-personnes-disparues-declarees-mortes-le-bilan-grimpe-a-5-366-victimes-IPHGA67JS5EBFMYRO653ONR6IY"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-kyiv-centre-commercial-4-morts",
+    "titre": "Ukraine : frappe russe sur un centre commercial de Kiev, quatre morts",
+    "portee": "international",
+    "detectee_le": "2026-12-03T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade ; une seule source",
+    "sources": [
+      "https://whbl.com/2026/12/03/russian-strike-on-kyiv-shopping-mall-kills-four-after-days-of-deadly-attacks/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-ormuz-methanier-touche",
+    "titre": "Ormuz : un méthanier touché, équipage indemne",
+    "portee": "international",
+    "detectee_le": "2026-12-03T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime, une seule source",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-3-decembre-2026-8-h/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-deces-chi-mcbride",
+    "titre": "Décès de l'acteur américain Chi McBride",
+    "portee": "international",
+    "detectee_le": "2026-12-03T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : personnalité peu connue du public français, une seule source non datée",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-3-decembre-2026-8-h/"
+    ],
+    "plannerUrls": []
   }
 ]
