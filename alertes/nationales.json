@@ -5787,5 +5787,30 @@
     "statut": "ignoree",
     "sources": [],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-deces-warren-buffett",
+    "titre": "Décès de l'investisseur américain Warren Buffett à 96 ans",
+    "portee": "international",
+    "detectee_le": "2026-12-03T20:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre 3h : annoncé le 1er décembre",
+    "sources": [
+      "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758",
+      "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-tempete-californie-sud-crues",
+    "titre": "Californie du Sud : tempête, crues soudaines et évacuations autour de Los Angeles",
+    "portee": "international",
+    "detectee_le": "2026-12-03T20:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun bilan officiel de victimes, impact limité pour le public français",
+    "sources": [
+      "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/"
+    ],
+    "plannerUrls": []
   }
 ]
