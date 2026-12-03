@@ -5682,5 +5682,41 @@
       "https://www.canberratimes.com.au/story/9390187/irans-military-reports-explosions-on-two-oil-tankers/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-marchand-record-200-papillon-petit-bassin",
+    "titre": "Natation : Léon Marchand bat le record du monde du 200 m papillon en petit bassin à Pékin",
+    "portee": "international",
+    "detectee_le": "2026-12-03T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : record du monde en petit bassin, pas un titre mondial ; une seule source datée",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-3-decembre-2026-18-h/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-bouamrane-retrait-presidentielle",
+    "titre": "Présidentielle 2027 : retrait de candidature de Karim Bouamrane",
+    "portee": "france",
+    "detectee_le": "2026-12-03T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "campagne politique",
+    "sources": [
+      "https://www.titrespresse.com/31547972603/karim-bouamrane-ile"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-conseil-europe-textes-ordre-public",
+    "titre": "Le Conseil de l'Europe demande à la France de revoir deux textes sur l'ordre public",
+    "portee": "france",
+    "detectee_le": "2026-12-03T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : avis institutionnel, pas un événement de dernière minute ; une seule source",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-3-decembre-2026-18-h/"
+    ],
+    "plannerUrls": []
   }
 ]
