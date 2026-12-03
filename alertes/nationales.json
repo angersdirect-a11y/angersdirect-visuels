@@ -5364,5 +5364,65 @@
       "https://www.boursorama.com/actualite-economique/actualites/israel-une-crise-de-derniere-minute-complique-la-voie-d-eisenkot-vers-un-gouvernement-f505914d9b84c4e9b9e5c32c90a588a4"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-incendie-petrochimie-chubut",
+    "titre": "Incendie d'une usine pétrochimique dans la province de Chubut (Argentine)",
+    "portee": "international",
+    "detectee_le": "2026-12-03T08:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime, employés évacués ; une seule source",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/fire-breaks-petrochemicals-plant-argentinas-063843547.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-ukraine-drones-918-russie",
+    "titre": "Ukraine : centaines de drones vers la Russie dans la nuit (918 abattus selon Moscou)",
+    "portee": "international",
+    "detectee_le": "2026-12-03T08:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, revendication russe, aucun bilan",
+    "sources": [
+      "https://www.arabnews.pk/world/ukraine-hits-russia-with-hundreds-of-drones-3008835"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-bannu-engin-explosif-ecoliers",
+    "titre": "Pakistan : engin explosif à Bannu, trois écoliers tués",
+    "portee": "international",
+    "detectee_le": "2026-12-03T08:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour le public français, hors fenêtre 3h (2 décembre), bilans discordants",
+    "sources": [
+      "https://www.nation.com.pk/03-Dec-2026/three-schoolchildren-martyred-bannu-roadside-blast"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-seisme-kumamoto-4-5",
+    "titre": "Séisme de magnitude 4,5 à Kumamoto (Japon)",
+    "portee": "international",
+    "detectee_le": "2026-12-03T08:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime, pas de tsunami",
+    "sources": [
+      "https://infoslocalesaujapon.org/seisme/seisme-du-3-decembre-2026-a-13h01-kumamoto/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-beyrouth-heurts-grand-serail",
+    "titre": "Beyrouth : heurts près du Grand Sérail entre l'armée et des partisans du Hezbollah",
+    "portee": "international",
+    "detectee_le": "2026-12-03T08:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun bilan, contexte lié au conflit au Proche-Orient",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-3-decembre-2026-minuit/"
+    ],
+    "plannerUrls": []
   }
 ]
