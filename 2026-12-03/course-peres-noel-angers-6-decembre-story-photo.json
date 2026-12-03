@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/course-peres-noel-photo.jpg",
+ "credit": "",
+ "rubrique": "SPORT",
+ "titre": "La Course des Pères Noël, dimanche à Angers",
+ "points": [
+  {
+   "chiffre": "15h30",
+   "texte": "Dimanche 6 décembre, départ de l'esplanade de l'Hôtel de Ville"
+  },
+  {
+   "chiffre": "4,8 km",
+   "texte": "Dans le centre-ville, sans chrono"
+  },
+  {
+   "chiffre": "12 €",
+   "texte": "Réservation obligatoire, course réservée aux adultes"
+  }
+ ],
+ "encart": {
+  "label": "LA RÈGLE",
+  "texte": "Déguisement de Père ou Mère Noël, ou au minimum un bonnet. Prix aux trois plus beaux costumes."
+ }
+}

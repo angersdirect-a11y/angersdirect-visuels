@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/salon-orientation-photo.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Salon de l'orientation samedi au Parc des expos",
+ "points": [
+  {
+   "chiffre": "800",
+   "texte": "Formations du bac au bac+5 : université, BTS, IUT, prépas, écoles, CFA"
+  },
+  {
+   "chiffre": "Sam. 5",
+   "texte": "Samedi 5 décembre, jusqu'à 17h, au Parc des expositions d'Angers"
+  },
+  {
+   "chiffre": "0 €",
+   "texte": "Entrée gratuite, inscription en ligne auprès de l'organisateur"
+  }
+ ],
+ "encart": {
+  "label": "POUR QUI",
+  "texte": "Lycéens, parents et jeunes en réorientation, avant Parcoursup."
+ }
+}
