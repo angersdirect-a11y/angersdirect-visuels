@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/ducs-angers-gap-ligue-magnus-4-decembre-2026-avant-match.jpg",
+ "credit": "©AngersDirect",
+ "rubrique": "SPORT",
+ "titre": "Les Ducs d'Angers en tournée dans les Alpes",
+ "points": [
+  {
+   "chiffre": "20H",
+   "texte": "Vendredi à Gap, Alp'Arena, 21e journée de Ligue Magnus"
+  },
+  {
+   "chiffre": "17H30",
+   "texte": "Dimanche à Briançon, match de la 17e journée"
+  },
+  {
+   "chiffre": "4-2",
+   "texte": "La victoire contre Amiens, mardi à l'IceParc"
+  },
+  {
+   "chiffre": "18 DÉC.",
+   "texte": "Retour à l'IceParc face à Grenoble, à 20h30"
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
