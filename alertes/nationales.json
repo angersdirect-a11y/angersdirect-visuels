@@ -5669,5 +5669,18 @@
       "https://www.yahoo.com/news/weather-news/articles/small-plane-crashes-home-bursts-025111037.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-ormuz-petroliers-mines",
+    "titre": "Ormuz : des pétroliers touchés par des mines selon l'armée iranienne",
+    "portee": "international",
+    "detectee_le": "2026-12-03T16:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, aucun bilan, revendications iraniennes non recoupées par une source officielle",
+    "sources": [
+      "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+      "https://www.canberratimes.com.au/story/9390187/irans-military-reports-explosions-on-two-oil-tankers/"
+    ],
+    "plannerUrls": []
   }
 ]
