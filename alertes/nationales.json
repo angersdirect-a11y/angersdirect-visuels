@@ -5424,5 +5424,67 @@
       "https://libnanews.com/lessentiel-en-5-minutes-3-decembre-2026-minuit/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-naufrage-pirogue-mauritanie",
+    "titre": "Naufrage d'une pirogue de migrants partie de Bargny (Sénégal) au large de la Mauritanie, plus de 100 morts craints",
+    "portee": "international",
+    "detectee_le": "2026-12-03T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre 3h (annoncé le 2 décembre), bilans discordants (100 à 224 morts), aucun bilan officiel consolidé",
+    "sources": [
+      "https://www.france24.com/fr/info-en-continu/20261202-bateau-de-migrants-en-mauritanie-l-oim-redoute-plus-de-100-morts",
+      "https://www.ndarinfo.com/Naufrage-au-large-de-la-Mauritanie-au-moins-224-morts-parmi-les-passagers-d-une-pirogue-partie-de-Bargny_a47393.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-riyad-debris-missile-houthi-4-blesses",
+    "titre": "Débris d'un missile houthi intercepté sur une tour de bureaux de Riyad, quatre blessés",
+    "portee": "international",
+    "detectee_le": "2026-12-03T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : quatre blessés, suite d'attaques déjà écartées",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+      "https://saudigazette.com.sa/article/666707/saudi-arabia/4-injured-as-debris-from-intercepted-houthi-cruise-missile-falls-on-riyadh-office-tower"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-seisme-mackay-queensland-5-3",
+    "titre": "Séisme de magnitude 5,3 au large de Mackay (Queensland, Australie)",
+    "portee": "international",
+    "detectee_le": "2026-12-03T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime",
+    "sources": [
+      "https://www.abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-kim-jong-un-quitte-chine",
+    "titre": "Kim Jong Un quitte la Chine après sa visite d'État",
+    "portee": "international",
+    "detectee_le": "2026-12-03T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : diplomatie, pas d'événement de dernière minute",
+    "sources": [
+      "https://news.sbs.co.kr/english/article.do?news_id=N1008875923"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-deces-jose-chameleone",
+    "titre": "Décès du chanteur ougandais Jose Chameleone",
+    "portee": "international",
+    "detectee_le": "2026-12-03T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : personnalité peu connue du public français, une seule source",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094"
+    ],
+    "plannerUrls": []
   }
 ]
