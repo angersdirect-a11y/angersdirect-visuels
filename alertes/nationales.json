@@ -5767,5 +5767,25 @@
       "https://france3-regions.franceinfo.fr/faits-divers/triple-homicide-a-dreux"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-iran-menace-data-centers-ia",
+    "titre": "L'Iran menace d'attaquer des centres de données d'IA, tensions autour d'Ormuz",
+    "portee": "international",
+    "raison": "trop mineur : menace verbale, pas d'escalade militaire confirmée ; une seule source",
+    "detectee_le": "2026-12-03T19:25:00+01:00",
+    "statut": "ignoree",
+    "sources": [],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-hommage-national-trappes-la-verriere",
+    "titre": "Hommage national aux victimes de l'attaque de Trappes et La Verrière aux Invalides le 4 décembre",
+    "portee": "france",
+    "raison": "trop mineur : événement programmé, pas une breaking news (attaque du 23 octobre)",
+    "detectee_le": "2026-12-03T19:25:00+01:00",
+    "statut": "ignoree",
+    "sources": [],
+    "plannerUrls": []
   }
 ]
