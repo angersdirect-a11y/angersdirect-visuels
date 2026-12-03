@@ -5718,5 +5718,54 @@
       "https://libnanews.com/lessentiel-en-5-minutes-3-decembre-2026-18-h/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-lecornu-remaniement-janvier",
+    "titre": "Sébastien Lecornu envisagerait un remaniement début janvier",
+    "portee": "france",
+    "detectee_le": "2026-12-03T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : hypothèse politique, aucune annonce officielle ; pas un événement institutionnel majeur",
+    "sources": [
+      "https://imazpress.com/france-monde/sebastien-lecornu-remaniement",
+      "https://fr.news.yahoo.com/sport/toute-l-info-2-minutes-063907168.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-rechauffement-2c-novembre",
+    "titre": "Le monde franchit le seuil de +2 °C en novembre (analyse)",
+    "portee": "international",
+    "detectee_le": "2026-12-03T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : analyse de données, pas un événement de dernière minute ; une seule source",
+    "sources": [
+      "https://newscura.com/global/timeline/2026-12-03"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-haiti-soldats-salvadoriens",
+    "titre": "Haïti déploie des soldats salvadoriens près de Port-au-Prince",
+    "portee": "international",
+    "detectee_le": "2026-12-03T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, hors fenêtre 3h",
+    "sources": [
+      "https://newscura.com/global/timeline/2026-12-03"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-dreux-triple-homicide",
+    "titre": "Triple homicide à Dreux",
+    "portee": "france",
+    "detectee_le": "2026-12-03T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers, date non confirmée dans la fenêtre",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/faits-divers/triple-homicide-a-dreux"
+    ],
+    "plannerUrls": []
   }
 ]
