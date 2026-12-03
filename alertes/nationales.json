@@ -5535,5 +5535,29 @@
       "https://libnanews.com/lessentiel-en-5-minutes-3-decembre-2026-8-h/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-02-papouasie-attaque-six-morts",
+    "titre": "Six morts dans une attaque en Papouasie (Indonésie)",
+    "portee": "international",
+    "detectee_le": "2026-12-03T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, hors fenêtre 3h (2 décembre)",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-02/six-killed-after-attack-in-indonesias-papua-around-independence-anniversary"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-chine-japon-patrouilles-aeriennes",
+    "titre": "Patrouilles aériennes chinoises, le Japon dément",
+    "portee": "international",
+    "detectee_le": "2026-12-03T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : tensions diplomatiques, pas d'escalade militaire confirmée ; une seule source",
+    "sources": [
+      "https://www.10things.news/p/10-things-global-news-3rd-december-48b"
+    ],
+    "plannerUrls": []
   }
 ]
