@@ -5620,5 +5620,54 @@
       "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/loire/saint-etienne/un-homme-gravement-blesse-apres-un-accident-entre-sa-voiture-et-un-train-sur-un-passage-a-niveau-3460250.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-kremlin-met-en-garde-pologne-interceptions",
+    "titre": "Le Kremlin met en garde la Pologne contre l'interception de missiles russes au-dessus de l'Ukraine",
+    "portee": "international",
+    "detectee_le": "2026-12-03T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : mise en garde diplomatique, pas d'escalade militaire",
+    "sources": [
+      "https://www.rtbf.be/article/le-ton-monte-entre-moscou-et-varsovie-la-russie-menace-de-represailles-si-la-pologne-intercepte-des-missiles-11824755",
+      "https://www.noovo.info/nouvelles/international/article/le-kremlin-met-en-garde-la-pologne-contre-linterception-de-missiles-russes-au-dessus-de-lukraine/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-houthis-base-saoudienne-4-militaires-syriens",
+    "titre": "Attaque houthie sur une base saoudienne : au moins 4 militaires syriens tués",
+    "portee": "international",
+    "detectee_le": "2026-12-03T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, une seule source (dépêche AP reprise)",
+    "sources": [
+      "https://www.etvbharat.com/en/international/syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-enn26120305613"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-nigeria-boko-haram-9-voyageurs",
+    "titre": "Attaque présumée de Boko Haram : au moins 9 voyageurs tués dans le nord-est du Nigeria",
+    "portee": "international",
+    "detectee_le": "2026-12-03T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français, une seule source",
+    "sources": [
+      "https://theprint.in/world/suspected-boko-haram-attack-kills-at-least-nine-travellers-in-northeast-nigeria-police-say/3116902/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-dallas-petit-avion-maison",
+    "titre": "Un petit avion s'écrase sur une maison au sud-est de Dallas",
+    "portee": "international",
+    "detectee_le": "2026-12-03T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.yahoo.com/news/weather-news/articles/small-plane-crashes-home-bursts-025111037.html"
+    ],
+    "plannerUrls": []
   }
 ]
