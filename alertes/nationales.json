@@ -5824,5 +5824,29 @@
       "https://www.clubic.com/actualite-642601-banque-populaire-et-caisse-d-epargne-en-panne-ce-jeudi-que-se-passe-t-il.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-pakistan-explosion-trois-enfants",
+    "titre": "Pakistan : explosion, trois enfants tués",
+    "portee": "international",
+    "detectee_le": "2026-12-03T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français, une seule source",
+    "sources": [
+      "https://dailynews.lk/2026/12/03/breaking-news/1054742/pakistan-blast-kills-three-children-authorities-confirm/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-jordanie-deux-soldats-americains-accident",
+    "titre": "Jordanie : deux soldats américains morts dans un accident de véhicule",
+    "portee": "international",
+    "detectee_le": "2026-12-03T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source",
+    "sources": [
+      "https://lanouvelletribune.info/2026/12/deux-soldats-americains-meurent-dans-un-accident-de-vehicule-en-jordanie-larmee-ouvre-une-enquete/"
+    ],
+    "plannerUrls": []
   }
 ]
