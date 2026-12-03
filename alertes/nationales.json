@@ -5848,5 +5848,17 @@
       "https://lanouvelletribune.info/2026/12/deux-soldats-americains-meurent-dans-un-accident-de-vehicule-en-jordanie-larmee-ouvre-une-enquete/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-seisme-manhattan-beach-m4",
+    "titre": "Séisme de magnitude 4,0 au large de Manhattan Beach (Los Angeles)",
+    "portee": "international",
+    "detectee_le": "2026-12-03T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime ni dégât signalé ; une seule source",
+    "sources": [
+      "https://us.libnanews.com/los-angeles/los-angeles-seisme-manhattan-beach-3-decembre-2026/"
+    ],
+    "plannerUrls": []
   }
 ]
