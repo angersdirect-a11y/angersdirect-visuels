@@ -5812,5 +5812,17 @@
       "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-panne-apps-banque-populaire-caisse-epargne",
+    "titre": "Panne des applications Banque Populaire et Caisse d'Épargne",
+    "portee": "france",
+    "detectee_le": "2026-12-03T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source, aucune communication officielle, signalée en début d'après-midi (hors fenêtre 3h)",
+    "sources": [
+      "https://www.clubic.com/actualite-642601-banque-populaire-et-caisse-d-epargne-en-panne-ce-jeudi-que-se-passe-t-il.html"
+    ],
+    "plannerUrls": []
   }
 ]
