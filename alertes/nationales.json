@@ -5559,5 +5559,41 @@
       "https://www.10things.news/p/10-things-global-news-3rd-december-48b"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-ukraine-riposte-centaines-drones-russie",
+    "titre": "L'Ukraine lance des centaines de drones vers la Russie après les frappes sur Kiev",
+    "portee": "international",
+    "detectee_le": "2026-12-03T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade majeure ; frappes sur Kiev déjà écartées le 02/12",
+    "sources": [
+      "https://www.franceinfo.fr/monde/russie/l-ukraine-a-lance-des-centaines-de-drones-vers-la-russie-apres-les-frappes-sanglantes-sur-kiev_8312262.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-basse-californie-inondations",
+    "titre": "Inondations en Basse-Californie (Mexique), des centaines d'évacués",
+    "portee": "international",
+    "detectee_le": "2026-12-03T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source : aucun bilan officiel",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-midday"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-le-pen-reconnaissance-palestine",
+    "titre": "Déclaration de Marine Le Pen sur la reconnaissance de la Palestine",
+    "portee": "france",
+    "detectee_le": "2026-12-03T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien ; campagne politique",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/03/linfo-du-jour-3-decembre-2026-mi-journee"
+    ],
+    "plannerUrls": []
   }
 ]
