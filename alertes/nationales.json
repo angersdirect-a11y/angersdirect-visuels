@@ -5949,5 +5949,29 @@
       "https://theflightclub.it/fr/2026/12/greve-generale-confirmee-vendredi-4-decembre-dans-le-secteur-aerien"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-venezuela-gonzalez-retour",
+    "titre": "Edmundo González rentre au Venezuela après 27 mois d'exil",
+    "portee": "international",
+    "detectee_le": "2026-12-04T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source (agrégateur), hors fenêtre 3h",
+    "sources": [
+      "https://news.theater-strategy.org/fr/headlines/2026-12-04"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-texas-petit-avion-maison",
+    "titre": "Texas : un petit avion d'entraînement s'écrase sur une maison, deux morts",
+    "portee": "international",
+    "detectee_le": "2026-12-04T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur (même événement que l'écrasement près de Dallas déjà écarté le 03/12)",
+    "sources": [
+      "https://www.live5news.com/2026/12/04/small-plane-crashes-into-texas-home-during-training-flight-killing-2/"
+    ],
+    "plannerUrls": []
   }
 ]
