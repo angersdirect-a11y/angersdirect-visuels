@@ -5860,5 +5860,53 @@
       "https://us.libnanews.com/los-angeles/los-angeles-seisme-manhattan-beach-3-decembre-2026/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-syrie-officiers-marine-morts-exercice-arabie",
+    "titre": "Syrie : quatre officiers de marine, dont le commandant, morts lors d'un exercice en Arabie saoudite",
+    "portee": "international",
+    "detectee_le": "2026-12-04T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-4-decembre-2026-8-h/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-italie-carambolage-verone-50-vehicules",
+    "titre": "Italie : carambolage de 50 véhicules près de Vérone, au moins 12 blessés",
+    "portee": "international",
+    "detectee_le": "2026-12-04T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/04/latest-news-bulletin-december-4th-2026-morning"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-pompiers-casques-prefectures",
+    "titre": "Pompiers : dépôt de casques devant les préfectures",
+    "portee": "france",
+    "detectee_le": "2026-12-04T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.cnews.fr/france/2026-12-04/furieux-contre-le-gouvernement-les-pompiers-vont-deposer-leurs-casques-devant-les"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-liban-manifestations-route-aeroport",
+    "titre": "Liban : troisième soirée de manifestations à Beyrouth",
+    "portee": "international",
+    "detectee_le": "2026-12-04T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source",
+    "sources": [
+      "https://libnanews.com/lessentiel-en-5-minutes-4-decembre-2026-8-h/"
+    ],
+    "plannerUrls": []
   }
 ]
