@@ -45,7 +45,7 @@ ALIAS_AUTRES = {'ducs': 'ducs-angers', 'étoile angers': 'eab', 'eab': 'eab'}
 ALIAS_SPORT = {'handball': {'tremblay': 'tremblay-handball', 'sco': 'sco-handball', 'angers': 'sco-handball', 'belfort': 'belfort-handball', 'paris': 'psg-handball', 'psg': 'psg-handball', 'saint-germain': 'psg-handball'},
                'hockey': {'angers': 'ducs-angers', 'rouen': 'rouen-dragons', 'chamonix': 'chamonix-pionniers', 'nice': 'nice-aigles', 'amiens': 'amiens-gothiques', 'anglet': 'anglet-hormadi', 'bordeaux': 'bordeaux-boxers', 'briançon': 'briancon-diables-rouges', 'briancon': 'briancon-diables-rouges', 'cergy': 'cergy-jokers', 'gap': 'gap-rapaces', 'grenoble': 'grenoble-bruleurs-de-loups', 'marseille': 'marseille-spartiates'},
                'roller': {'hawks': 'hawks-angers', 'angers': 'hawks-angers', 'aiglons': 'valence-aiglons', 'valence': 'valence-aiglons'},
-               'basket': {'angers': 'eab', 'vitré': 'aurore-vitre-basket', 'vitre': 'aurore-vitre-basket', 'tarbes': 'union-tarbes-lourdes', 'rennes': 'union-rennes-basket', 'challans': 'challans', 'sables': 'les-sables-basket', 'lorient': 'cep-lorient-basket'}}
+               'basket': {'angers': 'eab', 'vitré': 'aurore-vitre-basket', 'vitre': 'aurore-vitre-basket', 'tarbes': 'union-tarbes-lourdes', 'rennes': 'union-rennes-basket', 'challans': 'challans', 'sables': 'les-sables-basket', 'lorient': 'cep-lorient-basket', 'tours': 'tours-metropole-basket'}}
 CTX = {'foot': True, 'fond': 'stade-tribunes.jpg', 'sport': 'football'}
 
 
@@ -63,10 +63,15 @@ def trouver_slug(nom):
 MANQUANTS = set()
 
 
+# Logos très hauts (écusson vertical) : agrandis pour remplir le rond comme les autres.
+ECHELLE = {'tours-metropole-basket': 1.22}
+
+
 def logo(slug, nom, taille):
     slug = slug or trouver_slug(nom)
     f = ICI / 'logos' / f'{slug}.png'
     if slug and f.exists():
+        taille = int(taille * ECHELLE.get(slug, 1))
         return f'<img src="file://{f}" style="width:{taille}px;height:{taille}px;object-fit:contain">'
     MANQUANTS.add(nom)
     init = ''.join(w[0] for w in nom.replace('-', ' ').split() if w[0].isalpha())[:3].upper()

@@ -1,0 +1,13 @@
+{
+ "sport": "basket",
+ "competition": "Nationale 1",
+ "journee": "14e journée",
+ "dom": {"nom": "Tours Métropole Basket", "logo": ""},
+ "ext": {"nom": "Étoile Angers Basket", "logo": ""},
+ "date": "CE SOIR",
+ "heure": "20 H 00",
+ "stade": "Halle Monconseil, Tours",
+ "diffusion": "",
+ "live": false,
+ "type": "jdm_story"
+}
