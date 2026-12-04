@@ -6009,5 +6009,42 @@
       "https://news.theater-strategy.org/fr/headlines/2026-12-04"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "argentine-incendie-usine-pecom-comodoro-rivadavia",
+    "titre": "Argentine : incendie et explosions dans l'usine pétrochimique PECOM à Comodoro Rivadavia",
+    "portee": "international",
+    "detectee_le": "2026-12-04T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime signalée, survenu dans la nuit (hors fenêtre 3h)",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/04/argentina-massive-fire-and-explosions-devastate-chemical-plant-in-patagonia",
+      "https://www.eldiario.net/portal/2026/12/04/incendio-causa-explosiones-y-destruye-planta-petroquimica/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "france-convoque-charge-affaires-russe-fausses-infos",
+    "titre": "La France convoque le chargé d'affaires russe après de fausses informations sur un échange Paris-Londres",
+    "portee": "france",
+    "detectee_le": "2026-12-04T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : incident diplomatique",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/04/linfo-du-jour-4-decembre-2026-mi-journee"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "serbie-parti-vucic-boycott-presidentielle",
+    "titre": "Serbie : le parti de Vučić boycotte la présidentielle",
+    "portee": "international",
+    "detectee_le": "2026-12-04T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "campagne politique ; trop mineur",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/04/linfo-du-jour-4-decembre-2026-mi-journee"
+    ],
+    "plannerUrls": []
   }
 ]
