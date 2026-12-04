@@ -1,6 +1,21 @@
 {
  "description": "Actualités Irigo (https://www.irigo.fr/services/actualites/le-reseau/) déjà traitées par la veille automatique : ne jamais les republier.",
  "vues": [
-  {"url": "https://www.irigo.fr/services/actualites/le-reseau/reseau-perturbe-mardi-1er-decembre-2026", "traite_le": "2026-12-01T09:39:00+01:00", "visuels": ["2026-12-01/irigo-manifestation-01-12-alerte-story.png"]}
+  {
+   "url": "https://www.irigo.fr/services/actualites/le-reseau/reseau-perturbe-mardi-1er-decembre-2026",
+   "traite_le": "2026-12-01T09:39:00+01:00",
+   "visuels": [
+    "2026-12-01/irigo-manifestation-01-12-alerte-story.png"
+   ]
+  },
+  {
+   "url": "https://www.irigo.fr/services/actualites/le-reseau/reseau-perturbe-samedi-5-decembre-2026",
+   "traite_le": "2026-12-04T08:32:00+01:00",
+   "visuels": [
+    "2026-12-04/irigo-manifestation-05-12-alerte-story.png",
+    "2026-12-04/irigo-manifestation-05-12-alerte-post.png",
+    "2026-12-05/irigo-manifestation-05-12-alerte-story.png"
+   ]
+  }
  ]
 }
