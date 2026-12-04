@@ -6082,5 +6082,17 @@
       "https://ouest-france.fr/monde/inde/sept-suspects-interpelles-apres-la-mort-dau-moins-25-personnes-en-inde-les-victimes-auraient-consomme-de-lalcool-frelate-0af75312-efc9-11f1-8acf-855600396791"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-nigeria-attaque-boko-haram-9-morts",
+    "titre": "Nigeria : au moins neuf morts dans une attaque attribuée à Boko Haram",
+    "portee": "international",
+    "detectee_le": "2026-12-04T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source",
+    "sources": [
+      "https://rtenfrancais.tv/news/140801-nigeria-moins-neuf-morts-dans-attaque-attribuee-boko-haram"
+    ],
+    "plannerUrls": []
   }
 ]
