@@ -6070,5 +6070,17 @@
       "https://www.irrawaddy.com/news/burma/myanmar-regime-airstrikes-kill-32-children-since-genocide-verdict.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-inde-alcool-frelate-25-morts",
+    "titre": "Inde : au moins 25 morts après avoir consommé de l'alcool frelaté, sept suspects interpellés",
+    "portee": "international",
+    "detectee_le": "2026-12-04T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français, une seule source",
+    "sources": [
+      "https://ouest-france.fr/monde/inde/sept-suspects-interpelles-apres-la-mort-dau-moins-25-personnes-en-inde-les-victimes-auraient-consomme-de-lalcool-frelate-0af75312-efc9-11f1-8acf-855600396791"
+    ],
+    "plannerUrls": []
   }
 ]
