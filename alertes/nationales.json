@@ -6118,5 +6118,30 @@
       "https://www.franceinfo.fr/politique/la-france-insoumise/le-militant-suedois-andreas-malm-arrete-et-expulse-de-france-lfi-denonce-un-scandale-politique_8315337.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-kiev-frappe-balistique-soir",
+    "titre": "Kiev : nouvelle frappe de missiles balistiques russes vendredi soir, des blessés",
+    "portee": "international",
+    "detectee_le": "2026-12-04T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : blessés, aucun mort signalé, suite des frappes déjà écartées",
+    "sources": [
+      "https://wtbx.com/2026/12/04/new-russian-attack-on-capital-by-ballistic-missiles-kyiv-mayor-says/",
+      "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-houston-fusillade-4-adjoints-blesses",
+    "titre": "Texas : quatre adjoints du shérif et un enfant blessés par balle près de Houston, le suspect mort",
+    "portee": "international",
+    "detectee_le": "2026-12-04T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers, faible impact pour le public français",
+    "sources": [
+      "https://www.kgns.tv/2026/12/04/4-deputies-have-been-shot-suspect-is-dead-after-standoff-home-texas-authorities-say/"
+    ],
+    "plannerUrls": []
   }
 ]
