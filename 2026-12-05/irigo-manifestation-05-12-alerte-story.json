@@ -1,0 +1,28 @@
+{
+ "modele": "trafic",
+ "tag": "TRAM · BUS · IRIGO",
+ "format": "story",
+ "titre": "Manifestation : tram et bus perturbés aujourd'hui",
+ "blocs": [
+  {
+   "label": "QUAND",
+   "texte": "Aujourd'hui, dès 13h30"
+  },
+  {
+   "label": "OÙ",
+   "texte": "Centre-ville non desservi pendant la manifestation"
+  },
+  {
+   "label": "TRAM",
+   "texte": "Lignes A, B et C : horaires adaptés, coupures dans le centre"
+  },
+  {
+   "label": "BUS",
+   "texte": "Lignes 1 à 11 et E20 adaptées, la 12 circule normalement"
+  },
+  {
+   "label": "EXPRESS ET SUBURBAINS",
+   "texte": "Arrêt Hôtel de Ville non desservi : report à Savary"
+  }
+ ]
+}
