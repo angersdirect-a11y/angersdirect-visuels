@@ -6046,5 +6046,29 @@
       "https://fr.euronews.com/video/2026/12/04/linfo-du-jour-4-decembre-2026-mi-journee"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-kiev-journee-deuil-frappes",
+    "titre": "Kiev : journée de deuil pour les victimes des frappes russes",
+    "portee": "international",
+    "detectee_le": "2026-12-04T16:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite des frappes déjà écartées les 02 et 03/12, pas d'escalade nouvelle",
+    "sources": [
+      "https://www.newsminimalist.com/articles/kyiv-declares-december-4-day-of-mourning-for-victims-of-russian-attacks-efb77cf0"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-birmanie-frappes-32-enfants",
+    "titre": "Birmanie : 32 enfants tués par des frappes aériennes depuis le verdict de génocide",
+    "portee": "international",
+    "detectee_le": "2026-12-04T16:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : bilan cumulé sur plusieurs jours, pas une breaking news ; une seule source",
+    "sources": [
+      "https://www.irrawaddy.com/news/burma/myanmar-regime-airstrikes-kill-32-children-since-genocide-verdict.html"
+    ],
+    "plannerUrls": []
   }
 ]
