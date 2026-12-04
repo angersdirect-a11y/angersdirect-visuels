@@ -1,0 +1,13 @@
+{
+ "sport": "hockey",
+ "competition": "Ligue Magnus",
+ "journee": "21e journée",
+ "dom": {"nom": "Rapaces de Gap", "logo": ""},
+ "ext": {"nom": "Ducs d'Angers", "logo": ""},
+ "date": "CE SOIR",
+ "heure": "20 H 00",
+ "stade": "Alp'Arena, Gap",
+ "diffusion": "Magnus.TV",
+ "live": false,
+ "type": "jdm_story"
+}
