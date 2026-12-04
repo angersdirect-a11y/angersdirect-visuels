@@ -5908,5 +5908,42 @@
       "https://libnanews.com/lessentiel-en-5-minutes-4-decembre-2026-8-h/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-indonesie-papouasie-emeutes-62-morts",
+    "titre": "Indonésie : au moins 62 morts dans des émeutes en Papouasie depuis mardi",
+    "portee": "international",
+    "detectee_le": "2026-12-04T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source (dépêche Reuters), émeutes en cours depuis mardi",
+    "sources": [
+      "https://bdnews24.com/world/south-east-asia/nypcwbsesy",
+      "https://www.usnews.com/news/world/articles/2026-12-04/at-least-62-killed-in-indonesias-papua-riots-police-says"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-russie-sarov-incident-centre-nucleaire",
+    "titre": "Russie : incident grave au centre nucléaire de Sarov, victimes parmi le personnel",
+    "portee": "international",
+    "detectee_le": "2026-12-04T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source, aucun bilan officiel chiffré",
+    "sources": [
+      "https://www.jpost.com/international/article-917098"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-italie-greve-generale",
+    "titre": "Italie : grève générale ce vendredi 4 décembre",
+    "portee": "international",
+    "detectee_le": "2026-12-04T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, événement prévu",
+    "sources": [
+      "https://theflightclub.it/fr/2026/12/greve-generale-confirmee-vendredi-4-decembre-dans-le-secteur-aerien"
+    ],
+    "plannerUrls": []
   }
 ]
