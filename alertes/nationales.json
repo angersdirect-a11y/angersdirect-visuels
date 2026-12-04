@@ -5973,5 +5973,41 @@
       "https://www.live5news.com/2026/12/04/small-plane-crashes-into-texas-home-during-training-flight-killing-2/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-riyad-missile-houthi-intercepte",
+    "titre": "Riyad : un missile de croisière houthi intercepté",
+    "portee": "international",
+    "detectee_le": "2026-12-04T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-bitcoin-plus-bas-deux-ans",
+    "titre": "Bitcoin : chute à un plus bas de deux ans",
+    "portee": "international",
+    "detectee_le": "2026-12-04T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-4th-060032338.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-armenie-controle-frontieres-2029",
+    "titre": "L'Arménie veut contrôler seule ses frontières avec la Turquie et l'Iran d'ici 2029",
+    "portee": "international",
+    "detectee_le": "2026-12-04T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://news.theater-strategy.org/fr/headlines/2026-12-04"
+    ],
+    "plannerUrls": []
   }
 ]
