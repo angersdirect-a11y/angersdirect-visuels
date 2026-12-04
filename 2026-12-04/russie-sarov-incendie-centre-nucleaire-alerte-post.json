@@ -1,0 +1,20 @@
+{
+ "modele": "info",
+ "tag": "INTERNATIONAL",
+ "titre": "Russie : cinq morts dans un incendie au centre nucléaire de Sarov",
+ "format": "post",
+ "blocs": [
+  {
+   "label": "QUOI",
+   "texte": "Un incendie jeudi soir, sur un site de production non nucléaire du centre."
+  },
+  {
+   "label": "BILAN",
+   "texte": "Cinq employés tués, selon le ministère russe des Situations d'urgence."
+  },
+  {
+   "label": "ET APRÈS",
+   "texte": "Aucune menace pour la population, selon les autorités. Une enquête est en cours."
+  }
+ ]
+}

@@ -5924,13 +5924,17 @@
   },
   {
     "id": "2026-12-04-russie-sarov-incident-centre-nucleaire",
-    "titre": "Russie : incident grave au centre nucléaire de Sarov, victimes parmi le personnel",
+    "titre": "Russie : cinq morts dans un incendie au centre nucléaire de Sarov",
     "portee": "international",
-    "detectee_le": "2026-12-04T10:25:00+01:00",
-    "statut": "ignoree",
-    "raison": "une seule source, aucun bilan officiel chiffré",
+    "detectee_le": "2026-12-04T11:25:00+01:00",
+    "statut": "proposee",
+    "raison": "fait nouveau : bilan officiel de 5 morts (ministère russe des Situations d'urgence), recoupé Reuters, AP, franceinfo",
     "sources": [
-      "https://www.jpost.com/international/article-917098"
+      "https://www.jpost.com/international/article-917098",
+      "https://www.boursorama.com/actualite-economique/actualites/russie-un-incident-grave-dans-un-centre-de-recherche-nucleaire-fait-cinq-morts-interfax-41602e17eb99cdfe99c09e2de8510098",
+      "https://www.yahoo.com/news/world/article/5-people-dead-after-fire-at-russian-nuclear-research-center-no-threat-to-public-says-emergency-ministry-091427497.html",
+      "https://www.franceinfo.fr/monde/russie/direct-incendie-sur-un-site-nucleaire-russe-l-incident-a-fait-cinq-morts-selon-les-services-de-secours_8313933.html",
+      "https://1news.az/en/news/20261204120006853-Russian-Emergencies-Ministry-Five-people-killed-in-an-emergency-at-the-nuclear-center-in-Sarov-UPDATED"
     ],
     "plannerUrls": []
   },
