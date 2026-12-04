@@ -1,0 +1,24 @@
+{
+ "rubrique": "VILLE",
+ "chiffre": "22 DÉC.",
+ "titre": "Urbanisme : on change de guichet en ligne",
+ "paragraphes": [
+  {
+   "label": "FERMETURE",
+   "texte": "Jeudi 17 décembre à 17h, l'ancien guichet ferme jusqu'au 22 au matin."
+  },
+  {
+   "label": "NOUVEAU GUICHET",
+   "texte": "Mardi 22 décembre sur e-permis.fr, pour les 29 communes de l'agglo."
+  },
+  {
+   "label": "DOSSIER EN COURS",
+   "texte": "Vous aviez un compte ? Un mail vous dira comment récupérer votre dossier."
+  },
+  {
+   "label": "PAPIER",
+   "texte": "Toujours possible pour les particuliers, pas pour les pros."
+  }
+ ],
+ "page": ""
+}

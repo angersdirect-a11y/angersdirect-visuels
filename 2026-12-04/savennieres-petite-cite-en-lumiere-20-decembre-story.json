@@ -1,0 +1,28 @@
+{
+ "photo": "outils/photos/marche-noel-bougies-stand.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Savennières en lumière",
+ "points": [
+  {
+   "chiffre": "20 DÉC.",
+   "texte": "Dimanche, dans le cœur du bourg de Savennières"
+  },
+  {
+   "chiffre": "15H",
+   "texte": "Marché de Noël place de l'Église, église illuminée"
+  },
+  {
+   "chiffre": "NUIT",
+   "texte": "Le bourg éclairé aux bougies et aux flambeaux"
+  },
+  {
+   "chiffre": "0 €",
+   "texte": "Accès gratuit, pour tous les publics"
+  }
+ ],
+ "encart": {
+  "label": "LE SPECTACLE",
+  "texte": "Les lutins steampunk de la compagnie Taprobane clôturent la journée."
+ }
+}

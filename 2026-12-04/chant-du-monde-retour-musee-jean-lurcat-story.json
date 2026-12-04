@@ -1,0 +1,28 @@
+{
+ "photo": "outils/photos/musee-jean-lurcat-angers.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Le Chant du Monde est de retour",
+ "points": [
+  {
+   "chiffre": "343 m²",
+   "texte": "De tapisserie, dans l'ancienne salle des malades"
+  },
+  {
+   "chiffre": "3 DÉC.",
+   "texte": "De nouveau visible au public depuis ce jeudi"
+  },
+  {
+   "chiffre": "1999",
+   "texte": "Son dernier voyage avant Aubusson : Hiroshima"
+  },
+  {
+   "chiffre": "73 757",
+   "texte": "Visiteurs pour l'exposition Tolkien, un record"
+  }
+ ],
+ "encart": {
+  "label": "CE QUI CHANGE",
+  "texte": "Un nouvel accrochage, adapté aux normes de conservation actuelles."
+ }
+}
