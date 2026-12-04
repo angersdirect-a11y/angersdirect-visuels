@@ -1,0 +1,29 @@
+{
+ "photo": "outils/sel/deprime-pere-noel-la-seguiniere-theatre.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "La déprime du père Noël",
+ "points": [
+  {
+   "chiffre": "18H",
+   "texte": "Samedi 5 décembre, à La Séguinière"
+  },
+  {
+   "chiffre": "45 MIN",
+   "texte": "Au plus : une pièce tout public, à voir en famille"
+  },
+  {
+   "chiffre": "3-8 €",
+   "texte": "Trois tarifs : 3 €, 5 € ou 8 €"
+  },
+  {
+   "chiffre": "17H30",
+   "texte": "Inscription sur place, 30 minutes avant"
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ },
+ "logo": "bas"
+}
