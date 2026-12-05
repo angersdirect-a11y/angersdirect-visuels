@@ -6143,5 +6143,82 @@
       "https://www.kgns.tv/2026/12/04/4-deputies-have-been-shot-suspect-is-dead-after-standoff-home-texas-authorities-say/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-05-chine-incendie-tunnel-jikeng-fujian",
+    "titre": "Chine : incendie meurtrier dans le tunnel autoroutier de Jikeng (Fujian)",
+    "portee": "international",
+    "detectee_le": "2026-12-05T07:25:00+01:00",
+    "statut": "proposee",
+    "sources": [
+      "https://www.cnews.fr/monde/2026-12-05/chine-au-moins-26-morts-apres-un-incendie-dans-un-tunnel-autoroutier-1966617",
+      "https://www.ouest-france.fr/monde/chine/un-incendie-dans-un-tunnel-autoroutier-en-chine-fait-au-moins-22-morts-6e06b15c-f04e-11f1-bc2f-c3f38f7e51a5"
+    ],
+    "plannerUrls": [],
+    "raison": "déjà proposée par le passage de 07h25 (visuels chine-incendie-tunnel-fujian-alerte), notée ici pour ne pas la reproposer"
+  },
+  {
+    "id": "2026-12-04-f16-americain-abattu-ormuz",
+    "titre": "Un F-16 américain tombe près du détroit d'Ormuz, le pilote secouru",
+    "portee": "international",
+    "detectee_le": "2026-12-05T08:25:00+01:00",
+    "statut": "ignoree",
+    "sources": [
+      "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+      "https://airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat",
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+    ],
+    "plannerUrls": [],
+    "raison": "trop mineur : suite d'une guerre en cours, aucune victime, cause non établie ; hors fenêtre 3h (révélé vers 00h20 heure de Paris)"
+  },
+  {
+    "id": "2026-12-05-pakistan-reko-diq-otages-mine",
+    "titre": "Pakistan : prise d'otages étrangers dans la mine de Reko Diq (Baloutchistan)",
+    "portee": "international",
+    "detectee_le": "2026-12-05T08:25:00+01:00",
+    "statut": "ignoree",
+    "sources": [
+      "https://abcnews.com/International/wireStory/gunmen-attack-copper-gold-mine-pakistan-foreign-hostages-138685455",
+      "https://www.malaymail.com/news/world/2026/12/05/pakistan-militants-seize-foreign-hostages-in-attack-on-canadian-run-mine/246025",
+      "https://www.arabnews.com/world/militants-take-hostages-in-pakistan-mining-camp-attack-3015292"
+    ],
+    "plannerUrls": [],
+    "raison": "trop mineur pour le public français (aucun Français signalé) ; nombre d'otages contradictoire (3-4 selon l'armée, environ 30 selon l'Australie), aucun bilan officiel ; à réexaminer seulement si issue majeure"
+  },
+  {
+    "id": "2026-12-05-tunisie-mahdia-23-corps-migrants",
+    "titre": "Tunisie : 23 corps de migrants repêchés après un naufrage au large de Mahdia",
+    "portee": "international",
+    "detectee_le": "2026-12-05T08:25:00+01:00",
+    "statut": "ignoree",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+    ],
+    "plannerUrls": [],
+    "raison": "une seule source"
+  },
+  {
+    "id": "2026-12-05-etats-unis-execution-nidal-hasan",
+    "titre": "États-Unis : la Cour suprême ouvre la voie à l'exécution de Nidal Hasan",
+    "portee": "international",
+    "detectee_le": "2026-12-05T08:25:00+01:00",
+    "statut": "ignoree",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+    ],
+    "plannerUrls": [],
+    "raison": "trop mineur, une seule source"
+  },
+  {
+    "id": "2026-12-04-john-bolton-condamne",
+    "titre": "États-Unis : John Bolton condamné à six mois de prison",
+    "portee": "international",
+    "detectee_le": "2026-12-05T08:25:00+01:00",
+    "statut": "ignoree",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+    ],
+    "plannerUrls": [],
+    "raison": "trop mineur"
   }
 ]
