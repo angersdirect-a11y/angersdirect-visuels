@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maquette · Page newsletter Angers Direct</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--nuit:#0F1B2D;--bleu:#1C8FE3;--bleu2:#1665D8;--gris:#5A6575;--fond:#F4F6F9;--rose:#B0204F}
+*{box-sizing:border-box}body{margin:0;background:#E9EDF2;font-family:Barlow,Arial,sans-serif;color:var(--nuit)}
+.planche{display:flex;gap:40px;padding:40px;align-items:flex-start;justify-content:center;flex-wrap:wrap}
+.col h3{font-family:'Barlow Condensed';font-weight:600;letter-spacing:1.5px;text-transform:uppercase;font-size:15px;color:var(--gris);margin:0 0 12px;text-align:center}
+.tel{width:390px;background:#fff;border-radius:34px;overflow:hidden;box-shadow:0 20px 50px rgba(15,27,45,.18);border:10px solid #111;position:relative}
+.tel .ecran{height:780px;overflow:hidden;position:relative}
+.barre{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid #E3E8EF}
+.barre img{height:30px}.burger{width:22px;height:2px;background:var(--nuit);box-shadow:0 7px 0 var(--nuit),0 -7px 0 var(--nuit)}
+.etiq{display:inline-block;position:relative;background:linear-gradient(110deg,var(--bleu2),var(--bleu));color:#fff;font-family:'Barlow Condensed';font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:7px 14px;font-size:15px;margin-right:12px}
+.etiq:after{content:"";position:absolute;right:-12px;top:0;border-top:32px solid var(--bleu);border-right:12px solid transparent}
+.hero{position:relative;height:300px;background:url('https://angersdirect.fr/__l5e/assets-v1/aa903383-7640-483b-9e47-50058fce5cb2/angers-vue-aerienne-cadree.jpg') center/cover}
+.hero .voile{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,27,45,.35) 0%,rgba(15,27,45,.92) 85%)}
+.hero .txt{position:absolute;left:20px;right:20px;bottom:22px;color:#fff}
+.hero h1{font-family:'Barlow Condensed';font-weight:700;font-size:34px;line-height:36px;margin:14px 0 8px}
+.hero p{margin:0;font-size:16px;line-height:23px;color:#DCE6F2}
+.form{padding:22px 20px 10px}
+.champ{width:100%;height:52px;border:1.5px solid #C9D3DF;padding:0 16px;font-family:Barlow;font-size:17px;color:var(--nuit);border-radius:0}
+.champ::placeholder{color:#8A95A5}
+.btn{display:block;width:100%;height:52px;margin-top:10px;border:0;background:linear-gradient(110deg,var(--bleu2),var(--bleu));color:#fff;font-family:'Barlow Condensed';font-weight:700;font-size:19px;letter-spacing:1.5px;text-transform:uppercase}
+.consent{display:flex;gap:10px;margin-top:12px;font-size:13px;line-height:18px;color:var(--gris)}
+.consent span.case{flex:0 0 18px;height:18px;border:1.5px solid #9AA6B6;margin-top:1px}
+.reassure{margin-top:10px;font-size:13px;color:var(--gris);text-align:center}
+.bloc{padding:22px 20px}
+.bloc h2{font-family:'Barlow Condensed';font-weight:700;font-size:22px;margin:0 0 14px;text-transform:uppercase;letter-spacing:1px}
+.item{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid #E3E8EF}
+.item:last-child{border:0}
+.num{font-family:'Barlow Condensed';font-weight:700;font-size:26px;color:var(--bleu);min-width:32px}
+.item b{font-family:'Barlow Condensed';font-weight:600;font-size:18px;display:block}
+.item small{font-size:14px;color:var(--gris);line-height:19px}
+/* article */
+.art-img{height:210px;background:url('https://angersdirect.fr/api/public/newsletter-photo/ad2aeb77-2661-48fe-b68a-6f8589c298ff/b6129fd8-d1e7-45ff-8cee-5d975ed81cff.webp?w=512&h=288&x=50&y=50') center/cover}
+.rub{display:inline-block;background:linear-gradient(110deg,#C27A12,#E3A33B);color:#fff;font-family:'Barlow Condensed';font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:13px;padding:4px 10px;margin:-13px 0 0 20px;position:relative}
+.art h1{font-family:'Barlow Condensed';font-weight:700;font-size:30px;line-height:33px;margin:12px 20px 10px}
+.art p{margin:0 20px 14px;font-size:17px;line-height:27px;color:#2C3848}
+.gris{height:12px;background:#EEF1F5;margin:10px 20px;border-radius:2px}
+.gris.c{width:70%}
+/* bandeau mobile */
+.bandeau{position:absolute;left:0;right:0;bottom:0;background:var(--nuit);color:#fff;padding:14px 16px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 -6px 20px rgba(0,0,0,.2)}
+.bandeau .t{flex:1;font-size:14px;line-height:19px}
+.bandeau .t b{display:block;font-family:'Barlow Condensed';font-weight:700;font-size:17px;letter-spacing:.5px;text-transform:uppercase;color:#fff}
+.bandeau .s{background:linear-gradient(110deg,var(--bleu2),var(--bleu));font-family:'Barlow Condensed';font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:11px 14px;font-size:15px;white-space:nowrap}
+.bandeau .x{position:absolute;top:6px;right:9px;color:#8EA0B8;font-size:16px}
+/* encart fin d'article */
+.encart{margin:8px 20px 20px;background:var(--fond);border-left:4px solid var(--bleu);padding:20px 18px}
+.encart .k{font-family:'Barlow Condensed';font-weight:600;letter-spacing:2px;text-transform:uppercase;font-size:13px;color:var(--bleu2)}
+.encart h2{font-family:'Barlow Condensed';font-weight:700;font-size:24px;line-height:27px;margin:6px 0 8px}
+.encart p{margin:0 0 14px;font-size:15px;line-height:22px;color:var(--gris)}
+.encart .ligne{display:flex}.encart .ligne .champ{height:48px;font-size:16px}.encart .ligne .btn{width:auto;margin:0;height:48px;padding:0 16px;font-size:16px}
+.note{max-width:1300px;margin:0 auto 40px;padding:0 40px;font-size:15px;color:var(--gris);line-height:22px}
+</style></head><body>
+<div class="planche">
+
+<div class="col"><h3>1 · Page angersdirect.fr/newsletter</h3>
+<div class="tel"><div class="ecran">
+ <div class="barre"><img src="https://raw.githubusercontent.com/angersdirect-a11y/angersdirect-visuels/main/newsletter/logos/logo-bleu-transparent-email.png" alt="Angers Direct"><div class="burger"></div></div>
+ <div class="hero"><div class="voile"></div><div class="txt">
+  <span class="etiq">Le Brief du samedi</span>
+  <h1>L'essentiel d'Angers, chaque samedi matin</h1>
+  <p>L'actu qui compte, les sorties du week-end et le sport angevin, à lire en 5 minutes.</p>
+ </div></div>
+ <div class="form">
+  <input class="champ" placeholder="Votre adresse e-mail">
+  <button class="btn">Je m'abonne, c'est gratuit</button>
+  <div class="consent"><span class="case"></span><span>J'accepte de recevoir le Brief d'Angers Direct. Désinscription en un clic, adresse jamais revendue.</span></div>
+ </div>
+ <div class="bloc"><h2>Ce que vous recevez</h2>
+  <div class="item"><span class="num">01</span><div><b>L'actu angevine de la semaine</b><small>Ce qui a vraiment compté, trié pour vous.</small></div></div>
+  <div class="item"><span class="num">02</span><div><b>Les sorties du week-end</b><small>Concerts, marchés, expos, idées en famille.</small></div></div>
+  <div class="item"><span class="num">03</span><div><b>Le sport angevin</b><small>SCO, Ducs, EAB, Loups : scores et prochains matchs.</small></div></div>
+ </div>
+</div></div></div>
+
+<div class="col"><h3>2 · Bandeau en bas des articles (mobile)</h3>
+<div class="tel"><div class="ecran art">
+ <div class="barre"><img src="https://raw.githubusercontent.com/angersdirect-a11y/angersdirect-visuels/main/newsletter/logos/logo-bleu-transparent-email.png" alt="Angers Direct"><div class="burger"></div></div>
+ <div class="art-img"></div><span class="rub">Économie</span>
+ <h1>Le BHV d'Angers retrouve son éclat avant Noël</h1>
+ <p>Arrivé le 16 novembre, le nouveau directeur remplit à nouveau les rayons du magasin de la place du Ralliement…</p>
+ <div class="gris"></div><div class="gris"></div><div class="gris c"></div><div class="gris"></div><div class="gris c"></div>
+ <div class="bandeau"><span class="x">✕</span>
+  <div class="t"><b>Le Brief du samedi</b>L'essentiel d'Angers dans votre boîte mail</div>
+  <span class="s">S'abonner</span>
+ </div>
+</div></div></div>
+
+<div class="col"><h3>3 · Encart à la fin de chaque article</h3>
+<div class="tel"><div class="ecran art">
+ <div class="barre"><img src="https://raw.githubusercontent.com/angersdirect-a11y/angersdirect-visuels/main/newsletter/logos/logo-bleu-transparent-email.png" alt="Angers Direct"><div class="burger"></div></div>
+ <div class="gris"></div><div class="gris c"></div><div class="gris"></div><div class="gris"></div><div class="gris c"></div><div class="gris"></div><div class="gris c"></div>
+ <p style="margin-top:18px">Le magasin ouvre aussi les dimanches 6, 13 et 20 décembre, de 11h à 19h.</p>
+ <div class="encart">
+  <div class="k">Le Brief du samedi</div>
+  <h2>Vous avez aimé cet article ?</h2>
+  <p>Recevez chaque samedi matin l'essentiel de l'actu angevine, les sorties du week-end et le sport. Gratuit.</p>
+  <div class="ligne"><input class="champ" placeholder="Votre e-mail"><button class="btn">OK</button></div>
+ </div>
+ <div class="gris"></div><div class="gris c"></div>
+</div></div></div>
+
+</div>
+<div class="note"><b>Maquette, rien n'est publié.</b> 1 · une page simple à mettre en lien partout (bio Instagram et TikTok, Facebook, carte de fin des vidéos, QR code). 2 · un bandeau discret en bas de l'écran sur mobile, qu'on ferme d'une croix et qui ne revient pas pendant 30 jours. 3 · un encadré à la fin de chaque article, à la place du formulaire actuel.</div>
+</body></html>
