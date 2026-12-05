@@ -6307,5 +6307,30 @@
       "https://watchers.news/2026/12/05/strong-and-shallow-m6-1-earthquake-hits-southern-east-pacific-rise"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-01-russie-ryazan-avion-chasse-immeuble",
+    "titre": "Russie : un avion de chasse se serait écrasé sur une maison près de Riazan",
+    "portee": "international",
+    "detectee_le": "2026-12-05T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre 3h (survenu le 1er décembre) ; aucun bilan officiel, sources non concordantes",
+    "sources": [
+      "https://www.kyivpost.com/post/92141",
+      "https://english.nv.ua/nation/fighter-jet-may-have-crashed-into-home-in-russia-s-ryazan-oblast-near-dyagilevo-air-base-50665412.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-05-finistere-incendie-appartement-mortel",
+    "titre": "Finistère : un homme meurt dans l'incendie de son appartement",
+    "portee": "france",
+    "detectee_le": "2026-12-05T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers local",
+    "sources": [
+      "https://www.ouest-france.fr/faits-divers/incendie/les-pompiers-ont-du-forcer-la-porte-pour-entrer-en-finistere-un-homme-meurt-dans-lincendie-de-son-appartement-da1d84be-f0a4-11f1-bc2f-c3f38f7e51a5"
+    ],
+    "plannerUrls": []
   }
 ]
