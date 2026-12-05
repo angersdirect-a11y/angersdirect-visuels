@@ -6282,5 +6282,30 @@
       "https://www.titrespresse.com/31795572603/guy-coponet-saint"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-05-ukraine-frappes-12-morts-barrage",
+    "titre": "Ukraine : au moins 12 morts dans des frappes russes, un barrage visé",
+    "portee": "international",
+    "detectee_le": "2026-12-05T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite des frappes déjà écartées les jours précédents, pas d'escalade nouvelle ; hors fenêtre 3h (vers 14h45)",
+    "sources": [
+      "https://gvwire.com/2026/12/05/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted/",
+      "https://www.boursorama.com/actualite-economique/actualites/ukraine-au-moins-huit-morts-dans-des-frappes-russes-a64109e803de0c23a567a0ab495a7f06"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-05-seisme-6-1-dorsale-pacifique-est",
+    "titre": "Séisme de magnitude 6,1 sur la dorsale du Pacifique Est",
+    "portee": "international",
+    "detectee_le": "2026-12-05T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : zone océanique isolée, aucune victime, pas d'alerte tsunami",
+    "sources": [
+      "https://watchers.news/2026/12/05/strong-and-shallow-m6-1-earthquake-hits-southern-east-pacific-rise"
+    ],
+    "plannerUrls": []
   }
 ]
