@@ -6180,10 +6180,12 @@
     "sources": [
       "https://abcnews.com/International/wireStory/gunmen-attack-copper-gold-mine-pakistan-foreign-hostages-138685455",
       "https://www.malaymail.com/news/world/2026/12/05/pakistan-militants-seize-foreign-hostages-in-attack-on-canadian-run-mine/246025",
-      "https://www.arabnews.com/world/militants-take-hostages-in-pakistan-mining-camp-attack-3015292"
+      "https://www.arabnews.com/world/militants-take-hostages-in-pakistan-mining-camp-attack-3015292",
+      "https://www.dawn.com/news/2049174",
+      "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
     ],
     "plannerUrls": [],
-    "raison": "trop mineur pour le public français (aucun Français signalé) ; nombre d'otages contradictoire (3-4 selon l'armée, environ 30 selon l'Australie), aucun bilan officiel ; à réexaminer seulement si issue majeure"
+    "raison": "trop mineur pour le public français (aucun Français signalé) ; nombre d'otages contradictoire (3-4 selon l'armée, environ 30 selon l'Australie), aucun bilan officiel ; à réexaminer seulement si issue majeure ; 10h25 : au moins 5 morts selon le gouvernement pakistanais, prise d'otages toujours en cours, nombre d'otages toujours contradictoire, aucun Français signalé : maintenu écarté"
   },
   {
     "id": "2026-12-05-tunisie-mahdia-23-corps-migrants",
@@ -6256,5 +6258,17 @@
       "https://www.aa.com.tr/en/asia-pacific/magnitude-64-earthquake-strikes-fiji-region/4148541"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-05-lyon-greve-tcl-fete-lumieres",
+    "titre": "Lyon : grève TCL le premier soir de la Fête des Lumières",
+    "portee": "france",
+    "detectee_le": "2026-12-05T10:25:00+01:00",
+    "statut": "ignoree",
+    "sources": [
+      "https://www.lyonmag.com/article/155269/fete-des-lumieres-2026-greve-tcl-le-metro-b-a-l-arret-et-le-chaos-annonce-pour-samedi"
+    ],
+    "plannerUrls": [],
+    "raison": "trop mineur : grève locale, pas de paralysie nationale"
   }
 ]
