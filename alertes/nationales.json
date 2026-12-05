@@ -6270,5 +6270,17 @@
     ],
     "plannerUrls": [],
     "raison": "trop mineur : grève locale, pas de paralysie nationale"
+  },
+  {
+    "id": "2026-12-05-mort-guy-coponet",
+    "titre": "Mort de Guy Coponet, rescapé de l'attentat de Saint-Étienne-du-Rouvray",
+    "portee": "france",
+    "detectee_le": "2026-12-05T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas une personnalité de tout premier plan, une seule source (agrégateur)",
+    "sources": [
+      "https://www.titrespresse.com/31795572603/guy-coponet-saint"
+    ],
+    "plannerUrls": []
   }
 ]
