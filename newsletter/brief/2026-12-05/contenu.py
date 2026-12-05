@@ -25,7 +25,7 @@ SPORT = dict(sport="Football · Ligue 1", club="Angers SCO", logo="logo-angers-s
     article=dict(url=SITE+"/sport/ducs-angers-gap-3-1-ligue-magnus",
         titre="Hockey : les Ducs d’Angers s’imposent 3-2 à Gap",
         texte="Charbonneau et Prapavessis ont marqué vendredi soir à l’Alp’Arena, avant un dernier but dans la cage vide. Deuxième victoire en quatre jours pour les Ducs, attendus dimanche à Briançon (17h30)."))
-SORTIR = [("5","DÉC.","https://angersdirect.fr/api/public/medias/article-photos/ad2aeb77-2661-48fe-b68a-6f8589c298ff/14a27dc0-fa0c-4e34-8824-f5c8ca7f3721.webp","Nos idées pour le week-end","Village de Noël à Trélazé, ONPL, SCO Handball",
+SORTIR = [("6","DÉC.","sortir-onpl.jpg","Le concert de Noël de l’ONPL","Centre de congrès · dimanche 17h",
            SITE+"/culture/que-faire-angers-week-end-5-6-decembre-2026"),
           ("5","DÉC.","https://angersdirect.fr/api/public/medias/article-photos/ad2aeb77-2661-48fe-b68a-6f8589c298ff/ae705bdb-ca14-4e3c-933b-a5d6e297af89.webp","La déprime du père Noël","Théâtre · La Séguinière",
            SITE+"/culture/deprime-pere-noel-la-seguiniere-theatre")]
