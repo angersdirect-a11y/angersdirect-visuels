@@ -31,4 +31,4 @@ SORTIR = [("5","DÉC.","sortir-trelaze.jpg","Nos idées pour le week-end","Villa
            SITE+"/culture/deprime-pere-noel-la-seguiniere-theatre")]
 METEO = "📅&nbsp; Semaine du 30 novembre au 5 décembre"
 DATE_TXT, EDITION = "Samedi 5 décembre 2026", "Édition n°&nbsp;3"
-PREHEADER = "Le BHV d’Angers relancé avant Noël, le SCO à Monaco ce soir, les Ducs gagnent à Gap : l’essentiel de la semaine."
+PREHEADER = "Week-end Téléthon : donnez au 3637. Le BHV d’Angers relancé avant Noël, le SCO à Monaco ce soir : l’essentiel de la semaine."
