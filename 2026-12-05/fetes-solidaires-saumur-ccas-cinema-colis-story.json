@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/fetes-solidaires-saumur-ccas-cinema-colis.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Fêtes solidaires à Saumur",
+ "points": [
+  {
+   "chiffre": "61",
+   "texte": "personnes à la séance d'Astérix au Grand Palace"
+  },
+  {
+   "chiffre": "219",
+   "texte": "colis remis salle des Hauts Quartiers"
+  },
+  {
+   "chiffre": "54",
+   "texte": "colis pour les enfants et les bébés, 165 pour les adultes"
+  },
+  {
+   "chiffre": "503 €",
+   "texte": "quotient familial maximum pour en bénéficier"
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/bourse-jouets-solidaire-bagneux-saumur-5-decembre.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Bourse aux jouets à Bagneux",
+ "points": [
+  {
+   "chiffre": "17h30",
+   "texte": "fin de la vente, samedi chez la Croix-Rouge à Bagneux"
+  },
+  {
+   "chiffre": "2e main",
+   "texte": "jeux, peluches et jouets vendus à petits prix"
+  },
+  {
+   "chiffre": "3",
+   "texte": "associations se partagent les recettes"
+  },
+  {
+   "chiffre": "Nov.",
+   "texte": "les jouets viennent d'une collecte organisée en novembre"
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
