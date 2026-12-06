@@ -6673,5 +6673,41 @@
    "https://www.ici.fr/provence-alpes-cote-d-azur/vaucluse-84/cadenet/une-femme-de-61-ans-meurt-piegee-dans-sa-voiture-tombee-dans-la-durance-entre-le-vaucluse-et-les-bouches-du-rhone-9483280"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-06-eisenkot-forme-gouvernement",
+  "titre": "Israël : Gadi Eisenkot annonce avoir formé un gouvernement",
+  "portee": "international",
+  "detectee_le": "2026-12-06T23:25:00+01:00",
+  "statut": "ignoree",
+  "raison": "conflit israélo-palestinien",
+  "sources": [
+   "https://fr.news.yahoo.com/sport/isra%C3%ABl-gadi-eisenkot-annonce-avoir-194337401.html"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-06-ormuz-cinq-navires-en-feu",
+  "titre": "Ormuz : cinq navires en feu selon les Gardiens de la révolution",
+  "portee": "international",
+  "detectee_le": "2026-12-06T23:25:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur, une seule source : revendication iranienne non recoupée, aucun bilan, suite d'une guerre en cours",
+  "sources": [
+   "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-06-melenchon-bfmtv-meeting",
+  "titre": "BFMTV coupe le discours de Jean-Luc Mélenchon en meeting",
+  "portee": "france",
+  "detectee_le": "2026-12-06T23:25:00+01:00",
+  "statut": "ignoree",
+  "raison": "campagne politique",
+  "sources": [
+   "https://www.ozap.com/actu/ces-accusations-sont-dune-extreme-gravite-bfmtv-interrompt-le-discours-de-jean-luc-melenchon-en-plein-meeting-et-denonce-des-attaques-contre-la-liberte-de-la-presse/658314"
+  ],
+  "plannerUrls": []
  }
 ]
