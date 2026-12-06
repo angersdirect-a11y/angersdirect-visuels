@@ -6381,5 +6381,65 @@
       "https://sevenradio.fr/2026/12/06/drame-au-relecq-kerhuon-un-homme-poignarde-a-larc-en-pleine-rue/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-rdc-ebola-deux-convoyeurs-tues",
+    "titre": "RDC : deux convoyeurs de matériel anti-Ebola tués dans une attaque",
+    "portee": "international",
+    "detectee_le": "2026-12-06T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.yahoo.com/news/articles/two-workers-transporting-ebola-supplies-104617045.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-ukraine-saint-nicolas-24-blesses",
+    "titre": "Ukraine : au moins 24 blessés dans des attaques russes le jour de la Saint-Nicolas",
+    "portee": "international",
+    "detectee_le": "2026-12-06T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://united24media.com/war-in-ukraine/on-st-nicholas-day-russian-attacks-across-ukraine-leave-at-least-24-injured-including-four-children-24986"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-gaza-chef-branche-armee-hamas",
+    "titre": "Gaza : frappe visant le chef de la branche armée du Hamas",
+    "portee": "international",
+    "detectee_le": "2026-12-06T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-presidentielle-meetings-glucksmann-roussel",
+    "titre": "Présidentielle 2027 : meetings de Raphaël Glucksmann et Fabien Roussel",
+    "portee": "france",
+    "detectee_le": "2026-12-06T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "campagne politique",
+    "sources": [
+      "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-indonesie-seisme-5-6-java-est",
+    "titre": "Indonésie : séisme de magnitude 5,6 près de l'est de Java",
+    "portee": "international",
+    "detectee_le": "2026-12-06T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://quakemap24.com/en/event/da1b1e44fcba9322fcb298b03f6970d5685b864e/earthquake-m5-6-east-java-2026-12-06"
+    ],
+    "plannerUrls": []
   }
 ]
