@@ -6562,5 +6562,42 @@
       "https://www.titrespresse.com/31915642603/seine-marne-champagne"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-riyad-tour-al-faisaliah-drone-houthis",
+    "titre": "Riyad : la tour Al Faisaliah touchée par un drone revendiqué par les Houthis",
+    "portee": "international",
+    "raison": "trop mineur : aucun blessé selon la coalition, dégâts limités, attaque d'une série en cours depuis juillet",
+    "sources": [
+      "https://www.thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning/",
+      "https://www.dhnet.be/dernieres-depeches/2026/12/06/conflit-au-yemen-la-coalition-anti-houthis-confirme-quune-tour-de-riyad-a-ete-touchee-par-un-projectile-2-QSU33KVY7NHYPKYJEVNT4Q5VNM/"
+    ],
+    "detectee_le": "2026-12-06T19:25:00+01:00",
+    "statut": "ignoree",
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-paris-rupture-canalisation-tour-eiffel",
+    "titre": "Paris : rupture d'une canalisation d'eau près de la tour Eiffel",
+    "portee": "france",
+    "raison": "trop mineur : perturbation locale ; une seule source lisible",
+    "sources": [
+      "https://www.titrespresse.com/31940102603/soir-europe-info"
+    ],
+    "detectee_le": "2026-12-06T19:25:00+01:00",
+    "statut": "ignoree",
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-04-madagascar-mandat-arret-rajoelina",
+    "titre": "Madagascar : mandat d'arrêt international contre l'ex-président Andry Rajoelina",
+    "portee": "international",
+    "raison": "trop mineur ; hors fenêtre 3h (émis le 4 décembre)",
+    "sources": [
+      "https://www.africanews.com/2026/12/04/rajoelina-faces-international-warrant-over-planes-sent-to-iran/"
+    ],
+    "detectee_le": "2026-12-06T19:25:00+01:00",
+    "statut": "ignoree",
+    "plannerUrls": []
   }
 ]
