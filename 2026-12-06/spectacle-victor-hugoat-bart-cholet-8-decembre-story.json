@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/spectacle-victor-hugoat-bart-cholet-8-decembre.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Victor Hugo passe au rap à Cholet",
+ "points": [
+  {"chiffre": "20h", "texte": "mardi 8 décembre, seul-en-scène de Bart à Cholet"},
+  {"chiffre": "1h15", "texte": "entre conférence humoristique, rap et personnages"},
+  {"chiffre": "11 ans", "texte": "l'âge à partir duquel le spectacle est accessible"},
+  {"chiffre": "17 €", "texte": "en plein tarif, 13 € partenaire, 9 € réduit"}
+ ],
+ "encart": {"label": "TOUT SAVOIR", "texte": "L'article complet sur angersdirect.fr"}
+}

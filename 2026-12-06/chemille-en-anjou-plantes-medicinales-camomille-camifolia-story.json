@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/chemille-en-anjou-plantes-medicinales-camomille-camifolia.jpg",
+ "credit": "",
+ "rubrique": "ÉCONOMIE",
+ "titre": "Chemillé, terre de plantes médicinales",
+ "points": [
+  {"chiffre": "150 ans", "texte": "de culture des plantes médicinales dans le Chemillois"},
+  {"chiffre": "1880", "texte": "les années du phylloxéra : des vignerons misent sur la camomille"},
+  {"chiffre": "500", "texte": "espèces au jardin Camifolia, sur 3,5 hectares"},
+  {"chiffre": "800", "texte": "plantes travaillées par Cailleau Herboristerie"}
+ ],
+ "encart": {"label": "TOUT SAVOIR", "texte": "L'article complet sur angersdirect.fr"}
+}
