@@ -6332,5 +6332,30 @@
       "https://www.ouest-france.fr/faits-divers/incendie/les-pompiers-ont-du-forcer-la-porte-pour-entrer-en-finistere-un-homme-meurt-dans-lincendie-de-son-appartement-da1d84be-f0a4-11f1-bc2f-c3f38f7e51a5"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-marseille-explosion-place-jean-jaures",
+    "titre": "Marseille : un mort et plusieurs blessés dans une explosion place Jean-Jaurès",
+    "portee": "france",
+    "detectee_le": "2026-12-06T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur (fait divers), hors fenêtre 3h (vers 22h la veille), une seule source lisible, bilan non attribué à une source officielle",
+    "sources": [
+      "https://sevenradio.fr/2026/12/06/drame-a-marseille-un-mort-et-plusieurs-blesses-dans-une-violente-explosion-place-jean-jaures/",
+      "https://ouest-france.fr/societe/faits-divers/un-jeune-homme-tue-et-quatre-personnes-blessees-dans-une-violente-explosion-en-plein-centre-ville-de-marseille-1bc7834e-f094-11f1-bc2f-c3f38f7e51a5"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-australie-requin-narooma",
+    "titre": "Australie : un surfeur tué par un requin à Narooma",
+    "portee": "international",
+    "detectee_le": "2026-12-06T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source",
+    "sources": [
+      "https://www.brecorder.com/news/40452294/surfer-killed-in-shark-attack-in-australias-new-south-wales"
+    ],
+    "plannerUrls": []
   }
 ]
