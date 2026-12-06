@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/fontevraud-abbaye-royale-gisants-plantagenets-prison.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Fontevraud, neuf siècles d'histoire",
+ "points": [
+  {"chiffre": "1101", "texte": "Robert d'Arbrissel fonde l'abbaye, dirigée par une abbesse"},
+  {"chiffre": "4", "texte": "gisants de Plantagenêts, dont Aliénor d'Aquitaine et Richard Cœur de Lion"},
+  {"chiffre": "1804", "texte": "Napoléon en fait une prison, fermée en 1963"},
+  {"chiffre": "2021", "texte": "ouverture du musée d'Art moderne sur le site"}
+ ],
+ "encart": {"label": "TOUT SAVOIR", "texte": "L'article complet sur angersdirect.fr"}
+}
