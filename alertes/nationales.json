@@ -6441,5 +6441,42 @@
       "https://quakemap24.com/en/event/da1b1e44fcba9322fcb298b03f6970d5685b864e/earthquake-m5-6-east-java-2026-12-06"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-nigeria-plateau-attaques-80-morts",
+    "titre": "Nigeria : attaques simultanées dans l'État du Plateau, au moins 72 à 80 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-06T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour le public français ; hors fenêtre 3h (attaques de jeudi à samedi) ; aucun bilan officiel police ou gouvernement (Amnesty, association de jeunes, élu local)",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/least-72-people-killed-gunmen-113934159.html",
+      "https://thedailyguardian.com/world/death-toll-in-nigerias-plateau-attacks-rises-to-80-local-official-youth-group-say-781298/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-ukraine-frappes-sud-est-5-morts",
+    "titre": "Ukraine : frappes russes dans le sud-est, 5 morts et 40 blessés",
+    "portee": "international",
+    "detectee_le": "2026-12-06T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite des frappes déjà écartées, pas d'escalade nouvelle ; une seule source lisible",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-australie-bondi-homme-arrete-commemoration",
+    "titre": "Australie : un homme arrêté à Bondi avant la commémoration de la tuerie",
+    "portee": "international",
+    "detectee_le": "2026-12-06T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.parismatch.be/actualites/monde/2026/12/06/australie-un-homme-arrete-sur-la-plage-bondi-avant-une-ceremonie-commemorative-de-la-tuerie-VDGBWFIUVNEARJRUSGUCYHCESM/"
+    ],
+    "plannerUrls": []
   }
 ]
