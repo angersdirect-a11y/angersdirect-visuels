@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/aide-numerique-seniors-angers-espace-welcome.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Seniors : de l'aide pour le numérique à Angers",
+ "points": [
+  {"chiffre": "Mercredi", "texte": "chaque semaine, dans le hall de l'espace Welcome"},
+  {"chiffre": "0 €", "texte": "gratuit et sans inscription"},
+  {"chiffre": "15", "texte": "personnes environ à chaque permanence, selon le CCAS"},
+  {"chiffre": "Ateliers", "texte": "chaque mois, sur l'appli Irigo et les arnaques"}
+ ],
+ "encart": {"label": "TOUT SAVOIR", "texte": "L'article complet sur angersdirect.fr"}
+}
