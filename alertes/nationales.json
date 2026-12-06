@@ -6478,5 +6478,41 @@
       "https://www.parismatch.be/actualites/monde/2026/12/06/australie-un-homme-arrete-sur-la-plage-bondi-avant-une-ceremonie-commemorative-de-la-tuerie-VDGBWFIUVNEARJRUSGUCYHCESM/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-mort-robert-nouzaret",
+    "titre": "Mort de Robert Nouzaret, ancien entraîneur de l'OL, de Saint-Étienne et de Montpellier",
+    "portee": "france",
+    "detectee_le": "2026-12-06T14:25:00+01:00",
+    "statut": "ignoree",
+    "sources": [
+      "https://stephanelarue.com/robert-nouzaret-est-mort-a-83-ans-lex-entraineur-de-lol-des-verts-et-de-montpellier/"
+    ],
+    "plannerUrls": [],
+    "raison": "trop mineur : pas une personnalité de tout premier plan ; une seule source"
+  },
+  {
+    "id": "2026-12-06-le-pen-meloni-rencontre",
+    "titre": "Marine Le Pen rencontre Giorgia Meloni",
+    "portee": "international",
+    "detectee_le": "2026-12-06T14:25:00+01:00",
+    "statut": "ignoree",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday"
+    ],
+    "plannerUrls": [],
+    "raison": "campagne politique"
+  },
+  {
+    "id": "2026-12-06-mi6-alerte-ia-cyber",
+    "titre": "Le chef du MI6 met en garde contre les risques de l'IA et les cybermenaces",
+    "portee": "international",
+    "detectee_le": "2026-12-06T14:25:00+01:00",
+    "statut": "ignoree",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday"
+    ],
+    "plannerUrls": [],
+    "raison": "trop mineur"
   }
 ]
