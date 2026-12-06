@@ -6357,5 +6357,29 @@
       "https://www.brecorder.com/news/40452294/surfer-killed-in-shark-attack-in-australias-new-south-wales"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-venezuela-convoi-machado-caillasse",
+    "titre": "Venezuela : le convoi de l'opposante María Corina Machado caillassé",
+    "portee": "international",
+    "detectee_le": "2026-12-06T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.lemonde.fr/international/article/2026/12/06/venezuela-le-convoi-de-l-opposante-maria-corina-machado-qui-prone-des-elections-libres-caillasse_6818778_3210.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-relecq-kerhuon-homme-blesse-arc",
+    "titre": "Le Relecq-Kerhuon : un homme blessé par une flèche en pleine rue",
+    "portee": "france",
+    "detectee_le": "2026-12-06T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://sevenradio.fr/2026/12/06/drame-au-relecq-kerhuon-un-homme-poignarde-a-larc-en-pleine-rue/"
+    ],
+    "plannerUrls": []
   }
 ]
