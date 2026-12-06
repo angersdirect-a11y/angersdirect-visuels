@@ -6514,5 +6514,53 @@
     ],
     "plannerUrls": [],
     "raison": "trop mineur"
+  },
+  {
+    "id": "2026-12-06-manche-record-823-migrants",
+    "titre": "Manche : record de 823 migrants traversés vers le Royaume-Uni en une journée",
+    "portee": "france",
+    "detectee_le": "2026-12-06T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source lisible",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-evening"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-pologne-interception-il20-baltique",
+    "titre": "La Pologne intercepte un avion de reconnaissance russe Il-20 au-dessus de la Baltique",
+    "portee": "international",
+    "detectee_le": "2026-12-06T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-evening"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-russie-seisme-6-irkoutsk",
+    "titre": "Russie : séisme de magnitude 6 dans la région d'Irkoutsk",
+    "portee": "international",
+    "detectee_le": "2026-12-06T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime signalée ; une seule source",
+    "sources": [
+      "https://www.aa.com.tr/fr/monde/russie-un-s%C3%A9isme-de-magnitude-6-frappe-la-r%C3%A9gion-d-irkoutsk-aucun-bilan-humain-signal%C3%A9/4149463"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-06-seine-et-marne-incendie-femme-morte",
+    "titre": "Seine-et-Marne : une femme retrouvée morte après un incendie",
+    "portee": "france",
+    "detectee_le": "2026-12-06T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers local",
+    "sources": [
+      "https://www.titrespresse.com/31915642603/seine-marne-champagne"
+    ],
+    "plannerUrls": []
   }
 ]
