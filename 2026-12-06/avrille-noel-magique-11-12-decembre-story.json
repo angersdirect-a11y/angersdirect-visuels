@@ -1,0 +1,28 @@
+{
+ "photo": "outils/photos/chalets-noel-nuit-illustration.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Noël magique à Avrillé",
+ "points": [
+  {
+   "chiffre": "11-12",
+   "texte": "décembre, vendredi et samedi, parking Delaune"
+  },
+  {
+   "chiffre": "16h",
+   "texte": "ouverture des chalets et du marché, jusqu'à 20h30"
+  },
+  {
+   "chiffre": "17h30",
+   "texte": "vendredi, lancement des illuminations"
+  },
+  {
+   "chiffre": "0 €",
+   "texte": "l'entrée, gratuite pour tous"
+  }
+ ],
+ "encart": {
+  "label": "ACCÈS",
+  "texte": "Bus arrêt Delaune, ou tram arrêt Acacias à 10 minutes à pied."
+ }
+}

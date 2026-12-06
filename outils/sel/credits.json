@@ -1,113 +1,123 @@
 {
-  "marche-noel-couronne-artisan": {
-    "source": "pexels",
-    "page": "https://www.pexels.com/photo/a-hand-holding-a-hanging-christmas-wreath-6063155/",
-    "licence": "Licence Pexels (libre, sans crédit obligatoire)",
-    "usage": "2026-11-18/marche-noel-ponts-de-ce-athletis"
-  },
-  "theatre-scene-vide": {
-    "source": "pexels",
-    "page": "https://www.pexels.com/photo/illuminated-stage-of-an-empty-theater-19658083/",
-    "licence": "Licence Pexels (libre, sans crédit obligatoire)",
-    "usage": "2026-11-18/killer-joe-grand-theatre"
-  },
-  "magasin-meubles-showroom": {
-    "source": "pexels",
-    "page": "https://www.pexels.com/photo/contemporary-store-with-elegant-furniture-for-bedroom-and-living-room-7535062/",
-    "licence": "Licence Pexels (libre, sans crédit obligatoire)",
-    "usage": "2026-11-18/ikea-atoll-ouvert-infos-pratiques"
-  },
-  "tram-angers-redaction-trail": {
-    "source": "rédaction (outils/photos/tram-angers-redaction.jpg)",
-    "usage": "2026-11-18/trail-apocalypse-tram-bus-devies"
-  },
-  "concert-scene-illustration": {
-    "source": "illustration originale générée par outils/concert_scene.py (outils/photos/concert-scene-illustration.jpg)",
-    "licence": "aucun droit tiers",
-    "usage": "2026-11-21/sinclair-reporte ; 2026-12-01/thiefaine-amphitea-angers"
-  },
-  "marche-noel-chalets-nuit": {
-    "source": "pexels",
-    "page": "https://www.pexels.com/photo/people-walking-at-christmas-market-in-winter-6544328/",
-    "licence": "Licence Pexels (libre, sans crédit obligatoire)",
-    "usage": "2026-11-22/marche-noel-beaucouze-mcl ; 2026-12-01/marche-noel-verrieres-en-anjou"
-  },
-  "ressourcerie-vetements-objets": {
-    "source": "pexels",
-    "page": "https://www.pexels.com/photo/assorted-clothing-hanging-in-the-clothing-racks-6069079/",
-    "licence": "Licence Pexels (libre, sans crédit obligatoire)",
-    "usage": "2026-11-22/galeries-recyclettes-ponts-de-ce"
-  },
-  "chalet-bois-noel-guirlandes": {
-    "source": "unsplash",
-    "author": "Maksim Shutov",
-    "page": "https://unsplash.com/photos/rustic-wooden-stall-decorated-with-christmas-lights-rHnEjicRh8U",
-    "licence": "Unsplash License (libre, sans crédit obligatoire)",
-    "usage": "2026-11-28/marche-noel-bouchemaine"
-  },
-  "tennis-court-dur-illustration": {
-    "source": "illustration originale (SVG généré par la rédaction, session veille 28/11)",
-    "licence": "libre de droits",
-    "usage": "2026-11-28/open-angers-loire-trelaze"
-  },
-  "stationnement-zone-verte-illustration": {
-    "source": "illustration originale (SVG généré par la rédaction, session veille 28/11 après-midi)",
-    "licence": "libre de droits",
-    "usage": "2026-11-28/zone-verte-stationnement-angers-la-fayette-eble"
-  },
-  "sangliers-laies-marcassins": {
-    "source": "wikimedia",
-    "author": "Dave Pape",
-    "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_1_-_Otter,_Owl,_and_Wildlife_Park.jpg",
-    "title": "File:Sus scrofa 1 - Otter, Owl, and Wildlife Park.jpg"
-  },
-  "echange-logements-illustration": {
-    "source": "illustration originale (SVG dessiné par la rédaction, outils/illus_2026_11_30.py, outils/photos/echange-logements-illustration.jpg)",
-    "licence": "aucun droit tiers",
-    "usage": "2026-11-30/conseil-echange-logements-hlm"
-  },
-  "bande-dessinee-planches-illustration": {
-    "source": "illustration originale (SVG dessiné par la rédaction, outils/illus_2026_11_30.py, outils/photos/bande-dessinee-planches-illustration.jpg)",
-    "licence": "aucun droit tiers",
-    "usage": "2026-11-30/angers-bd-2026"
-  },
-  "classe-maternelle-jaune-pixabay": {
-    "auteur": "Katrina_S",
-    "licence": "Pixabay Content License",
-    "url": "https://pixabay.com/fr/photos/jardin-denfants-%C3%A9cole-le-principal-2456159/"
-  },
-  "marche-noel-bougies-stand": {
-    "source": "wikimedia",
-    "author": "U.S. Air Force photo by Airman 1st Class Caleb Pierce",
-    "license": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Christmas_Market_Kaiserslautern_2009_Kerzenstand.JPG",
-    "usage": "2026-12-02/fete-hiver-murs-erigne-6-decembre",
-    "fichier": "outils/photos/marche-noel-bougies-stand.jpg"
-  },
-  "course-peres-noel-illustration": {
-    "source": "illustration originale (SVG dessiné par la rédaction, outils/illus_2026_12_02.py, outils/photos/course-peres-noel-illustration.jpg)",
-    "licence": "aucun droit tiers",
-    "usage": "2026-12-02/course-peres-noel-angers-6-decembre"
-  },
-  "salons-chiot-chiots-illustration": {
-    "source": "Unsplash, Pranav Gavali (photo 7kQeMUHj2Nw)",
-    "licence": "Licence Unsplash",
-    "usage": "2026-12-02/salons-chiot-interdiction"
-  },
-  "savennieres-en-lumiere-2026-12-04": {
-    "source": "outils/photos/marche-noel-bougies-stand.jpg (U.S. Air Force / Wikimedia Commons)",
-    "licence": "Domaine public",
-    "usage": "2026-12-04/savennieres-petite-cite-en-lumiere-20-decembre"
-  },
-  "chant-du-monde-2026-12-04": {
-    "source": "outils/photos/musee-jean-lurcat-angers.jpg (photo déjà validée par la rédaction, utilisée le 2026-11-23)",
-    "licence": "photo validée outils/photos",
-    "usage": "2026-12-04/chant-du-monde-retour-musee-jean-lurcat"
-  },
-  "2026-12-04/week-end/article": {
-    "fichier": "outils/photos/marche-noel-bougies-stand.jpg",
-    "usage": "2026-12-04/week-end/article-instagram.png et article-story.png",
-    "provenance": "U.S. Air Force / Wikimedia Commons, domaine public (photo d'ambiance générique de stand de marché de Noël, aucun lieu du week-end)"
-  }
+ "marche-noel-couronne-artisan": {
+  "source": "pexels",
+  "page": "https://www.pexels.com/photo/a-hand-holding-a-hanging-christmas-wreath-6063155/",
+  "licence": "Licence Pexels (libre, sans crédit obligatoire)",
+  "usage": "2026-11-18/marche-noel-ponts-de-ce-athletis"
+ },
+ "theatre-scene-vide": {
+  "source": "pexels",
+  "page": "https://www.pexels.com/photo/illuminated-stage-of-an-empty-theater-19658083/",
+  "licence": "Licence Pexels (libre, sans crédit obligatoire)",
+  "usage": "2026-11-18/killer-joe-grand-theatre"
+ },
+ "magasin-meubles-showroom": {
+  "source": "pexels",
+  "page": "https://www.pexels.com/photo/contemporary-store-with-elegant-furniture-for-bedroom-and-living-room-7535062/",
+  "licence": "Licence Pexels (libre, sans crédit obligatoire)",
+  "usage": "2026-11-18/ikea-atoll-ouvert-infos-pratiques"
+ },
+ "tram-angers-redaction-trail": {
+  "source": "rédaction (outils/photos/tram-angers-redaction.jpg)",
+  "usage": "2026-11-18/trail-apocalypse-tram-bus-devies"
+ },
+ "concert-scene-illustration": {
+  "source": "illustration originale générée par outils/concert_scene.py (outils/photos/concert-scene-illustration.jpg)",
+  "licence": "aucun droit tiers",
+  "usage": "2026-11-21/sinclair-reporte ; 2026-12-01/thiefaine-amphitea-angers"
+ },
+ "marche-noel-chalets-nuit": {
+  "source": "pexels",
+  "page": "https://www.pexels.com/photo/people-walking-at-christmas-market-in-winter-6544328/",
+  "licence": "Licence Pexels (libre, sans crédit obligatoire)",
+  "usage": "2026-11-22/marche-noel-beaucouze-mcl ; 2026-12-01/marche-noel-verrieres-en-anjou"
+ },
+ "ressourcerie-vetements-objets": {
+  "source": "pexels",
+  "page": "https://www.pexels.com/photo/assorted-clothing-hanging-in-the-clothing-racks-6069079/",
+  "licence": "Licence Pexels (libre, sans crédit obligatoire)",
+  "usage": "2026-11-22/galeries-recyclettes-ponts-de-ce"
+ },
+ "chalet-bois-noel-guirlandes": {
+  "source": "unsplash",
+  "author": "Maksim Shutov",
+  "page": "https://unsplash.com/photos/rustic-wooden-stall-decorated-with-christmas-lights-rHnEjicRh8U",
+  "licence": "Unsplash License (libre, sans crédit obligatoire)",
+  "usage": "2026-11-28/marche-noel-bouchemaine"
+ },
+ "tennis-court-dur-illustration": {
+  "source": "illustration originale (SVG généré par la rédaction, session veille 28/11)",
+  "licence": "libre de droits",
+  "usage": "2026-11-28/open-angers-loire-trelaze"
+ },
+ "stationnement-zone-verte-illustration": {
+  "source": "illustration originale (SVG généré par la rédaction, session veille 28/11 après-midi)",
+  "licence": "libre de droits",
+  "usage": "2026-11-28/zone-verte-stationnement-angers-la-fayette-eble"
+ },
+ "sangliers-laies-marcassins": {
+  "source": "wikimedia",
+  "author": "Dave Pape",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Sus_scrofa_1_-_Otter,_Owl,_and_Wildlife_Park.jpg",
+  "title": "File:Sus scrofa 1 - Otter, Owl, and Wildlife Park.jpg"
+ },
+ "echange-logements-illustration": {
+  "source": "illustration originale (SVG dessiné par la rédaction, outils/illus_2026_11_30.py, outils/photos/echange-logements-illustration.jpg)",
+  "licence": "aucun droit tiers",
+  "usage": "2026-11-30/conseil-echange-logements-hlm"
+ },
+ "bande-dessinee-planches-illustration": {
+  "source": "illustration originale (SVG dessiné par la rédaction, outils/illus_2026_11_30.py, outils/photos/bande-dessinee-planches-illustration.jpg)",
+  "licence": "aucun droit tiers",
+  "usage": "2026-11-30/angers-bd-2026"
+ },
+ "classe-maternelle-jaune-pixabay": {
+  "auteur": "Katrina_S",
+  "licence": "Pixabay Content License",
+  "url": "https://pixabay.com/fr/photos/jardin-denfants-%C3%A9cole-le-principal-2456159/"
+ },
+ "marche-noel-bougies-stand": {
+  "source": "wikimedia",
+  "author": "U.S. Air Force photo by Airman 1st Class Caleb Pierce",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Christmas_Market_Kaiserslautern_2009_Kerzenstand.JPG",
+  "usage": "2026-12-02/fete-hiver-murs-erigne-6-decembre",
+  "fichier": "outils/photos/marche-noel-bougies-stand.jpg"
+ },
+ "course-peres-noel-illustration": {
+  "source": "illustration originale (SVG dessiné par la rédaction, outils/illus_2026_12_02.py, outils/photos/course-peres-noel-illustration.jpg)",
+  "licence": "aucun droit tiers",
+  "usage": "2026-12-02/course-peres-noel-angers-6-decembre"
+ },
+ "salons-chiot-chiots-illustration": {
+  "source": "Unsplash, Pranav Gavali (photo 7kQeMUHj2Nw)",
+  "licence": "Licence Unsplash",
+  "usage": "2026-12-02/salons-chiot-interdiction"
+ },
+ "savennieres-en-lumiere-2026-12-04": {
+  "source": "outils/photos/marche-noel-bougies-stand.jpg (U.S. Air Force / Wikimedia Commons)",
+  "licence": "Domaine public",
+  "usage": "2026-12-04/savennieres-petite-cite-en-lumiere-20-decembre"
+ },
+ "chant-du-monde-2026-12-04": {
+  "source": "outils/photos/musee-jean-lurcat-angers.jpg (photo déjà validée par la rédaction, utilisée le 2026-11-23)",
+  "licence": "photo validée outils/photos",
+  "usage": "2026-12-04/chant-du-monde-retour-musee-jean-lurcat"
+ },
+ "2026-12-04/week-end/article": {
+  "fichier": "outils/photos/marche-noel-bougies-stand.jpg",
+  "usage": "2026-12-04/week-end/article-instagram.png et article-story.png",
+  "provenance": "U.S. Air Force / Wikimedia Commons, domaine public (photo d'ambiance générique de stand de marché de Noël, aucun lieu du week-end)"
+ },
+ "2026-12-06/illustrations": {
+  "fichier": "outils/photos/casse-noisette-scene-illustration.jpg, outils/photos/chalets-noel-nuit-illustration.jpg",
+  "usage": "2026-12-06 casse-noisette-amphitea-angers-10-decembre et avrille-noel-magique-11-12-decembre (post et story)",
+  "provenance": "illustrations originales générées par outils/illus_2026_12_06.py, aucun droit tiers"
+ },
+ "2026-12-06/periscolaire": {
+  "fichier": "outils/photos/salle-de-classe-vide-unsplash.jpg",
+  "usage": "2026-12-06/periscolaire-angers-garderie-18h-7-decembre (post et story)",
+  "provenance": "photo déjà validée de outils/photos/ (Unsplash)"
+ }
 }

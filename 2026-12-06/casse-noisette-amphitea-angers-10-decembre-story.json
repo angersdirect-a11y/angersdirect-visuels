@@ -1,0 +1,28 @@
+{
+ "photo": "outils/photos/casse-noisette-scene-illustration.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Casse-Noisette à l'Amphitéa",
+ "points": [
+  {
+   "chiffre": "20h",
+   "texte": "jeudi 10 décembre, à l'Amphitéa d'Angers"
+  },
+  {
+   "chiffre": "2h10",
+   "texte": "de spectacle, entracte compris"
+  },
+  {
+   "chiffre": "48 €",
+   "texte": "la place, jusqu'à 69 euros en Carré Or"
+  },
+  {
+   "chiffre": "5 ans",
+   "texte": "l'âge conseillé pour les enfants"
+  }
+ ],
+ "encart": {
+  "label": "BILLETTERIE",
+  "texte": "Places en vente chez l'organisateur, Franceconcert."
+ }
+}

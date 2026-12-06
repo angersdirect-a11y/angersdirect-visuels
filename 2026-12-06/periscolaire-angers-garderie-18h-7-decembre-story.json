@@ -1,0 +1,24 @@
+{
+ "photo": "outils/photos/salle-de-classe-vide-unsplash.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Périscolaire : ce qui change dès lundi à Angers",
+ "points": [
+  {
+   "chiffre": "18h",
+   "texte": "fin de la garderie du soir dans les écoles touchées"
+  },
+  {
+   "chiffre": "13",
+   "texte": "écoles concernées par l'accueil du soir raccourci"
+  },
+  {
+   "chiffre": "12h30",
+   "texte": "le mercredi midi, sauf à René-Brossard (11h45)"
+  }
+ ],
+ "encart": {
+  "label": "UNE QUESTION ?",
+  "texte": "Mairie d'Angers : 02 41 05 40 00"
+ }
+}
