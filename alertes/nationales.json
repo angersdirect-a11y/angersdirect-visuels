@@ -6868,5 +6868,41 @@
       "https://mesinfos.fr/69000-lyon/le-metro-a-et-b-a-l-arret-a-lyon-lundi-7-decembre-des-bus-relais-deployes-en-secours-344790.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-1625-1",
+    "titre": "Météo : vigilances grand froid, verglas et neige en plaine pour mardi 8 décembre",
+    "portee": "france",
+    "detectee_le": "2026-12-07T16:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : vigilances jaunes annoncées, aucune vigilance rouge nationale",
+    "sources": [
+      "https://fr.headtopics.com/news/grand-froid-verglas-risques-de-neige-en-plaine-90519029"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-1625-2",
+    "titre": "Oise : un jeune pompier volontaire tué sur la RD1001 à Noailles",
+    "portee": "france",
+    "detectee_le": "2026-12-07T16:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : accident de la route local ; une seule source",
+    "sources": [
+      "https://stephanelarue.com/noailles-oise-un-jeune-pompier-volontaire-tue-sur-la-rd1001-en-rejoignant-sa-garde/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-1625-3",
+    "titre": "La France s'attend à une intensification des attaques russes contre les civils ukrainiens",
+    "portee": "international",
+    "detectee_le": "2026-12-07T16:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration, pas un événement",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-07/france-expects-russia-to-intensify-attacks-on-ukraines-civilians-hybrid-warfare"
+    ],
+    "plannerUrls": []
   }
 ]
