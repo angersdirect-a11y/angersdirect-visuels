@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/digue-val-authion-rosiers-sur-loire-travaux.jpg",
+ "credit": "",
+ "rubrique": "ÉCONOMIE",
+ "titre": "La digue du Val d'Authion renforcée",
+ "points": [
+  {"chiffre": "430 000", "texte": "euros de travaux, payés en totalité par l'État"},
+  {"chiffre": "60 000", "texte": "personnes protégées des inondations par cette digue"},
+  {"chiffre": "30 m", "texte": "de murs en béton en T posés en haut de la levée"},
+  {"chiffre": "2035", "texte": "l'État finance les confortements à 80 % jusqu'à cette date"}
+ ],
+ "encart": {"label": "TOUT SAVOIR", "texte": "L'article complet sur angersdirect.fr"}
+}
