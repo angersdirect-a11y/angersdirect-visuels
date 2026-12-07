@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/budget-participatif-saumur-vote-2026.jpg",
+ "credit": "",
+ "rubrique": "ACTU",
+ "titre": "Saumur : à vous de choisir",
+ "points": [
+  {"chiffre": "5", "texte": "projets écologiques en lice, retenus par un comité"},
+  {"chiffre": "20", "texte": "propositions environ reçues lors de l'appel à idées"},
+  {"chiffre": "18 janv.", "texte": "dernier jour pour voter, en 2027"},
+  {"chiffre": "Vélo", "texte": "un parking prévu place Nantilly, parmi les choix"}
+ ],
+ "encart": {"label": "TOUT SAVOIR", "texte": "L'article complet sur angersdirect.fr"}
+}
