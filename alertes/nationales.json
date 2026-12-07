@@ -6904,5 +6904,53 @@
       "https://www.usnews.com/news/world/articles/2026-12-07/france-expects-russia-to-intensify-attacks-on-ukraines-civilians-hybrid-warfare"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-arabie-saoudite-drones-houthis-riyad",
+    "titre": "Arabie saoudite : frappes de drones attribuées aux Houthis sur Riyad",
+    "portee": "international",
+    "detectee_le": "2026-12-07T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun bilan, suite d'un conflit en cours ; hors fenêtre de 3 heures (nuit du 6 au 7) ; attribution non confirmée",
+    "sources": [
+      "https://news.theater-strategy.org/en/headlines/2026-12-07"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-iran-blocus-frappes-americaines",
+    "titre": "Iran : les États-Unis rétablissent le blocus des ports et mènent de nouvelles frappes",
+    "portee": "international",
+    "detectee_le": "2026-12-07T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade nouvelle confirmée ; hors fenêtre de 3 heures ; non recoupé",
+    "sources": [
+      "https://news.theater-strategy.org/en/headlines/2026-12-07"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-gaza-chef-branche-armee-hamas",
+    "titre": "Gaza : frappe visant le chef de la branche armée du Hamas",
+    "portee": "international",
+    "detectee_le": "2026-12-07T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://news.theater-strategy.org/en/headlines/2026-12-07"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-f16-crash-tir-fratricide",
+    "titre": "Moyen-Orient : un F-16 abattu par un tir fratricide",
+    "portee": "international",
+    "detectee_le": "2026-12-07T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; hors fenêtre de 3 heures ; une seule source lisible",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-7th-060032087.html"
+    ],
+    "plannerUrls": []
   }
 ]
