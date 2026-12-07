@@ -6819,5 +6819,54 @@
       "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-midday"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-senegal-accident-sindia",
+    "titre": "Sénégal : collision entre un minicar et un camion à Sindia, au moins dix morts",
+    "portee": "international",
+    "detectee_le": "2026-12-07T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français ; sources sénégalaises seulement, non repris par les grands médias français ou internationaux",
+    "sources": [
+      "https://www.seneweb.com/fr/news/Societe/accident-a-mbour-dix-morts-et-cinq-blesses-graves-dans-une-collision-entre-un-minicar-et-un-camion_n_999005758.html",
+      "https://www.pulse.sn/article/sindia-une-collision-entre-un-minicar-et-un-camion-fait-dix-morts-et-cinq-blesses-graves-2026120711363505547"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-pakistan-reko-diq",
+    "titre": "Pakistan : huit civils morts après l'attaque du site minier de Reko Diq",
+    "portee": "international",
+    "detectee_le": "2026-12-07T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français ; hors fenêtre 3h (attaque antérieure, bilan revu dimanche soir) ; une seule source lisible (agrégateur)",
+    "sources": [
+      "https://heyday.news/fr/edition/2026-12-07"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-paris-panne-eau",
+    "titre": "Paris : panne d'eau pour des milliers de foyers après une rupture de canalisation",
+    "portee": "france",
+    "detectee_le": "2026-12-07T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : perturbation locale, suite d'une info déjà écartée le 6 décembre ; une seule source lisible",
+    "sources": [
+      "https://sevenradio.fr/2026/12/07/panne-deau-geante-a-paris-des-milliers-de-foyers-touches-apres-une-rupture-de-canalisation/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-lyon-panne-metro",
+    "titre": "Lyon : métros A et B à l'arrêt, bus relais",
+    "portee": "france",
+    "detectee_le": "2026-12-07T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : perturbation locale ; une seule source",
+    "sources": [
+      "https://mesinfos.fr/69000-lyon/le-metro-a-et-b-a-l-arret-a-lyon-lundi-7-decembre-des-bus-relais-deployes-en-secours-344790.html"
+    ],
+    "plannerUrls": []
   }
 ]
