@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/salons-chiot-interdiction-vente-chiens-chats-assemblee-nationale.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Salons du chiot : vers la fin des ventes",
+ "points": [
+  {"chiffre": "1er déc.", "texte": "les députés votent l'interdiction en première lecture"},
+  {"chiffre": "75 000", "texte": "euros d'amende au maximum pour les contrevenants"},
+  {"chiffre": "1 an", "texte": "après la promulgation de la loi pour l'entrée en vigueur"},
+  {"chiffre": "Sénat", "texte": "la prochaine étape avant une adoption définitive"}
+ ],
+ "encart": {"label": "TOUT SAVOIR", "texte": "L'article complet sur angersdirect.fr"}
+}
