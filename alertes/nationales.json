@@ -6988,5 +6988,51 @@
       "https://selectra.info/energie/actualites/marche/jour-rouge-tempo-2026-lundi-7-decembre"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-nigeria-plateau-attaques-villages",
+    "titre": "Nigeria : attaques meurtrières contre des villages du Plateau",
+    "portee": "international",
+    "detectee_le": "2026-12-07T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français ; hors fenêtre de 3 heures (attaques jeudi et vendredi) ; bilans non officiels divergents",
+    "sources": [
+      "https://www.boursorama.com/actualite-economique/actualites/au-nigeria-la-desolation-dans-les-villages-cibles-d-attaques-meurtrieres-496410d300b61b585a4d1c1876b8c4c2"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-onu-birmanie-rohingyas-appel",
+    "titre": "Birmanie : l'ONU appelle à appliquer l'arrêt de la CIJ sur le génocide des Rohingyas",
+    "portee": "international",
+    "detectee_le": "2026-12-07T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration, pas un événement ; arrêt de la CIJ rendu le 19 novembre",
+    "sources": [
+      "https://www.dhnet.be/dernieres-depeches/2026/12/07/genocide-en-birmanie-lonu-appelle-a-briser-le-cycle-de-limpunite-E5WQ62KOIJGJNPZQT3XTXG6NJA/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-nestle-cyberattaque-rancon",
+    "titre": "Nestlé enquête sur une possible cyberattaque",
+    "portee": "international",
+    "detectee_le": "2026-12-07T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : affaire d'entreprise, non confirmée ; une seule source",
+    "sources": [],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-kremlin-pas-de-pourparlers-ukraine",
+    "titre": "Ukraine : le Kremlin dit qu'aucune négociation n'est prévue avant le Nouvel An",
+    "portee": "international",
+    "detectee_le": "2026-12-07T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration, pas un événement nouveau",
+    "sources": [
+      "https://www.socialnews.xyz/2026/12/07/no-russia-us-ukraine-talks-by-year-end-kremlin/"
+    ],
+    "plannerUrls": []
   }
 ]
