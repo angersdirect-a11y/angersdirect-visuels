@@ -1,0 +1,29 @@
+{
+ "photo": "outils/sel/wepa-wepa-kiosque-jardin-du-mail-angers.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Wepa Wepa a mis le feu au kiosque du Mail",
+ "points": [
+  {
+   "chiffre": "6 déc.",
+   "texte": "dimanche soir, au marché de Noël d'Angers"
+  },
+  {
+   "chiffre": "2013",
+   "texte": "le groupe naît en Nouvelle-Zélande"
+  },
+  {
+   "chiffre": "4",
+   "texte": "albums, dont le dernier porte le nom du groupe"
+  },
+  {
+   "chiffre": "5",
+   "texte": "musiciens : guitares, violon, contrebasse, batterie"
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ },
+ "logo": "bas"
+}
