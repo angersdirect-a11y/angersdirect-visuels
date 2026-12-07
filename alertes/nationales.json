@@ -7034,5 +7034,53 @@
       "https://www.socialnews.xyz/2026/12/07/no-russia-us-ukraine-talks-by-year-end-kremlin/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-2225-0",
+    "titre": "Vincent Bolloré giflé à son arrivée au tribunal",
+    "portee": "france",
+    "detectee_le": "2026-12-07T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : incident sans gravité, pas une breaking news",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/07/linfo-du-jour-7-decembre-2026-soir"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-2225-1",
+    "titre": "Savoie : crash d'un hélicoptère à Montricher-Albanne, deux blessés",
+    "portee": "france",
+    "detectee_le": "2026-12-07T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : accident local, deux blessés en vie ; une seule source",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/savoie/chambery/crash-d-un-helicoptere-en-savoie-le-plan-orsec-declenche-en-zone-montagneuse-les-deux-passagers-blesses-mais-en-vie-3462500.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-2225-2",
+    "titre": "New York : mort d'un cuisinier après une attaque dans le métro, manifestations",
+    "portee": "international",
+    "detectee_le": "2026-12-07T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers, faible impact pour le public français ; une seule source",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-evening"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-2225-3",
+    "titre": "Croatie : alerte à la bombe sur un vol Turkish Airlines, aéroport fermé temporairement",
+    "portee": "international",
+    "detectee_le": "2026-12-07T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime, fermeture temporaire ; une seule source",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-evening"
+    ],
+    "plannerUrls": []
   }
 ]
