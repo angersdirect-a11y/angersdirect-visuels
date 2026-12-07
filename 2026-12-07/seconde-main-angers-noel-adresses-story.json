@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/seconde-main-angers-noel-adresses.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Noël en seconde main à Angers",
+ "points": [
+  {
+   "chiffre": "18 nov.",
+   "texte": "ouverture de la friperie Apivet, rue de Bamako, à la Roseraie"
+  },
+  {
+   "chiffre": "23 déc.",
+   "texte": "dernier jour du pop-up du Secours Populaire, rue Saint-Julien"
+  },
+  {
+   "chiffre": "2022",
+   "texte": "ouverture de la boutique solidaire So'Shop, bd des Deux-Croix"
+  },
+  {
+   "chiffre": "Envie",
+   "texte": "électroménager reconditionné et garanti, à Beaucouzé"
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
