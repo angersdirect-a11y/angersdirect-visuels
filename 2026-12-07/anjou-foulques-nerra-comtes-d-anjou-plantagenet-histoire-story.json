@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/anjou-foulques-nerra-comtes-d-anjou-plantagenet-histoire.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Foulques Nerra, le comte bâtisseur",
+ "points": [
+  {"chiffre": "987", "texte": "Foulques III devient comte d'Anjou, jusqu'à sa mort en 1040"},
+  {"chiffre": "1007", "texte": "début de la forteresse de Baugé, après Loches et bien d'autres"},
+  {"chiffre": "1021", "texte": "fondation de l'abbaye Saint-Nicolas, à Angers"},
+  {"chiffre": "1154", "texte": "son descendant Henri II couronné roi d'Angleterre"}
+ ],
+ "encart": {"label": "TOUT SAVOIR", "texte": "L'article complet sur angersdirect.fr"}
+}
