@@ -1,0 +1,28 @@
+{
+ "photo": "outils/photos/friperie-portant-vetements-illustration.jpg",
+ "credit": "",
+ "rubrique": "ENVIRONNEMENT",
+ "titre": "La mode durable à la fac",
+ "points": [
+  {
+   "chiffre": "Mardi",
+   "texte": "friperie et marché de créateurs, 10h-18h30, entrée libre"
+  },
+  {
+   "chiffre": "Mercredi",
+   "texte": "journée d'étude sur la fast fashion, ouverte à tous"
+  },
+  {
+   "chiffre": "20h30",
+   "texte": "défilé jeudi 10 décembre au musée Jean-Lurçat"
+  },
+  {
+   "chiffre": "< 1 %",
+   "texte": "des déchets textiles recyclés, selon l'université"
+  }
+ ],
+ "encart": {
+  "label": "INSCRIPTIONS",
+  "texte": "Conférence, ateliers et défilé sur inscription auprès de l'université d'Angers."
+ }
+}

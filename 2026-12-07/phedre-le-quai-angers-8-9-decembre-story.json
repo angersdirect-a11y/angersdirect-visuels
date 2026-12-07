@@ -1,0 +1,28 @@
+{
+ "photo": "outils/photos/theatre-seul-en-scene-illustration.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Phèdre ! au Quai",
+ "points": [
+  {
+   "chiffre": "2 soirs",
+   "texte": "mardi 8 et mercredi 9 décembre"
+  },
+  {
+   "chiffre": "1",
+   "texte": "comédien seul en scène, Romain Daroles"
+  },
+  {
+   "chiffre": "Racine",
+   "texte": "la tragédie racontée et jouée, version François Gremaud"
+  },
+  {
+   "chiffre": "Le Quai",
+   "texte": "le Centre dramatique national d'Angers"
+  }
+ ],
+ "encart": {
+  "label": "BILLETTERIE",
+  "texte": "Places à réserver auprès du Quai."
+ }
+}

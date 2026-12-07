@@ -23,6 +23,8 @@
   - `casse-noisette-scene-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_06.py` (scène, rideaux rouges, figurine de casse-noisette en bois), libre de droits, pour les ballets et spectacles de Noël
   - `chalets-noel-nuit-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_06.py` (chalets de Noël la nuit, sapin, guirlandes), libre de droits, pour les marchés et villages de Noël
   - `marche-noel-bougies-stand.jpg` : stand de bougies d'un marché de Noël, U.S. Air Force / Wikimedia Commons, domaine public
+  - `friperie-portant-vetements-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_07.py` (portant de friperie, vêtements colorés, bobine de fil), libre de droits, pour la mode durable et la seconde main
+  - `theatre-seul-en-scene-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_07.py` (scène nue, projecteur, chaise, livre ouvert), libre de droits, pour le théâtre et les seuls-en-scène
 
 ## Stories avec lien vers un article : publication manuelle + alerte mail (règle de Valentin, 30 novembre 2026)
 
