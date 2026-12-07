@@ -6709,5 +6709,43 @@
    "https://www.ozap.com/actu/ces-accusations-sont-dune-extreme-gravite-bfmtv-interrompt-le-discours-de-jean-luc-melenchon-en-plein-meeting-et-denonce-des-attaques-contre-la-liberte-de-la-presse/658314"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-07-arkansas-tornade-25-blesses",
+  "titre": "États-Unis : une tornade fait au moins 25 blessés dans l'Arkansas",
+  "portee": "international",
+  "detectee_le": "2026-12-07T09:25:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : aucun mort signalé, faible impact pour le public français ; survenu samedi, hors fenêtre de 3 heures",
+  "sources": [
+   "https://abcnews.com/US/wireStory/tornado-injures-25-arkansas-dangerous-storm-system-pushes-138701635",
+   "https://www.local10.com/news/2026/12/06/tornado-injures-at-least-25-people-in-arkansas-as-dangerous-storm-system-pushes-across-south/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-07-lecornu-annonces-lyceens-etudiants",
+  "titre": "Sébastien Lecornu promet des annonces pour les lycéens et les étudiants ce lundi",
+  "portee": "france",
+  "detectee_le": "2026-12-07T09:25:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur à ce stade : annonces pas encore faites, aucune mesure officielle connue ; à réexaminer seulement si une décision majeure est annoncée",
+  "sources": [
+   "https://www.cnews.fr/france/2026-12-07/colere-des-lyceens-et-des-etudiants-sebastien-lecornu-promet-de-faire-des",
+   "https://www.journaldunet.com/business/action-publique/1559729-sebastien-lecornu-promet-des-annonces-pour-les-lyceens-et-les-etudiants/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-07-presidentielle-grand-oral-presse",
+  "titre": "Présidentielle 2027 : grand oral des candidats sur leur rapport à la presse",
+  "portee": "france",
+  "detectee_le": "2026-12-07T09:25:00+01:00",
+  "statut": "ignoree",
+  "raison": "campagne politique",
+  "sources": [
+   "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html"
+  ],
+  "plannerUrls": []
  }
 ]
