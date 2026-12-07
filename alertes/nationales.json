@@ -6952,5 +6952,41 @@
       "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-7th-060032087.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-rouen-tirs-mortier-lycee",
+    "titre": "Rouen : tirs de mortier au lycée Blaise-Pascal, un étudiant brûlé",
+    "portee": "france",
+    "detectee_le": "2026-12-07T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers local ; une seule source",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/normandie/seine-maritime/rouen/tirs-de-mortier-au-lycee-blaise-pascal-a-rouen-un-etudiant-brule-a-la-jambe-3462344.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-nimes-rixe-employe-municipal",
+    "titre": "Nîmes : mort d'un employé municipal lors d'une rixe",
+    "portee": "france",
+    "detectee_le": "2026-12-07T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers local ; une seule source",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/occitanie/gard/nimes/meurtre-d-un-employe-municipal-lors-d-une-rixe-un-jeune-couple-de-18-ans-interpelle-et-place-en-garde-a-vue-3462023.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-tempo-jour-rouge",
+    "titre": "Jour rouge Tempo EDF le 7 décembre",
+    "portee": "france",
+    "detectee_le": "2026-12-07T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : tarif électrique ponctuel, pas une décision majeure ; une seule source",
+    "sources": [
+      "https://selectra.info/energie/actualites/marche/jour-rouge-tempo-2026-lundi-7-decembre"
+    ],
+    "plannerUrls": []
   }
 ]
