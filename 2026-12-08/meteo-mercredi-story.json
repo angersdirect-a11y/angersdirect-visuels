@@ -1,0 +1,22 @@
+{
+ "type": "meteo_story",
+ "jour": "Mercredi 9 décembre",
+ "creneaux": [
+  {
+   "label": "Matin",
+   "icone": "nuage",
+   "temp": 7
+  },
+  {
+   "label": "Après-midi",
+   "icone": "nuage",
+   "temp": 12
+  },
+  {
+   "label": "Soir",
+   "icone": "nuage",
+   "temp": 10
+  }
+ ],
+ "bas": "Min. 5° · Max. 12° · Vent 15 km/h · Pluie 0 %"
+}
