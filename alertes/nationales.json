@@ -7310,5 +7310,30 @@
       "https://www.boursorama.com/actualite-economique/actualites/le-pakistan-bombarde-une-cible-en-afghanistan-apres-l-attaque-meurtriere-contre-une-mine-db9e3e4ff3d41218384ef4a0d4b2b63f"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-allemagne-afd-saxe-anhalt-ministre-president",
+    "titre": "Allemagne : l'AfD vise la présidence du gouvernement régional de Saxe-Anhalt, manifestation à Magdebourg",
+    "portee": "international",
+    "detectee_le": "2026-12-08T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : politique régionale étrangère, pas d'issue officielle",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/08/allemagne-manifestation-contre-un-premier-gouvernement-regional-dirige-par-lafd",
+      "https://www.internazionale.it/ultime-notizie-reuters/2026/12/05/germany-s-afd-in-push-to-appoint-first-ever-state-premier-in-saxony-anhalt"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-nasa-telescope-roman-premieres-images",
+    "titre": "NASA : premières images du télescope spatial Roman",
+    "portee": "international",
+    "detectee_le": "2026-12-08T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : actualité scientifique, pas une alerte",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/08/telescope-spatial-roman-la-nasa-devoile-ses-premieres-images-de-lunivers"
+    ],
+    "plannerUrls": []
   }
 ]
