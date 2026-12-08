@@ -150,5 +150,13 @@
   "auteur": "angersdirect.fr",
   "licence": "libre de droits",
   "script": "outils/illus_2026_12_08.py"
+ },
+ "hotel-de-ville-angers-redaction": {
+  "source": "photo de la rédaction",
+  "auteur": "angersdirect.fr"
+ },
+ "bougies-nuit-priere": {
+  "source": "Wikimedia Commons, Public domain image - candles at night for Christian prayer event",
+  "licence": "CC0"
  }
 }
