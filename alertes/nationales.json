@@ -7142,5 +7142,53 @@
       "https://kiosknews.app/briefing/2026-12-08"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-mali-tonka-goundam-engin-explosif",
+    "titre": "Mali : huit passagers tués par l'explosion d'un engin sur l'axe Tonka-Goundam",
+    "portee": "international",
+    "detectee_le": "2026-12-08T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français ; une seule source",
+    "sources": [
+      "https://www.studiotamani.org/211139-axe-tonka-goundam-huit-passagers-tues-dans-lexplosion-dun-engin"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-nigeria-borno-bombe-route",
+    "titre": "Nigeria : une bombe tue neuf personnes sur une route de l'État de Borno",
+    "portee": "international",
+    "detectee_le": "2026-12-08T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français ; une seule source",
+    "sources": [
+      "https://afreeque.com/en/news/bomb-kills-nine-people-on-a-road-in-borno-state"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-naval-group-greve-nao",
+    "titre": "Naval Group : grève pour les salaires mardi 8 décembre",
+    "portee": "france",
+    "detectee_le": "2026-12-08T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : conflit social d'entreprise, pas une paralysie nationale",
+    "sources": [
+      "https://lemarin.ouest-france.fr/industries-navales/negociations-annuelles-obligatoires-chez-naval-group-une-greve-annoncee-mardi-8-decembre-pour-reclamer-1-800-euros-bbeba0da-efef-11f1-bc2f-c3f38f7e51a5"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-ukraine-otan-chiffrement-ia",
+    "titre": "OTAN : Mark Rutte alerte sur l'IA et le chiffrement de l'Alliance",
+    "portee": "international",
+    "detectee_le": "2026-12-08T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration, pas un événement",
+    "sources": [
+      "https://www.10things.news/p/10-things-global-news-8th-december-2e2"
+    ],
+    "plannerUrls": []
   }
 ]
