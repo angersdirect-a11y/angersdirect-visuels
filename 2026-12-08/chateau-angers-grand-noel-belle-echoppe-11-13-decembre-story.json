@@ -1,0 +1,28 @@
+{
+ "photo": "outils/photos/chateau-marche-noel-illustration.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Le Grand Noël au château d'Angers",
+ "points": [
+  {
+   "chiffre": "30",
+   "texte": "créateurs environ, tous des Pays de la Loire, dans la chapelle et le logis du Gouverneur"
+  },
+  {
+   "chiffre": "3 jours",
+   "texte": "du vendredi 11 au dimanche 13 décembre"
+  },
+  {
+   "chiffre": "18h",
+   "texte": "ouverture en nocturne vendredi, jusqu'à 21h30"
+  },
+  {
+   "chiffre": "8e",
+   "texte": "édition du Grand Noël, thème Medieval Fantasy"
+  }
+ ],
+ "encart": {
+  "label": "BILLETTERIE",
+  "texte": "Billets en ligne sur le site des Monuments nationaux."
+ }
+}

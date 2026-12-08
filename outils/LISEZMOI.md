@@ -25,6 +25,8 @@
   - `marche-noel-bougies-stand.jpg` : stand de bougies d'un marché de Noël, U.S. Air Force / Wikimedia Commons, domaine public
   - `friperie-portant-vetements-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_07.py` (portant de friperie, vêtements colorés, bobine de fil), libre de droits, pour la mode durable et la seconde main
   - `theatre-seul-en-scene-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_07.py` (scène nue, projecteur, chaise, livre ouvert), libre de droits, pour le théâtre et les seuls-en-scène
+  - `village-bougies-nuit-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_08.py` (ruelle de village la nuit, église, bougies au sol), libre de droits, pour les illuminations à la bougie et les fêtes de village
+  - `chateau-marche-noel-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_08.py` (remparts de château fort la nuit, guirlandes, étals de créateurs), libre de droits, pour les marchés de Noël dans un monument
 
 ## Stories avec lien vers un article : publication manuelle + alerte mail (règle de Valentin, 30 novembre 2026)
 

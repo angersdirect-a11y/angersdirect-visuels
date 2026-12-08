@@ -1,0 +1,28 @@
+{
+ "photo": "outils/photos/village-bougies-nuit-illustration.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Béhuard en lumière samedi 12 décembre",
+ "points": [
+  {
+   "chiffre": "14h30",
+   "texte": "ouverture du marché de Noël, place de l'Église"
+  },
+  {
+   "chiffre": "18h",
+   "texte": "la cité s'éclaire à la bougie"
+  },
+  {
+   "chiffre": "Soirée",
+   "texte": "spectacle lumineux Exp-Low"
+  },
+  {
+   "chiffre": "0 €",
+   "texte": "accès libre et gratuit"
+  }
+ ],
+ "encart": {
+  "label": "OÙ ALLER",
+  "texte": "Place de l'Église, à Béhuard, sur l'île de la Loire."
+ }
+}

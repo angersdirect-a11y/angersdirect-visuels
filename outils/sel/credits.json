@@ -138,5 +138,17 @@
   "license": "libre de droits",
   "page": "",
   "title": "theatre-seul-en-scene-illustration"
+ },
+ "village-bougies-nuit-illustration": {
+  "source": "illustration originale",
+  "auteur": "angersdirect.fr",
+  "licence": "libre de droits",
+  "script": "outils/illus_2026_12_08.py"
+ },
+ "chateau-marche-noel-illustration": {
+  "source": "illustration originale",
+  "auteur": "angersdirect.fr",
+  "licence": "libre de droits",
+  "script": "outils/illus_2026_12_08.py"
  }
 }
