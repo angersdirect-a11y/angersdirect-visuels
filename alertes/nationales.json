@@ -7082,5 +7082,65 @@
       "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-evening"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-budget-secu-49-3",
+    "titre": "France : retour du budget de la Sécu à l'Assemblée, 49.3 attendu",
+    "portee": "france",
+    "detectee_le": "2026-12-08T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : procédure parlementaire annoncée, pas encore engagée ; pas de chute du gouvernement",
+    "sources": [
+      "https://www.bfmtv.com/economie/economie-social/le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-devrait-degainer-le-premier-49-3-d-une-longue-serie_AD-202612080120.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-etats-unis-shutdown-aide-ukraine",
+    "titre": "États-Unis : menace de suspendre l'aide à l'Ukraine en cas de shutdown",
+    "portee": "international",
+    "detectee_le": "2026-12-08T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : menace et projet de note, pas un événement ; une seule source d'origine",
+    "sources": [
+      "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-l-administration-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-tesla-spacex-fusion-abandonnee",
+    "titre": "Tesla et SpaceX abandonnent leur projet de fusion",
+    "portee": "international",
+    "detectee_le": "2026-12-08T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : actualité économique d'entreprise",
+    "sources": [
+      "https://news.sbs.co.kr/english/article.do?news_id=N1008882728"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-coree-yeongdeok-digue-reservoir",
+    "titre": "Corée du Sud : effondrement partiel d'une digue de réservoir à Yeongdeok",
+    "portee": "international",
+    "detectee_le": "2026-12-08T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime signalée, faible impact pour le public français ; une seule source",
+    "sources": [
+      "https://news.sbs.co.kr/english/article.do?news_id=N1008882728"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-royaume-uni-reseaux-sociaux-moins-16-ans",
+    "titre": "Royaume-Uni : interdiction des réseaux sociaux aux moins de 16 ans dès mai 2027",
+    "portee": "international",
+    "detectee_le": "2026-12-08T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour une alerte : mesure étrangère sans effet direct en France ; une seule source lisible (agrégateur)",
+    "sources": [
+      "https://kiosknews.app/briefing/2026-12-08"
+    ],
+    "plannerUrls": []
   }
 ]
