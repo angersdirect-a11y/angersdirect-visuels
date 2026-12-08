@@ -7408,5 +7408,39 @@
       "https://fr.lapresse.it/etranger-fr/2026/12/08/iran-bessent-si-teheran-attaque-notre-riposte-sera-devastatrice/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-plfss-49-3-engage",
+    "titre": "France : Sébastien Lecornu engage le 49.3 sur le budget de la Sécu, motions de censure déposées",
+    "portee": "france",
+    "detectee_le": "2026-12-08T18:25:00+01:00",
+    "statut": "publiee",
+    "raison": "déjà publié à la main (Metricool 8/12 17h35, visuels 2026-12-08/plfss-2027-49-3-alerte-*) ; ne pas reproposer, sauf vote d'une motion de censure",
+    "sources": [],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-allemagne-afd-saxe-anhalt-elu",
+    "titre": "Allemagne : l'AfD Ulrich Siegmund élu ministre-président de Saxe-Anhalt",
+    "portee": "international",
+    "detectee_le": "2026-12-08T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : politique régionale étrangère ; une seule source lue (titres Euronews)",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-klm-annulations-long-courrier",
+    "titre": "KLM annule 92 vols long-courriers avant Noël",
+    "portee": "international",
+    "detectee_le": "2026-12-08T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : perturbation d'une compagnie, pas une paralysie ; une seule source",
+    "sources": [
+      "https://rekto.substack.com/p/mardi-8-decembre-2026"
+    ],
+    "plannerUrls": []
   }
 ]
