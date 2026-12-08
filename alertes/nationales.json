@@ -7359,5 +7359,54 @@
       "https://www.newswire.lk/2026/12/08/todays-news-digest-december-8/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-macron-huit-reacteurs-sites",
+    "titre": "France : Emmanuel Macron dévoile les sites de huit nouveaux réacteurs nucléaires",
+    "portee": "france",
+    "detectee_le": "2026-12-08T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : annonce de politique énergétique, sans effet immédiat sur la vie quotidienne",
+    "sources": [
+      "https://www.franceinfo.fr/politique/emmanuel-macron/chinon-nogent-sur-seine-emmanuel-macron-devoile-les-sites-retenus-pour-accueillir-huit-nouveaux-reacteurs-nucleaires_8319966.html",
+      "https://fr.lapresse.it/etranger-fr/2026/12/08/france-macron-annonce-la-construction-de-huit-nouveaux-reacteurs-nucleaires/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-ukraine-vinnytsia-frappe-russe",
+    "titre": "Ukraine : trois morts dans une frappe russe à Vinnytsia",
+    "portee": "international",
+    "detectee_le": "2026-12-08T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas une escalade ; une seule source lue",
+    "sources": [
+      "https://fr.lapresse.it/etranger-fr/2026/12/08/ukraine-trois-morts-et-sept-blesses-lors-dune-attaque-russe-a-vinnytsia/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-bresil-menace-explosion-ministere",
+    "titre": "Brésil : un homme menace de se faire exploser devant le ministère des Affaires étrangères",
+    "portee": "international",
+    "detectee_le": "2026-12-08T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime signalée ; une seule source",
+    "sources": [
+      "https://fr.lapresse.it/etranger-fr/2026/12/08/bresil-un-homme-menace-de-se-faire-exploser-avec-sa-voiture-devant-le-ministere-des-affaires-etrangeres/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-iran-bessent-menace-riposte",
+    "titre": "Iran : le secrétaire américain au Trésor menace d'une riposte dévastatrice",
+    "portee": "international",
+    "detectee_le": "2026-12-08T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration, pas un événement ; une seule source",
+    "sources": [
+      "https://fr.lapresse.it/etranger-fr/2026/12/08/iran-bessent-si-teheran-attaque-notre-riposte-sera-devastatrice/"
+    ],
+    "plannerUrls": []
   }
 ]
