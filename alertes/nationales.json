@@ -7442,5 +7442,53 @@
       "https://rekto.substack.com/p/mardi-8-decembre-2026"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-gaza-intemperies-tentes",
+    "titre": "Gaza : intempéries, plus de 100 000 tentes endommagées",
+    "portee": "international",
+    "detectee_le": "2026-12-08T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-8-2026/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-rdc-ebola-attaque-convoi",
+    "titre": "RDC : deux hommes transportant du matériel anti-Ebola tués dans une attaque",
+    "portee": "international",
+    "detectee_le": "2026-12-08T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français ; une seule source",
+    "sources": [
+      "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-8-2026/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-aoc-candidate-senat-2028",
+    "titre": "États-Unis : Alexandria Ocasio-Cortez candidate au Sénat en 2028",
+    "portee": "international",
+    "detectee_le": "2026-12-08T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "campagne politique",
+    "sources": [
+      "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-8-2026/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-loire-atlantique-incendie-explosions-maison",
+    "titre": "Loire-Atlantique : explosions et incendie dans une habitation isolée",
+    "portee": "france",
+    "detectee_le": "2026-12-08T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers local, aucun bilan ; une seule source",
+    "sources": [
+      "https://ouest-france.fr/faits-divers/incendie/des-explosions-entendues-dans-cette-habitation-isolee-dune-commune-de-loire-atlantique-les-pompiers-sur-place-pour-maitriser-lincendie-98450c00-f32a-11f1-9da8-b471bf7a4477"
+    ],
+    "plannerUrls": []
   }
 ]
