@@ -7262,5 +7262,53 @@
       "https://www.radioscoop.com/infos/greve-tcl-trafic-tres-perturbe-ce-mardi-8-decembre_369284"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-avion-gouvernemental-americain-moscou",
+    "titre": "Russie : un avion gouvernemental américain se pose de nouveau à Moscou",
+    "portee": "international",
+    "detectee_le": "2026-12-08T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune annonce officielle sur l'objet du vol",
+    "sources": [
+      "https://www.franceinfo.fr/monde/russie/un-avion-gouvernemental-americain-s-est-brievement-pose-a-moscou-pour-la-deuxieme-fois-en-trois-jours_8319645.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-new-york-metro-agression-mortelle",
+    "titre": "New York : manifestations après la mort d'un homme agressé dans le métro",
+    "portee": "international",
+    "detectee_le": "2026-12-08T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers à l'étranger",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/08/linfo-du-jour-8-decembre-2026-mi-journee"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-duterte-proces-cpi",
+    "titre": "La Haye : procès de Rodrigo Duterte devant la CPI",
+    "portee": "international",
+    "detectee_le": "2026-12-08T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : procès en cours, pas de décision",
+    "sources": [
+      "https://www.gmanetwork.com/news/topstories/nation/1011970/live-updates-rodrigo-duterte-trial-at-icc-dec-8-2026/story/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-pakistan-bombardement-afghanistan-mine",
+    "titre": "Pakistan : bombardement en Afghanistan après l'attaque d'une mine",
+    "portee": "international",
+    "detectee_le": "2026-12-08T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'événements déjà écartés (Nimroz, Reko Diq)",
+    "sources": [
+      "https://www.boursorama.com/actualite-economique/actualites/le-pakistan-bombarde-une-cible-en-afghanistan-apres-l-attaque-meurtriere-contre-une-mine-db9e3e4ff3d41218384ef4a0d4b2b63f"
+    ],
+    "plannerUrls": []
   }
 ]
