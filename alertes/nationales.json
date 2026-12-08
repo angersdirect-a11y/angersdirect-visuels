@@ -7190,5 +7190,77 @@
       "https://www.10things.news/p/10-things-global-news-8th-december-2e2"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-iran-ormuz-navire-qatari-missile-riyad",
+    "titre": "Iran : navire qatari touché à Ormuz, missile abattu au-dessus de Riyad",
+    "portee": "international",
+    "detectee_le": "2026-12-08T11:40:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, aucun bilan officiel",
+    "sources": [
+      "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-pakistan-frappe-nimroz-afghanistan",
+    "titre": "Afghanistan : frappe pakistanaise à Nimroz, trois soldats tués",
+    "portee": "international",
+    "detectee_le": "2026-12-08T11:40:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français ; une seule source",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-papouasie-emeutes-evacuation",
+    "titre": "Indonésie : plus de 3 600 évacués après des émeutes en Papouasie",
+    "portee": "international",
+    "detectee_le": "2026-12-08T11:40:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français ; une seule source",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-royaume-uni-colis-suspects-casernes",
+    "titre": "Royaume-Uni : colis suspects envoyés à des casernes",
+    "portee": "international",
+    "detectee_le": "2026-12-08T11:40:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime, enquête en cours ; une seule source",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-vigilance-jaune-neige-verglas-nord-est",
+    "titre": "Météo : vigilance jaune neige-verglas dans 15 départements du Nord-Est mercredi",
+    "portee": "france",
+    "detectee_le": "2026-12-08T11:40:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : vigilance jaune seulement, aucune orange ni rouge",
+    "sources": [
+      "https://www.itransports.fr/pluie-verglacante-mercredi-9-decembre-zones-pourquoi-pas-neige-reflexes-volant/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-greve-tcl-lyon-metros",
+    "titre": "Lyon : grève TCL, métros très perturbés mardi",
+    "portee": "france",
+    "detectee_le": "2026-12-08T11:40:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : perturbation locale",
+    "sources": [
+      "https://www.radioscoop.com/infos/greve-tcl-trafic-tres-perturbe-ce-mardi-8-decembre_369284"
+    ],
+    "plannerUrls": []
   }
 ]
