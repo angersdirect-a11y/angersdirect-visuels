@@ -7335,5 +7335,29 @@
       "https://fr.euronews.com/video/2026/12/08/telescope-spatial-roman-la-nasa-devoile-ses-premieres-images-de-lunivers"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-mort-francis-heaulme",
+    "titre": "Mort en prison du tueur en série Francis Heaulme",
+    "portee": "france",
+    "detectee_le": "2026-12-08T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas une personnalité de premier plan ; décès lundi 7 décembre, hors fenêtre de 3 heures",
+    "sources": [
+      "https://twog.fr/actualites-du-mardi-8-decembre-2026-le-comptwoir-du-jour/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-sri-lanka-depression-alerte-rouge",
+    "titre": "Sri Lanka : alerte rouge, une dépression doit devenir tempête cyclonique",
+    "portee": "international",
+    "detectee_le": "2026-12-08T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : alerte préventive, aucun bilan ; une seule source",
+    "sources": [
+      "https://www.newswire.lk/2026/12/08/todays-news-digest-december-8/"
+    ],
+    "plannerUrls": []
   }
 ]
