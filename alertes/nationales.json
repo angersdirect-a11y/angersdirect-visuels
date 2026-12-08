@@ -7490,5 +7490,29 @@
       "https://ouest-france.fr/faits-divers/incendie/des-explosions-entendues-dans-cette-habitation-isolee-dune-commune-de-loire-atlantique-les-pompiers-sur-place-pour-maitriser-lincendie-98450c00-f32a-11f1-9da8-b471bf7a4477"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-08-rdc-nyabiondo-engin-explosif",
+    "titre": "RDC : un engin explosif fait quatre morts à Nyabiondo",
+    "portee": "international",
+    "detectee_le": "2026-12-08T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français ; une seule source",
+    "sources": [
+      "https://actualite.cd/2026/12/08/nyabiondo-un-engin-explosif-fait-quatre-morts"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-07-senegal-mbour-accident-minicar",
+    "titre": "Sénégal : au moins 10 morts dans un accident de minicar près de Mbour",
+    "portee": "international",
+    "detectee_le": "2026-12-08T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : accident du 7 décembre, hors fenêtre de 3 heures ; une seule source",
+    "sources": [
+      "https://laviesenegalaise.com/au-moins-10-morts-et-cinq-blesses-graves-dans-un-accident-a-mbour"
+    ],
+    "plannerUrls": []
   }
 ]
