@@ -7805,5 +7805,53 @@
       "https://www.fox4news.com/news/earthquake-manhattan-beach-los-angeles-california-dec-3-2026"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "japon-panne-amadeus-vols-annules-20261209",
+    "titre": "Japon : vols annulés après une panne du logiciel de réservation Amadeus",
+    "portee": "international",
+    "detectee_le": "2026-12-09T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : perturbation à l'étranger, faible impact pour le public français ; une seule source",
+    "sources": [
+      "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "royaume-uni-iran-cyberattaque-industrielle-20261209",
+    "titre": "Royaume-Uni : l'Iran « très probablement » derrière une cyberattaque visant des équipements industriels",
+    "portee": "international",
+    "detectee_le": "2026-12-09T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : attribution d'une cyberattaque, pas un événement grave nouveau ; une seule source",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "finlande-accord-aide-ukraine-20261209",
+    "titre": "Finlande : accord d'aide à l'Ukraine sur fond de renforcement militaire russe à la frontière",
+    "portee": "international",
+    "detectee_le": "2026-12-09T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : annonce diplomatique, pas une escalade ; une seule source",
+    "sources": [
+      "https://www.france24.com/en/video/20261209-finland-announces-ukraine-aid-deal-amid-russian-military-build-up-on-border"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "spotify-suppression-400-postes-20261209",
+    "titre": "Spotify supprime 400 postes",
+    "portee": "international",
+    "detectee_le": "2026-12-09T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : actualité d'entreprise ; une seule source",
+    "sources": [
+      "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/"
+    ],
+    "plannerUrls": []
   }
 ]
