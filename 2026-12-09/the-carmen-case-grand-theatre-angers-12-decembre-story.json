@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/theatre-scene-vide.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "« The Carmen Case » au Grand-Théâtre",
+ "points": [
+  {
+   "chiffre": "20h",
+   "texte": "Samedi 12 décembre, place du Ralliement"
+  },
+  {
+   "chiffre": "80 €",
+   "texte": "Places de 5 à 80 €"
+  },
+  {
+   "chiffre": "18h30",
+   "texte": "Rencontre gratuite avec la cheffe Lucie Leguay"
+  },
+  {
+   "chiffre": "Bizet",
+   "texte": "Ses airs revisités avec la musique de Diana Soh"
+  }
+ ],
+ "encart": {
+  "label": "LE CONCEPT",
+  "texte": "Le meurtre de Carmen raconté comme un procès, vu depuis le jury"
+ }
+}

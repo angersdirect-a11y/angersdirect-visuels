@@ -9,7 +9,7 @@
   "source": "pexels",
   "page": "https://www.pexels.com/photo/illuminated-stage-of-an-empty-theater-19658083/",
   "licence": "Licence Pexels (libre, sans crédit obligatoire)",
-  "usage": "2026-11-18/killer-joe-grand-theatre"
+  "usage": "2026-11-18/killer-joe-grand-theatre ; 2026-12-09/the-carmen-case-grand-theatre-angers-12-decembre"
  },
  "magasin-meubles-showroom": {
   "source": "pexels",
@@ -158,5 +158,11 @@
  "bougies-nuit-priere": {
   "source": "Wikimedia Commons, Public domain image - candles at night for Christian prayer event",
   "licence": "CC0"
+ },
+ "feu-artifice-foule-nuit": {
+  "source": "pexels",
+  "page": "https://pexels.com/photo/2893330",
+  "licence": "Licence Pexels (libre, sans crédit obligatoire)",
+  "usage": "2026-12-09/montreuil-juigne-noel-est-dans-les-places-12-decembre"
  }
 }

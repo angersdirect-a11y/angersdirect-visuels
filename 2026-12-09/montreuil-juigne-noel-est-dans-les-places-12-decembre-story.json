@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/feu-artifice-foule-nuit.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Montreuil-Juigné fête Noël samedi",
+ "points": [
+  {
+   "chiffre": "9h30",
+   "texte": "Marché de Noël place de la République"
+  },
+  {
+   "chiffre": "10h",
+   "texte": "Père Noël et manège, chants des écoliers à 10h30"
+  },
+  {
+   "chiffre": "17h30",
+   "texte": "P'tit bal avec Les Lombreeks"
+  },
+  {
+   "chiffre": "19h30",
+   "texte": "Feu d'artifice depuis l'esplanade Jean-Moulin"
+  }
+ ],
+ "encart": {
+  "label": "SAMEDI 12 DÉCEMBRE",
+  "texte": "Place de la République, Montreuil-Juigné"
+ }
+}
