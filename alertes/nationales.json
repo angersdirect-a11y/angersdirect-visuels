@@ -7575,5 +7575,29 @@
       "https://afreeque.com/en/news/day/2026-12-09"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "japon-hiroshima-fusillade-clinique-dentaire-20261209",
+    "titre": "Japon : deux morts dans une fusillade dans une clinique dentaire à Hiroshima",
+    "portee": "international",
+    "detectee_le": "2026-12-09T08:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers à l'étranger, faible impact pour le public français ; une seule source lue",
+    "sources": [
+      "https://www.newsbytesapp.com/news/world/2-dead-after-shooting-at-dental-clinic-in-japan-s-hiroshima/story"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "iran-jour-chome-energie-20261209",
+    "titre": "Iran : 9 décembre déclaré jour non travaillé pour économiser l'énergie",
+    "portee": "international",
+    "detectee_le": "2026-12-09T08:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : mesure intérieure étrangère ; une seule source",
+    "sources": [
+      "https://en.apa.az/asia/iran-declares-december-9-non-working-day-to-conserve-energy-540926"
+    ],
+    "plannerUrls": []
   }
 ]
