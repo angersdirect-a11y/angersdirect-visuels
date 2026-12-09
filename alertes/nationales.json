@@ -7514,5 +7514,66 @@
       "https://laviesenegalaise.com/au-moins-10-morts-et-cinq-blesses-graves-dans-un-accident-a-mbour"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-vigilance-orange-neige-verglas-est",
+    "titre": "Météo : vigilance orange neige-verglas dans quatre départements de l'Est mercredi",
+    "portee": "france",
+    "detectee_le": "2026-12-09T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : vigilance orange sur quatre départements seulement, aucune rouge ni paralysie nationale",
+    "sources": [
+      "https://www.cnews.fr/france/2026-12-09/neige-verglas-voici-les-4-departements-places-en-vigilance-orange-ce-mercredi",
+      "https://fr.news.yahoo.com/sport/intemp%C3%A9ries-quatre-d%C3%A9partements-l-france-155958626.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-inde-nipah-quatre-morts",
+    "titre": "Inde : quatre morts, deux cas de virus Nipah détectés",
+    "portee": "international",
+    "detectee_le": "2026-12-09T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français ; une seule source (titre seul)",
+    "sources": [
+      "https://afreeque.com/en/news/day/2026-12-09"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-yemen-frappes-saoudiennes-neuf-morts",
+    "titre": "Yémen : neuf morts dans des frappes saoudiennes, explosion entendue à Riyad",
+    "portee": "international",
+    "detectee_le": "2026-12-09T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas une escalade majeure ; une seule source lue",
+    "sources": [
+      "https://ici.radio-canada.ca/article/info/2305728/yemen-neuf-morts-frappes-saoudiennes-explosion-riyad"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-etats-unis-sanctions-iran",
+    "titre": "États-Unis : nouvelles sanctions contre des dizaines de cibles iraniennes",
+    "portee": "international",
+    "detectee_le": "2026-12-09T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : mesure de sanctions, pas un événement grave ; une seule source",
+    "sources": [
+      "https://afreeque.com/en/news/day/2026-12-09"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-nigeria-plateau-attaques",
+    "titre": "Nigeria : attaques meurtrières dans l'État du Plateau",
+    "portee": "international",
+    "detectee_le": "2026-12-09T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français ; aucun bilan officiel lu ; une seule source",
+    "sources": [
+      "https://afreeque.com/en/news/day/2026-12-09"
+    ],
+    "plannerUrls": []
   }
 ]
