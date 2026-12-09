@@ -7853,5 +7853,29 @@
       "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-fed-taux-decembre",
+    "titre": "États-Unis : décision de la Fed sur ses taux directeurs",
+    "portee": "international",
+    "detectee_le": "2026-12-09T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : décision monétaire attendue, pas une alerte pour le grand public français",
+    "sources": [
+      "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-explosion-la-plaine",
+    "titre": "Explosion à La Plaine : un mort",
+    "portee": "france",
+    "detectee_le": "2026-12-09T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers local, une seule source",
+    "sources": [
+      "https://lemeridional.com/a-la-une/explosion-a-la-plaine-un-mort-et-des-questions/"
+    ],
+    "plannerUrls": []
   }
 ]
