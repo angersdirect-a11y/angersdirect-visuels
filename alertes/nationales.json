@@ -7599,5 +7599,55 @@
       "https://en.apa.az/asia/iran-declares-december-9-non-working-day-to-conserve-energy-540926"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-riyad-kingdom-tower-houthis-13-blesses",
+    "titre": "Arabie saoudite : un tir houthi touche la Kingdom Tower à Riyad, 13 blessés",
+    "portee": "international",
+    "detectee_le": "2026-12-09T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une série d'attaques déjà écartées, aucun mort ; faits de la nuit, hors fenêtre de 3 heures",
+    "sources": [
+      "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/",
+      "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-afghanistan-riposte-baloutchistan",
+    "titre": "Afghanistan : frappes de représailles contre des sites pakistanais au Baloutchistan",
+    "portee": "international",
+    "detectee_le": "2026-12-09T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'événements déjà écartés (Nimroz, Reko Diq) ; bilan annoncé par Kaboul seul, non confirmé ; annoncé dans la nuit, hors fenêtre de 3 heures",
+    "sources": [
+      "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
+      "https://www.arabnews.pk/world/afghanistan-says-it-struck-targets-in-pakistans-balochistan-in-retaliation-for-airstrikes-3009405"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-mort-frank-miller",
+    "titre": "Mort du scénariste de comics Frank Miller",
+    "portee": "international",
+    "detectee_le": "2026-12-09T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas une personnalité de tout premier plan pour le grand public français ; une seule source lue",
+    "sources": [
+      "https://bworldonline.com/arts-and-leisure/2026/12/09/799696/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-gouvernement-abaisse-prevision-croissance",
+    "titre": "France : le gouvernement abaisse sa prévision de croissance (0,2 % en 2026)",
+    "portee": "france",
+    "detectee_le": "2026-12-09T10:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : prévision économique, pas une alerte ; une seule source (agrégateur)",
+    "sources": [
+      "https://www.titrespresse.com/32242522603/insee-roland-lescure"
+    ],
+    "plannerUrls": []
   }
 ]
