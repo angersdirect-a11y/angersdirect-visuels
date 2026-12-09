@@ -7951,5 +7951,53 @@
       "https://polradar.fr/breves/plfss-2027-deux-motions-censure/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-tesla-spacex-fusion-annulee",
+    "titre": "États-Unis : la fusion Tesla-SpaceX annulée",
+    "portee": "international",
+    "detectee_le": "2026-12-09T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : actualité d'entreprise ; une seule source (titre seul)",
+    "sources": [
+      "https://tech.yahoo.com/general/breaking-news/article/the-tesla-spacex-merger-has-been-called-off-heres-why-elon-musk-wanted-it-so-badly-190110861.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-usa-chef-tue-trump-retribution",
+    "titre": "États-Unis : Trump réclame des représailles après la mort d'un chef battu",
+    "portee": "international",
+    "detectee_le": "2026-12-09T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers à l'étranger, réaction politique ; une seule source (titre seul)",
+    "sources": [
+      "https://www.yahoo.com/news/us/article/trump-calls-for-retribution-following-beating-death-of-jacky-liang-jie-cai-194224524.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-val-d-oise-chute-ascenseur",
+    "titre": "Val-d'Oise : deux techniciens grièvement blessés dans la chute d'un ascenseur",
+    "portee": "france",
+    "detectee_le": "2026-12-09T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers local, aucun mort ; une seule source",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/paris-ile-de-france/val-d-oise/les-freins-de-la-cabine-n-ont-pas-fonctionne-deux-techniciens-en-urgence-absolue-apres-avoir-chute-d-un-ascenseur-au-18e-etage-3463613.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-macron-recoit-zelensky-paris",
+    "titre": "Paris : Emmanuel Macron reçoit Volodymyr Zelensky",
+    "portee": "international",
+    "detectee_le": "2026-12-09T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : rencontre diplomatique annoncée, pas un événement de dernière minute",
+    "sources": [
+      "https://www.euronews.com/2026/12/09/french-president-emmanuel-macron-to-host-ukrainian-president-volodymyr-zelenskyy-in-paris"
+    ],
+    "plannerUrls": []
   }
 ]
