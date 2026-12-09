@@ -7926,5 +7926,30 @@
       "https://newscura.com/global/timeline/2026-12-09"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-soudan-kordofan-sud-raids-fsr",
+    "titre": "Soudan : des raids des FSR font 14 morts au Kordofan-Sud",
+    "portee": "international",
+    "detectee_le": "2026-12-09T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, faible impact pour le public français ; une seule source",
+    "sources": [
+      "https://www.dropsitenews.com/p/eisenkot-israeli-military-house-defense-bill-rsf-sudan"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-plfss-motions-censure-vote-attendu",
+    "titre": "France : vote des motions de censure sur le budget de la Sécu attendu",
+    "portee": "france",
+    "detectee_le": "2026-12-09T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "pas encore d'issue : vote annoncé pour vendredi 11 décembre selon la presse ; à proposer seulement si une motion est adoptée (suite de 2026-12-08-plfss-49-3-engage)",
+    "sources": [
+      "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-de-la-securite-sociale-sebastien-lecornu-declenche-le-49-3-le-rn-en-arbitre-sur-les-deux-motions-de-censure-deposees-par-la-gauche/",
+      "https://polradar.fr/breves/plfss-2027-deux-motions-censure/"
+    ],
+    "plannerUrls": []
   }
 ]
