@@ -7685,5 +7685,77 @@
       "https://armees.com/ukraine-russie-frappes-infrastructures-industrielles-decembre-2026/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-norvege-convoi-russe-baltique",
+    "titre": "Norvège : un convoi russe fait demi-tour en Baltique après une frappe ukrainienne",
+    "portee": "international",
+    "detectee_le": "2026-12-09T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une série de frappes ukrainiennes en Baltique déjà en cours, pas une escalade ; une seule source (titre seul)",
+    "sources": [
+      "https://www.euronews.com/2026/12/09/norway-tracks-russian-convoy-in-baltic-that-turned-back-after-ukrainian-strike"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-yemen-hopital-frappes-saoudiennes-31-blesses",
+    "titre": "Yémen : un hôpital endommagé, 31 employés blessés dans des frappes saoudiennes",
+    "portee": "international",
+    "detectee_le": "2026-12-09T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, bilan non officiel ; une seule source",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/09/yemen-hospital-damaged-and-31-workers-wounded-in-reported-saudi-strikes"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-liban-hezbollah-appel-greve-routes-bloquees",
+    "titre": "Liban : routes bloquées à Beyrouth après un appel du Hezbollah à la grève générale",
+    "portee": "international",
+    "detectee_le": "2026-12-09T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : tensions intérieures étrangères, aucun bilan ; une seule source",
+    "sources": [
+      "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-australie-cyberattaques-woolworths",
+    "titre": "Australie : cyberattaques contre le premier distributeur alimentaire",
+    "portee": "international",
+    "detectee_le": "2026-12-09T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français ; une seule source",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-coree-du-nord-deux-missiles-balistiques",
+    "titre": "Corée du Nord : deux missiles balistiques probables tirés",
+    "portee": "international",
+    "detectee_le": "2026-12-09T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : tirs habituels, tombés hors de la ZEE japonaise ; une seule source (agrégateur)",
+    "sources": [
+      "https://stocknow.ai/en/breaking-news/tydyxqnkk1wfzgqe2y8yepld/newsquawk-daily-us-opening-news-9th-december-2026"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-presidentielle-2027-consultations-dates",
+    "titre": "Présidentielle 2027 : nouvelles consultations sur les dates du scrutin",
+    "portee": "france",
+    "detectee_le": "2026-12-09T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "campagne politique",
+    "sources": [
+      "https://www.titrespresse.com/32260672603/n171-nantes-rennes"
+    ],
+    "plannerUrls": []
   }
 ]
