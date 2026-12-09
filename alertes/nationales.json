@@ -7649,5 +7649,41 @@
       "https://www.titrespresse.com/32242522603/insee-roland-lescure"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-papouasie-troubles-64-morts",
+    "titre": "Indonésie : au moins 64 morts dans les troubles en Papouasie",
+    "portee": "international",
+    "detectee_le": "2026-12-09T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite de troubles commencés le 1er décembre (déjà écartés), faible impact pour le public français ; une seule source lue (agrégateur)",
+    "sources": [
+      "https://www.10things.news/p/10-things-global-news-9th-december-ba1"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-toulouse-incendie-maisons-quatre-blesses",
+    "titre": "Haute-Garonne : deux maisons détruites par un incendie près de Toulouse, quatre blessés",
+    "portee": "france",
+    "detectee_le": "2026-12-09T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers local, aucun mort",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/deux-maisons-mitoyennes-detruites-pres-de-toulouse-par-un-incendie-dans-la-nuit-quatre-blesses-dont-un-grave-3463208.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-ukraine-frappes-russes-industrie",
+    "titre": "Ukraine : Moscou revendique de nouvelles frappes contre des sites industriels",
+    "portee": "international",
+    "detectee_le": "2026-12-09T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas une escalade ; revendication d'une seule partie",
+    "sources": [
+      "https://armees.com/ukraine-russie-frappes-infrastructures-industrielles-decembre-2026/"
+    ],
+    "plannerUrls": []
   }
 ]
