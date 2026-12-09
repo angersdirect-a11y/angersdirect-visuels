@@ -7757,5 +7757,53 @@
       "https://www.titrespresse.com/32260672603/n171-nantes-rennes"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-ue-instrument-anticoercition-chine",
+    "titre": "UE : Bruxelles prépare un « interrupteur » en cas de guerre commerciale avec la Chine",
+    "portee": "international",
+    "detectee_le": "2026-12-09T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : projet de politique commerciale, pas un événement ; une seule source",
+    "sources": [
+      "https://www.aljazeera.com/news/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-canada-manifestations-loi-grands-projets",
+    "titre": "Canada : manifestations contre une loi accélérant les grands projets",
+    "portee": "international",
+    "detectee_le": "2026-12-09T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français ; une seule source",
+    "sources": [
+      "https://www.aljazeera.com/news/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-etats-unis-frappes-bateaux-ong",
+    "titre": "États-Unis : des ONG dénoncent les frappes contre des bateaux présumés de narcotrafiquants",
+    "portee": "international",
+    "detectee_le": "2026-12-09T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : réaction d'ONG, pas un événement nouveau ; une seule source",
+    "sources": [
+      "https://www.aljazeera.com/news/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-los-angeles-seisme-repliques",
+    "titre": "Los Angeles : séisme de magnitude 5,0 et centaines de répliques",
+    "portee": "international",
+    "detectee_le": "2026-12-09T15:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : séisme du 3 décembre, hors fenêtre de 3 heures, pas de victime signalée",
+    "sources": [
+      "https://www.fox4news.com/news/earthquake-manhattan-beach-los-angeles-california-dec-3-2026"
+    ],
+    "plannerUrls": []
   }
 ]
