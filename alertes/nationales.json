@@ -7902,5 +7902,29 @@
       "https://www.euronews.com/video/2026/12/09/protesters-throw-molotov-cocktails-at-police-during-anti-government-protest-in-albania"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-saint-domingue-fusillade-quatre-morts",
+    "titre": "République dominicaine : quatre morts dans une fusillade avec la police à Saint-Domingue",
+    "portee": "international",
+    "detectee_le": "2026-12-09T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers à l'étranger, faible impact pour le public français ; une seule source",
+    "sources": [
+      "https://riotimesonline.com/santo-domingo-police-shootout-megacentro-avenue"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-piratages-installations-eau-monde",
+    "titre": "Cyberattaques contre des installations d'eau dans plus de vingt pays",
+    "portee": "international",
+    "detectee_le": "2026-12-09T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : révélation d'une campagne de piratage, aucun impact immédiat signalé en France ; une seule source (agrégateur)",
+    "sources": [
+      "https://newscura.com/global/timeline/2026-12-09"
+    ],
+    "plannerUrls": []
   }
 ]
