@@ -106,15 +106,16 @@ Aucun crochet ne doit apparaître sur un visuel. Les mots entre crochets ne sont
 
 ## Chaque article publié : Facebook + Instagram + story + X (règle de Valentin, 23 novembre 2026)
 
-Tout article publié sur angersdirect.fr a toujours : un post Facebook avec visuel, un post Instagram avec visuel (publication manuelle, voir la règle du 20 novembre), une story Facebook + Instagram 1080x1920 et un post X avec le visuel du post. Les résultats sportifs importants (Angers SCO, Ducs, EAB, SCO Handball, Loups) ne restent jamais sans publication. La tâche « Réseaux sociaux : chaque article publié » passe toutes les heures de 7h à 23h ; un article publié après 22h30 est posté le lendemain à 7h45. On ne saute un article que si une publication Metricool contient déjà son URL.
+Tout article publié sur angersdirect.fr a toujours : un post Facebook avec visuel, un post Instagram avec visuel (publication automatique, voir la règle du 9 décembre), une story Facebook + Instagram 1080x1920 et un post X avec le visuel du post. Les résultats sportifs importants (Angers SCO, Ducs, EAB, SCO Handball, Loups) ne restent jamais sans publication. La tâche « Réseaux sociaux : chaque article publié » passe toutes les heures de 7h à 23h ; un article publié après 22h30 est posté le lendemain à 7h45. On ne saute un article que si une publication Metricool contient déjà son URL.
 
 ## Chaque article : un visuel Instagram + une story (règle de Valentin, 20 novembre 2026)
 
-Tout article d'angersdirect.fr (y compris l'article du carrousel week-end) a toujours son visuel Instagram 1080x1350 (`visuel.py`, type `article` ou `sombre`, avec photo) et sa story 1080x1920 (`story_points.py`, même photo). Le post Instagram part en publication manuelle (voir la règle du 20 novembre ci-dessous), la story aussi, 5 minutes après (règle du 30 novembre : sticker « Lien » ajouté à la main). Exemple : `2026-11-20/week-end/article-instagram.json` et `article-story.json`.
+Tout article d'angersdirect.fr (y compris l'article du carrousel week-end) a toujours son visuel Instagram 1080x1350 (`visuel.py`, type `article` ou `sombre`, avec photo) et sa story 1080x1920 (`story_points.py`, même photo). Le post Instagram part en publication automatique (règle du 9 décembre ci-dessous) ; la story part en publication manuelle, 5 minutes après (règle du 30 novembre : sticker « Lien » ajouté à la main). Exemple : `2026-11-20/week-end/article-instagram.json` et `article-story.json`.
 
-## Posts Instagram des articles : publication manuelle (règle de Valentin, 20 novembre 2026)
+## Posts des articles : publication automatique partout, seules les stories restent manuelles (règle de Valentin, 9 décembre 2026, remplace la règle du 20 novembre)
 
-Tout post Instagram (fil) qui annonce un article d'angersdirect.fr se programme avec `autoPublish: false` dans Metricool : à l'heure prévue, Valentin reçoit une notification de l'appli Metricool sur son téléphone, ajoute le lien de l'article puis publie lui-même. Le lien complet de l'article est préparé à l'avance dans la légende, à la place de « Tous les détails sur angersdirect.fr » : « 👉 L'article : https://angersdirect.fr/<rubrique>/<slug> », pour qu'il n'ait qu'à le copier. Facebook, X et LinkedIn restent en publication automatique (sauf les scores, toujours en validation). Les stories liées à un article partent en publication manuelle (règle du 30 novembre ci-dessus).
+Valentin ne publie lui-même que les stories Instagram et Facebook liées à un article, pour y ajouter le sticker « Lien » (règle du 30 novembre ci-dessus).
+Tous les posts d'un article partent en **publication automatique** (`autoPublish: true`) : Facebook, fil Instagram **et X, à chaque fois**. Légende Instagram : « 👉 Tous les détails sur angersdirect.fr » (un lien n'est pas cliquable dans une légende). Facebook et X portent le lien complet de l'article. Exception inchangée : les scores sportifs restent en validation.
 
 ## Jamais « lien en bio »
 
