@@ -7877,5 +7877,30 @@
       "https://lemeridional.com/a-la-une/explosion-a-la-plaine-un-mort-et-des-questions/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-incendie-piscine-rosny-sous-bois",
+    "titre": "Seine-Saint-Denis : violent incendie de la piscine de Rosny-sous-Bois",
+    "portee": "france",
+    "detectee_le": "2026-12-09T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : incendie maîtrisé, aucune victime signalée",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-saint-denis/incendie-a-la-piscine-de-rosny-sous-bois-la-toiture-en-flammes-d-importants-moyens-deployes-3463496.html",
+      "https://www.ici.fr/ile-de-france/seine-saint-denis-93/rosny-sous-bois/seine-saint-denis-un-incendie-ravage-la-piscine-de-rosny-sous-bois-7946121"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-albanie-manifestation-cocktails-molotov",
+    "titre": "Albanie : cocktails Molotov contre la police lors d'une manifestation antigouvernementale",
+    "portee": "international",
+    "detectee_le": "2026-12-09T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : troubles intérieurs étrangers, aucun bilan ; une seule source (titre seul)",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/09/protesters-throw-molotov-cocktails-at-police-during-anti-government-protest-in-albania"
+    ],
+    "plannerUrls": []
   }
 ]
