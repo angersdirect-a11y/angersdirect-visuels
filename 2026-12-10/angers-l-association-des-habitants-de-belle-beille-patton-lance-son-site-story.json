@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/angers-l-association-des-habitants-de-belle-beille-patton-lance-son-site.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Belle-Beille Patton a son site internet",
+ "points": [
+  {
+   "chiffre": "En ligne",
+   "texte": "L'association des habitants vient de créer son site"
+  },
+  {
+   "chiffre": "Actus",
+   "texte": "Les adhérents y suivent la vie de l'association"
+  },
+  {
+   "chiffre": "Gratuit",
+   "texte": "Le site est hébergé sur une plateforme gratuite"
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
