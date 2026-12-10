@@ -8136,5 +8136,53 @@
       "https://fr.headtopics.com/news/un-enfant-de-10-ans-mortellement-percute-par-un-bus-a-90617448"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-poutine-refuse-fin-guerre",
+    "titre": "Russie : Poutine refuse d'évoquer la fin de la guerre en Ukraine",
+    "portee": "international",
+    "detectee_le": "2026-12-10T20:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration, pas de fait nouveau majeur",
+    "sources": [
+      "https://fr.euronews.com/2026/12/10/poutine-refuse-devoquer-la-fin-de-la-guerre-et-assure-que-leconomie-russe-est-stable"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-ue-sanctions-russie-bloquees",
+    "titre": "UE : la Bulgarie et le Danemark bloquent le nouveau paquet de sanctions contre la Russie",
+    "portee": "international",
+    "detectee_le": "2026-12-10T20:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/10/la-bulgarie-et-le-danemark-bloquent-le-nouveau-paquet-de-sanctions-de-lue-contre-la-russie"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-tchernihiv-centre-commercial",
+    "titre": "Ukraine : une femme retrouvée morte sous les décombres d'un centre commercial à Tchernihiv",
+    "portee": "international",
+    "detectee_le": "2026-12-10T20:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/10/ukraine-une-femme-retrouvee-morte-sous-les-decombres-dun-centre-commercial-de-chernihiv"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-gaza-pluies-camps",
+    "titre": "Gaza : pluies hivernales dans les camps",
+    "portee": "international",
+    "detectee_le": "2026-12-10T20:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/10/gaza-des-pluies-hivernales-ravagent-les-camps-le-retour-des-fraises-nourrit-lespoir"
+    ],
+    "plannerUrls": []
   }
 ]
