@@ -1,0 +1,28 @@
+{
+ "photo": "outils/photos/grand-noel-chateau-angers-2026-affiche.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "C'est aujourd'hui : La Belle Échoppe au château d'Angers",
+ "points": [
+  {
+   "chiffre": "Dès 18h",
+   "texte": "ouverture ce vendredi, en nocturne jusqu'à 21h30"
+  },
+  {
+   "chiffre": "Sam. 12",
+   "texte": "de 10h à 21h30"
+  },
+  {
+   "chiffre": "Dim. 13",
+   "texte": "de 10h à 20h30"
+  },
+  {
+   "chiffre": "9,50 €",
+   "texte": "l'entrée, gratuit pour les moins de 18 ans"
+  }
+ ],
+ "encart": {
+  "label": "AU PROGRAMME",
+  "texte": "33 créateurs, spectacle sur glace, Madame Noël et remparts illuminés."
+ }
+}
