@@ -1,0 +1,13 @@
+{
+ "photo": "outils/photos/musee-jean-lurcat-angers.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Le Chant du Monde est de retour à Angers",
+ "points": [
+  {"chiffre": "343 m²", "texte": "De tapisserie, de nouveau visibles depuis le 3 décembre"},
+  {"chiffre": "73 757", "texte": "Visiteurs pour l'exposition Tolkien à Aubusson, un record"},
+  {"chiffre": "1968", "texte": "Installée depuis cette date dans l'ancien hôpital Saint-Jean"},
+  {"chiffre": "40 ans", "texte": "L'âge du musée Jean-Lurçat cette année"}
+ ],
+ "encart": {"label": "OÙ ?", "texte": "Musée Jean-Lurçat, Angers"}
+}
