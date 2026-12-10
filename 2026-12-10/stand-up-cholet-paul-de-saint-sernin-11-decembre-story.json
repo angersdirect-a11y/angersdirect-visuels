@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/paul-de-saint-sernin.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Paul de Saint Sernin sur scène à Cholet",
+ "points": [
+  {"chiffre": "Ven. 11", "texte": "Une seule date, vendredi 11 décembre"},
+  {"chiffre": "20h30", "texte": "Début du spectacle"},
+  {"chiffre": "1h10", "texte": "De stand-up, tendre et drôle"},
+  {"chiffre": "16 ans", "texte": "Déconseillé aux moins de 16 ans"}
+ ],
+ "encart": {"label": "TARIFS", "texte": "De 17 à 32 €"}
+}
