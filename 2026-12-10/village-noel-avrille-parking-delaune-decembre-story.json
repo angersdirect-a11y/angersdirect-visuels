@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/village-noel-avrille-parking-delaune-decembre.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Avrillé ouvre son premier village de Noël",
+ "points": [
+  {"chiffre": "11 et 12", "texte": "Vendredi et samedi, parking Delaune"},
+  {"chiffre": "Stands", "texte": "Artisans, producteurs, vin chaud, crêpes et fouées"},
+  {"chiffre": "Balades", "texte": "En chiens de traîneau, et photos avec le Père Noël"},
+  {"chiffre": "16 déc.", "texte": "Dernier jour pour la boîte aux lettres du Père Noël, devant la mairie"}
+ ],
+ "encart": {"label": "TOUT SAVOIR", "texte": "L'article complet sur angersdirect.fr"}
+}
