@@ -8048,5 +8048,43 @@
       "https://franceinfo.fr/monde/russie/une-attaque-massive-ukrainienne-fait-au-moins-huit-morts-et-77-blesses-dans-le-sud-de-la-russie_8322315.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-mort-ginette-kolinka",
+    "titre": "Mort de Ginette Kolinka, rescapée d'Auschwitz, à 101 ans",
+    "portee": "france",
+    "detectee_le": "2026-12-10T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre de 3 heures : décès annoncé par la famille le 9 décembre vers 20h ; une seule page lisible pour confirmer",
+    "sources": [
+      "https://actu.orange.fr/france/ginette-kolinka-rescapee-de-la-shoah-est-morte-a-101-ans-l-express-via-6medias-CNT000002ufBS4.html",
+      "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
+      "https://www.ozap.com/actu/deprogrammation-france-5-casse-sa-soiree-en-urgence-ce-jeudi-10-decembre-2026/658398"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-03-russie-sarov-explosion-centre-nucleaire",
+    "titre": "Russie : six morts dans l'explosion du centre nucléaire de Sarov",
+    "portee": "international",
+    "detectee_le": "2026-12-10T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faits du 3 décembre, révélations du 10 décembre, une seule source lue",
+    "sources": [
+      "https://kyivindependent.com/scientists-developing-experimental-military-technology-killed-in-russian-nuclear-plant-blast-reuters-reports/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "canada-tumbler-ridge-tuerie-plainte-chatgpt",
+    "titre": "Canada : plainte contre ChatGPT après la tuerie de Tumbler Ridge",
+    "portee": "international",
+    "detectee_le": "2026-12-10T17:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faits anciens, suite judiciaire ; une seule source",
+    "sources": [
+      "https://linfoauquotidien.com/faits-divers/une-tuerie-dans-une-ecole-fait-8-victimes-lauteure-de-18-ans-avait-planifie-son-attaque-avec-chatgpt/"
+    ],
+    "plannerUrls": []
   }
 ]
