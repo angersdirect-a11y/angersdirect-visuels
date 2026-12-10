@@ -8256,5 +8256,17 @@
       "https://fr.euronews.com/video/2026/12/10/linfo-du-jour-10-decembre-2026-soir"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-mort-don-mclean",
+    "titre": "Mort du chanteur américain Don McLean (« American Pie ») à 81 ans",
+    "portee": "international",
+    "detectee_le": "2026-12-10T23:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : personnalité pas de tout premier plan pour le public français ; une seule source lue (décès confirmé par son agent)",
+    "sources": [
+      "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/don-mclean-american-pie-singer-215333402.html"
+    ],
+    "plannerUrls": []
   }
 ]
