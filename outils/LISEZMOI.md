@@ -37,6 +37,8 @@ Toute story Instagram ou Facebook qui accompagne un article d'angersdirect.fr se
 - l'alerte mail est envoyée à redaction@angersdirect.fr par la tâche « Stories à lien : alerte mail » (toutes les heures, de 6h50 à 22h50), avec le visuel de la story, l'heure et le lien à copier. Elle repasse aussi en manuel toute story liée à un article restée en publication automatique.
 Les stories sans article (météo, alertes, scores, carrousel du week-end sans article) restent en publication automatique.
 
+**Filet de sécurité (règle de Valentin, 10 décembre 2026)** : une story en publication manuelle que Valentin n'a pas publiée dans l'heure qui suit son heure prévue est publiée automatiquement (tâche planifiée « Stories en publication manuelle oubliées », toutes les heures à H:43). Une story pour un événement du jour même (« c'est aujourd'hui ») n'a pas besoin du sticker « Lien » : elle part directement en publication automatique, sans « Lien : » dans son mediaAltText.
+
 ## Une des matchs importants : modèle « UNE CHOC » (règle de Valentin, 27 novembre 2026)
 
 Le jour d'un match important, l'article d'avant-match passe en une toute la journée, avec comme photo de couverture le visuel « UNE CHOC » (validé sur Angers SCO - RC Lens, `2026-11-28/sco-lens-eclair.png`). Toujours ce même modèle, ne pas en inventer un autre :
