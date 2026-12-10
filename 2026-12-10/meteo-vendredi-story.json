@@ -1,0 +1,10 @@
+{
+ "type": "meteo_story",
+ "jour": "Vendredi 11 décembre",
+ "creneaux": [
+  {"label": "Matin", "icone": "nuage", "temp": 9},
+  {"label": "Après-midi", "icone": "eclaircies", "temp": 12},
+  {"label": "Soir", "icone": "nuage", "temp": 10}
+ ],
+ "bas": "Min. 8° · Max. 12° · Vent 12 km/h · Pluie 25 %"
+}
