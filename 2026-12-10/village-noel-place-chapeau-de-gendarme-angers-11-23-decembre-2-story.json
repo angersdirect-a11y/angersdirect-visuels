@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/village-noel-place-chapeau-de-gendarme-angers-11-23-decembre-2.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Un village de Noël au Chapeau-de-Gendarme",
+ "points": [
+  {
+   "chiffre": "13 jours",
+   "texte": "Du 11 au 23 décembre, sans exception, sur la place"
+  },
+  {
+   "chiffre": "9h-18h",
+   "texte": "Des manèges sur la place pendant toute la période"
+  },
+  {
+   "chiffre": "19 déc.",
+   "texte": "Le Père Noël arrive à 10h, avec des animaux de la ferme toute la journée"
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
