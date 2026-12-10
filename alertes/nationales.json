@@ -8123,5 +8123,18 @@
       "https://www.franceinfo.fr/societe/armee-securite-defense/direct-discours-d-emmanuel-macron-sur-la-defense-le-chef-de-l-etat-va-evoquer-sa-vision-strategique-a-l-heure-de-l-ia-et-des-drones_8323206.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-coubron-enfant-bus",
+    "titre": "Seine-Saint-Denis : un enfant de 10 ans à vélo tué par un bus à Coubron",
+    "portee": "france",
+    "detectee_le": "2026-12-10T19:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers local, faible impact national",
+    "sources": [
+      "https://www.dhnet.be/actu/monde/2026/12/10/accident-dramatique-a-paris-un-enfant-de-10-ans-a-velo-tue-par-un-bus-SFAMG5G2DZHYHAG4AF3QT5R5BQ/",
+      "https://fr.headtopics.com/news/un-enfant-de-10-ans-mortellement-percute-par-un-bus-a-90617448"
+    ],
+    "plannerUrls": []
   }
 ]
