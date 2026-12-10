@@ -8232,5 +8232,29 @@
       "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-evening"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-russie-roldugin-condamne",
+    "titre": "Russie : un journaliste d'investigation condamné à près de six ans de colonie",
+    "portee": "international",
+    "detectee_le": "2026-12-10T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (titre seul)",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/10/linfo-du-jour-10-decembre-2026-soir"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-ue-accord-mobilite-militaire",
+    "titre": "UE : accord pour faciliter les mouvements de troupes",
+    "portee": "international",
+    "detectee_le": "2026-12-10T22:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : accord législatif, pas une alerte",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/10/linfo-du-jour-10-decembre-2026-soir"
+    ],
+    "plannerUrls": []
   }
 ]
