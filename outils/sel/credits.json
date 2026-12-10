@@ -3,7 +3,7 @@
   "source": "pexels",
   "page": "https://www.pexels.com/photo/a-hand-holding-a-hanging-christmas-wreath-6063155/",
   "licence": "Licence Pexels (libre, sans crédit obligatoire)",
-  "usage": "2026-11-18/marche-noel-ponts-de-ce-athletis"
+  "usage": "2026-11-18/marche-noel-ponts-de-ce-athletis ; 2026-12-10/saint-clement-de-la-place-marche-noel-melletieres-13-decembre"
  },
  "theatre-scene-vide": {
   "source": "pexels",
@@ -164,5 +164,11 @@
   "page": "https://pexels.com/photo/2893330",
   "licence": "Licence Pexels (libre, sans crédit obligatoire)",
   "usage": "2026-12-09/montreuil-juigne-noel-est-dans-les-places-12-decembre"
+ },
+ "magie-cartes-mains-nuit": {
+  "source": "pexels",
+  "page": "https://www.pexels.com/photo/magician-holding-playing-cards-in-night-setting-35176748/",
+  "licence": "Licence Pexels (libre, sans crédit obligatoire)",
+  "usage": "2026-12-10/festival-mondial-magie-arena-loire-trelaze-11-decembre"
  }
 }

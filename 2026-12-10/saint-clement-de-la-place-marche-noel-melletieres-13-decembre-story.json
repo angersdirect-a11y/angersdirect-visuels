@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/marche-noel-couronne-artisan.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Marché de Noël à Saint-Clément-de-la-Place",
+ "points": [
+  {
+   "chiffre": "Dim. 13",
+   "texte": "Un seul jour, dimanche 13 décembre"
+  },
+  {
+   "chiffre": "10h-18h",
+   "texte": "Ouvert toute la journée, sans interruption"
+  },
+  {
+   "chiffre": "Gratuit",
+   "texte": "Entrée libre pour tous"
+  }
+ ],
+ "encart": {
+  "label": "OÙ ?",
+  "texte": "Domaine des Melletières, 211 chemin des Moirons"
+ }
+}

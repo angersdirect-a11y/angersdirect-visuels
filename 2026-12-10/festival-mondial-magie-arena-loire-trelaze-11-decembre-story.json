@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/magie-cartes-mains-nuit.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Festival mondial de la magie à Trélazé",
+ "points": [
+  {
+   "chiffre": "Ven. 11",
+   "texte": "Une seule date, vendredi 11 décembre"
+  },
+  {
+   "chiffre": "20h",
+   "texte": "Début du spectacle, places assises numérotées"
+  },
+  {
+   "chiffre": "1h50",
+   "texte": "Environ, sans entracte"
+  },
+  {
+   "chiffre": "4 ans",
+   "texte": "Déconseillé aux enfants de moins de 4 ans"
+  }
+ ],
+ "encart": {
+  "label": "OÙ ?",
+  "texte": "Arena Loire, Trélazé"
+ }
+}
