@@ -7999,5 +7999,29 @@
       "https://www.euronews.com/2026/12/09/french-president-emmanuel-macron-to-host-ukrainian-president-volodymyr-zelenskyy-in-paris"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-etats-unis-menace-shutdown",
+    "titre": "États-Unis : le Congrès cherche à éviter un arrêt des financements fédéraux",
+    "portee": "international",
+    "detectee_le": "2026-12-10T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : menace de shutdown, pas encore d'issue ; faible impact pour le public français",
+    "sources": [
+      "https://www.wlrn.org/npr-breaking-news/2026-12-10/morning-news-brief"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-new-york-attaque-metro",
+    "titre": "New York : attaque mortelle dans le métro, un adolescent mis en cause",
+    "portee": "international",
+    "detectee_le": "2026-12-10T11:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers à l'étranger, date non établie ; une seule source (titres seuls)",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-10th-060032427.html"
+    ],
+    "plannerUrls": []
   }
 ]
