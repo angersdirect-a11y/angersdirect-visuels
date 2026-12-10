@@ -8184,5 +8184,53 @@
       "https://fr.euronews.com/video/2026/12/10/gaza-des-pluies-hivernales-ravagent-les-camps-le-retour-des-fraises-nourrit-lespoir"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-flydubai-attaque-cockpit-dejouee",
+    "titre": "Avion Flydubai : attaque contre le cockpit déjouée",
+    "portee": "international",
+    "detectee_le": "2026-12-10T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime signalée, date non établie ; une seule source (titre seul)",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-evening"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-ue-accord-euro-numerique",
+    "titre": "UE : accord sur la création de l'euro numérique",
+    "portee": "international",
+    "detectee_le": "2026-12-10T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : accord législatif, pas une alerte de dernière minute ; une seule source",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-evening"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-israel-vote-gouvernement-eisenkot",
+    "titre": "Israël : vote sur un nouveau gouvernement",
+    "portee": "international",
+    "detectee_le": "2026-12-10T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : politique intérieure étrangère ; une seule source (titre seul)",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-evening"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-ue-sommet-budget-reporte",
+    "titre": "UE : discussions budgétaires du sommet annulées",
+    "portee": "international",
+    "detectee_le": "2026-12-10T21:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (titre seul)",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-evening"
+    ],
+    "plannerUrls": []
   }
 ]
