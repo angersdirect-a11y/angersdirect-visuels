@@ -8086,5 +8086,42 @@
       "https://linfoauquotidien.com/faits-divers/une-tuerie-dans-une-ecole-fait-8-victimes-lauteure-de-18-ans-avait-planifie-son-attaque-avec-chatgpt/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-yemen-coalition-frappes-massives-sanaa",
+    "titre": "Yémen : la coalition menée par l'Arabie saoudite intensifie ses frappes sur Sanaa",
+    "portee": "international",
+    "detectee_le": "2026-12-10T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours déjà écartée à plusieurs reprises ; aucun bilan officiel",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/10/linfo-du-jour-10-decembre-2026-soir",
+      "https://www.aljazeera.com/news/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-temperatures-mondiales-plus-2-degres",
+    "titre": "Températures mondiales au-dessus de 2 degrés pour la première fois",
+    "portee": "international",
+    "detectee_le": "2026-12-10T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : donnée climatique, pas une alerte de dernière minute ; une seule source (titre seul)",
+    "sources": [
+      "https://www.aljazeera.com/news/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-macron-discours-armees-ia-drones",
+    "titre": "Discours d'Emmanuel Macron sur les armées, l'IA et les drones",
+    "portee": "france",
+    "detectee_le": "2026-12-10T18:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : discours programmé, aucune décision changeant la vie quotidienne",
+    "sources": [
+      "https://www.franceinfo.fr/societe/armee-securite-defense/direct-discours-d-emmanuel-macron-sur-la-defense-le-chef-de-l-etat-va-evoquer-sa-vision-strategique-a-l-heure-de-l-ia-et-des-drones_8323206.html"
+    ],
+    "plannerUrls": []
   }
 ]
