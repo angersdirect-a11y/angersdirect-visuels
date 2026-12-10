@@ -8023,5 +8023,30 @@
       "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-10th-060032427.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-09-colombie-drone-helicoptere-president",
+    "titre": "Colombie : un drone explosif vise l'hélicoptère du président à Pasto",
+    "portee": "international",
+    "detectee_le": "2026-12-10T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faits du 9 décembre, hors fenêtre de 3 heures ; aucun article lisible pour confirmer le bilan",
+    "sources": [
+      "https://www.lapresse.ca/international/amerique-latine/2026-12-09/colombie/le-president-denonce-un-attentat-dirige-contre-son-helicoptere.php",
+      "https://www.24heures.ch/colombie-le-president-vise-par-une-attaque-au-drone-604088607670"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-10-ukraine-attaque-sud-russie-huit-morts",
+    "titre": "Attaque ukrainienne dans le sud de la Russie : au moins 8 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-10T12:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas une escalade ; bilan non vérifié (pages illisibles)",
+    "sources": [
+      "https://franceinfo.fr/monde/russie/une-attaque-massive-ukrainienne-fait-au-moins-huit-morts-et-77-blesses-dans-le-sud-de-la-russie_8322315.html"
+    ],
+    "plannerUrls": []
   }
 ]
