@@ -8541,5 +8541,43 @@
       "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-quatre-morts-dans-lexplosion-dune-voiture-a-kiev-le-service-de-securite-denonce-une-campagne-de-destabilisation-russe-3b29fe1e-f563-11f1-a42a-9e0dd52ecb90"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-zaporijjia-frappes-bus-25-morts",
+    "titre": "Ukraine : des frappes russes sur deux bus à Zaporijjia font au moins 25 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-11T19:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre de 3 heures (bilan annoncé vers 16h, heure de Paris) ; suite d'une guerre en cours, pas une escalade ; aucune dépêche AFP/AP lue",
+    "sources": [
+      "https://en.apa.az/europe/russian-army-strikes-two-buses-in-ukraines-zaporizhzhia-killing-25-and-injuring-18-541701",
+      "https://militarnyi.com/en/news/russians-kill-25-people-drone-attacks-buses-zaporizhzhia",
+      "https://www.humenglish.com/news/1000411/kyiv-car-bomb-kills-ukrainian-general-as-russian-strikes-kill-25-in-zaporizhzhia"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-odessa-dnipro-frappes",
+    "titre": "Ukraine : frappes russes sur Odessa et Dnipro, 2 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-11T19:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours ; une seule source",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/11/ukraine-des-frappes-russes-a-odessa-et-dnipro-font-2-morts-et-10-blesses"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-paris-11e-incendie-appartement",
+    "titre": "Paris : un mort dans l'incendie d'un appartement du 11e arrondissement",
+    "portee": "france",
+    "detectee_le": "2026-12-11T19:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers local ; une seule source",
+    "sources": [
+      "https://sevenradio.fr/2026/12/11/paris-un-mort-dans-lincendie-dun-appartement-du-11e-arrondissement/"
+    ],
+    "plannerUrls": []
   }
 ]
