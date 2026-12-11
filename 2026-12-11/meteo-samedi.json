@@ -1,0 +1,22 @@
+{
+ "type": "meteo",
+ "jour": "Samedi 12 décembre",
+ "creneaux": [
+  {
+   "label": "Matin",
+   "icone": "nuage",
+   "temp": 7
+  },
+  {
+   "label": "Après-midi",
+   "icone": "pluie_faible",
+   "temp": 9
+  },
+  {
+   "label": "Soir",
+   "icone": "pluie_faible",
+   "temp": 10
+  }
+ ],
+ "bas": "Min. 5° · Max. 10° · Vent 15 km/h · Pluie 70 %"
+}
