@@ -8318,5 +8318,54 @@
       "https://infobae.com/america/agencias/2026/12/11/viernes-11-de-diciembre-de-2026-0200-gmt"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-koweit-43-soldats-americains-blesses-revelation",
+    "titre": "Koweït : au moins 43 soldats américains blessés dans l'attaque iranienne de mars, selon une enquête",
+    "portee": "international",
+    "detectee_le": "2026-12-11T08:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : révélation sur des faits de mars 2026, pas un événement nouveau",
+    "sources": [
+      "https://tafs.uz/en/2026/12/11/number-of-us-troops-wounded-in-iranian-strike-on-kuwait-turns-out-higher-43-people",
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-11-2026/4155300"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-iran-drone-qeshm-petrolier-mine-ormuz",
+    "titre": "Iran : drone américain abattu au-dessus de Qeshm, pétrolier en feu après une mine près d'Ormuz",
+    "portee": "international",
+    "detectee_le": "2026-12-11T08:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, revendications iraniennes non recoupées, aucun bilan",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-11-2026/4155300"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-hong-kong-incendie-sai-ying-pun",
+    "titre": "Hong Kong : incendie d'immeuble à Sai Ying Pun, évacuation",
+    "portee": "international",
+    "detectee_le": "2026-12-11T08:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun bilan signalé ; une seule source",
+    "sources": [
+      "https://www.thestandard.com.hk/news/article/351072/Morning-Recap-December-11-2026"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-coree-du-sud-kospi-chute",
+    "titre": "Corée du Sud : le Kospi chute de plus de 4 %",
+    "portee": "international",
+    "detectee_le": "2026-12-11T08:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : actualité boursière ; une seule source",
+    "sources": [
+      "https://news.sbs.co.kr/english/article.do?news_id=N1008888655"
+    ],
+    "plannerUrls": []
   }
 ]
