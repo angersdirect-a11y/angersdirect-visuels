@@ -8367,5 +8367,42 @@
       "https://news.sbs.co.kr/english/article.do?news_id=N1008888655"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-ukraine-frappes-russes-six-morts-pont-kiev",
+    "titre": "Ukraine : des frappes russes font six morts et touchent un pont à Kiev",
+    "portee": "international",
+    "detectee_le": "2026-12-11T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours (bilan révisé de la frappe déjà écartée à 7h25)",
+    "sources": [
+      "https://www.rte.ie/news/ukraine/2026/1211/1602551-russia-ukraine/",
+      "https://theprint.in/world/russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge/3123692/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-israel-changement-premier-ministre",
+    "titre": "Israël : changement de Premier ministre après un vote de confiance",
+    "portee": "international",
+    "detectee_le": "2026-12-11T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien (ligne éditoriale) ; faits du 10 décembre",
+    "sources": [
+      "https://www.10things.news/p/10-things-global-news-11th-december-6be"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-kaliningrad-renforts-russes-selon-zelensky",
+    "titre": "Kaliningrad : Zelensky affirme que la Russie veut y renforcer massivement ses troupes",
+    "portee": "international",
+    "detectee_le": "2026-12-11T09:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration non vérifiée ; une seule source",
+    "sources": [
+      "https://www.10things.news/p/10-things-global-news-11th-december-6be"
+    ],
+    "plannerUrls": []
   }
 ]
