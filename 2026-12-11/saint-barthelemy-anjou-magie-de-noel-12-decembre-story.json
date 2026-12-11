@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/enfants-atelier-bricolage-noel.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Magie de Noël à Saint-Barthélemy-d'Anjou",
+ "points": [
+  {
+   "chiffre": "Sam. 12",
+   "texte": "Une journée de fête en famille, samedi 12 décembre"
+  },
+  {
+   "chiffre": "10h-16h",
+   "texte": "Spectacles jeune public le matin et l'après-midi"
+  },
+  {
+   "chiffre": "0 €",
+   "texte": "Entrée gratuite, restauration sur place"
+  }
+ ],
+ "encart": {
+  "label": "OÙ ?",
+  "texte": "Salle de la Gemmetrie, Saint-Barthélemy-d'Anjou"
+ }
+}

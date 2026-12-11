@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/concert-mains-levees-violet.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Linh en concert à Angers",
+ "points": [
+  {
+   "chiffre": "Dim. 13",
+   "texte": "Le concert a lieu dimanche 13 décembre"
+  },
+  {
+   "chiffre": "18h",
+   "texte": "Début du concert au Centre de congrès"
+  },
+  {
+   "chiffre": "35-45 €",
+   "texte": "Le prix des billets"
+  },
+  {
+   "chiffre": "2025",
+   "texte": "Sortie de son premier album, « Boîte à musique »"
+  }
+ ],
+ "encart": {
+  "label": "OÙ ?",
+  "texte": "Centre de congrès, boulevard Carnot, Angers"
+ }
+}
