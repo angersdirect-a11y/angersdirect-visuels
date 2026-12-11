@@ -8579,5 +8579,41 @@
       "https://sevenradio.fr/2026/12/11/paris-un-mort-dans-lincendie-dun-appartement-du-11e-arrondissement/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-fed-hausse-taux",
+    "titre": "Réserve fédérale américaine : hausse des taux de 0,25 point",
+    "portee": "international",
+    "detectee_le": "2026-12-11T22:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : décision monétaire américaine, pas une alerte pour le grand public français ; une seule source (titre seul)",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-11th-170026013.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-etats-unis-cyberattaques-sites-chomage",
+    "titre": "États-Unis : cyberattaques contre les sites d'allocations chômage de 17 États",
+    "portee": "international",
+    "detectee_le": "2026-12-11T22:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun impact en France ; une seule source",
+    "sources": [
+      "https://www.democracynow.org/2026/12/11/headlines"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-saxe-anhalt-afd-gouvernement",
+    "titre": "Allemagne : l'AfD prend la tête du gouvernement de Saxe-Anhalt",
+    "portee": "international",
+    "detectee_le": "2026-12-11T22:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : politique intérieure étrangère ; une seule source (titre seul)",
+    "sources": [
+      "https://www.democracynow.org/2026/12/11/headlines"
+    ],
+    "plannerUrls": []
   }
 ]
