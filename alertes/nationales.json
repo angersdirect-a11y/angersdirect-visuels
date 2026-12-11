@@ -8404,5 +8404,55 @@
       "https://www.10things.news/p/10-things-global-news-11th-december-6be"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-kiev-explosion-voiture-centre",
+    "titre": "Ukraine : quatre morts dans l'explosion d'une voiture dans le centre de Kiev",
+    "portee": "international",
+    "detectee_le": "2026-12-11T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : cause non établie, épisode de la guerre en Ukraine ; une seule source lue",
+    "sources": [
+      "https://abcnews.com/International/4-killed-car-explosion-central-kyiv-ukraines-police/story?id=138842503",
+      "https://www.lapresse.ca/international/europe/2026-12-11/guerre-en-ukraine/au-moins-quatre-morts-dans-l-explosion-d-une-voiture-a-kyiv.php"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-von-der-leyen-pas-de-troisieme-mandat",
+    "titre": "UE : Ursula von der Leyen ne briguera pas de troisième mandat",
+    "portee": "international",
+    "detectee_le": "2026-12-11T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : annonce du 10 décembre au soir, hors fenêtre de 3 heures",
+    "sources": [
+      "https://www.anews.com.tr/european-union/2026/12/11/von-der-leyen-rules-out-seeking-3rd-term-as-european-commission-president",
+      "https://uk.news.yahoo.com/eu-commission-president-von-der-192545883.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-venezuela-seisme-caracas-4-6",
+    "titre": "Venezuela : séisme de magnitude 4,6 à Caracas, sans victime signalée",
+    "portee": "international",
+    "detectee_le": "2026-12-11T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas de victime",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/11/linfo-du-jour-11-decembre-2026-mi-journee"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-le-lavandou-effondrement-batiment",
+    "titre": "Var : un mort dans l'effondrement d'un bâtiment en travaux au Lavandou",
+    "portee": "france",
+    "detectee_le": "2026-12-11T13:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/toulon/un-mort-dans-l-effondrement-d-un-batiment-en-travaux-au-lavandou-3464612.html"
+    ],
+    "plannerUrls": []
   }
 ]
