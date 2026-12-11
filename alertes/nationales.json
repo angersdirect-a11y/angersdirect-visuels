@@ -8503,5 +8503,18 @@
       "https://fr.euronews.com/video/2026/12/11/linfo-du-jour-11-decembre-2026-mi-journee"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-kiev-explosion-voiture-qualifiee-terroriste",
+    "titre": "Kiev : l'explosion d'une voiture qui a fait quatre morts qualifiée d'attaque terroriste",
+    "portee": "international",
+    "detectee_le": "2026-12-11T15:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : même événement déjà écarté à 13h25 et 14h25, pas de fait nouveau majeur",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-11/four-killed-in-kyiv-car-blast-police-say",
+      "https://www.yahoo.com/news/world/articles/car-explosion-central-kyiv-killed-105900626.html"
+    ],
+    "plannerUrls": []
   }
 ]
