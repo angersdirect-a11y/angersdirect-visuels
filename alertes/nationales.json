@@ -8268,5 +8268,55 @@
       "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/don-mclean-american-pie-singer-215333402.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-maldives-cyclone-kaani",
+    "titre": "Cyclone Kaani frappe les Maldives, état de catastrophe nationale",
+    "portee": "international",
+    "detectee_le": "2026-12-11T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime signalée, environ 5 000 évacués, faible impact pour le public français",
+    "sources": [
+      "https://gulfnews.com/world/asia/first-cyclone-in-nearly-150-years-hits-maldives-national-state-of-disaster-declared-1.500779576",
+      "https://www.yahoo.com/news/world/articles/cyclone-lashes-maldives-triggering-floods-041743761.html",
+      "https://www.nacionale.com/en/articles/did-cyclone-kaani-hit-maldives-damage-flooding-shelters-laamu-thaa"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-kiev-frappe-russe-deux-morts",
+    "titre": "Nouvelle frappe russe sur Kiev, au moins deux morts",
+    "portee": "international",
+    "detectee_le": "2026-12-11T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade ; une seule source (titre seul)",
+    "sources": [
+      "https://infobae.com/america/agencias/2026/12/11/viernes-11-de-diciembre-de-2026-0200-gmt"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-colombie-drone-president-arrestations",
+    "titre": "Colombie : quatre interpellations après la tentative d'attaque de drone contre le président",
+    "portee": "international",
+    "detectee_le": "2026-12-11T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite de faits du 9 décembre déjà écartés ; une seule source (titre seul)",
+    "sources": [
+      "https://infobae.com/america/agencias/2026/12/11/viernes-11-de-diciembre-de-2026-0200-gmt"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-indonesie-nouveau-vice-president",
+    "titre": "Indonésie : le Parlement élit un nouveau vice-président",
+    "portee": "international",
+    "detectee_le": "2026-12-11T07:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : politique intérieure étrangère ; une seule source",
+    "sources": [
+      "https://infobae.com/america/agencias/2026/12/11/viernes-11-de-diciembre-de-2026-0200-gmt"
+    ],
+    "plannerUrls": []
   }
 ]
