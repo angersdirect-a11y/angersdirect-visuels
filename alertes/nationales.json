@@ -8454,5 +8454,54 @@
       "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/toulon/un-mort-dans-l-effondrement-d-un-batiment-en-travaux-au-lavandou-3464612.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-kiev-explosion-voiture-quatre-morts",
+    "titre": "Kiev : explosion d'une voiture, au moins quatre morts, enquête pour terrorisme",
+    "portee": "international",
+    "detectee_le": "2026-12-11T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : épisode de la guerre en Ukraine, déjà écarté à 13h25 (bilan précisé à 4 morts, pas d'escalade)",
+    "sources": [
+      "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
+      "https://lapresse.ca/international/europe/2026-12-11/guerre-en-ukraine/au-moins-quatre-morts-dans-l-explosion-d-une-voiture-a-kyiv.php"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-ukraine-frappes-russes-huit-morts-24h",
+    "titre": "Ukraine : frappes russes, 8 morts en 24 heures",
+    "portee": "international",
+    "detectee_le": "2026-12-11T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/russian-attacks-kill-8-injure-120911469.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-nimes-marche-blanche-agent-poignarde",
+    "titre": "Nîmes : marche blanche pour un agent mort poignardé",
+    "portee": "france",
+    "detectee_le": "2026-12-11T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : hommage à des faits antérieurs, pas une alerte de dernière minute",
+    "sources": [
+      "https://ici.fr/occitanie/gard-30/nimes/mort-de-valentin-a-nimes-une-marche-blanche-officielle-organisee-a-langlade-ce-vendredi-11-decembre-a-14h-3146212"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-hacker-systemes-immigration-six-pays",
+    "titre": "Un pirate affirme avoir piraté les systèmes d'immigration de six pays",
+    "portee": "international",
+    "detectee_le": "2026-12-11T14:25:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : revendication non vérifiée ; une seule source",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/11/linfo-du-jour-11-decembre-2026-mi-journee"
+    ],
+    "plannerUrls": []
   }
 ]
