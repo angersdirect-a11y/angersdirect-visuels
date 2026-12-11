@@ -8516,5 +8516,30 @@
       "https://www.yahoo.com/news/world/articles/car-explosion-central-kyiv-killed-105900626.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-lecornu-49-3-recettes-plfss",
+    "titre": "Sébastien Lecornu engage à nouveau sa responsabilité (49.3) sur la partie recettes du budget de la Sécurité sociale",
+    "portee": "france",
+    "detectee_le": "2026-12-11T16:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : procédure budgétaire courante, pas de chute du gouvernement",
+    "sources": [
+      "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-engage-a-nouveau-sa-responsabilite-par-un-49-3-sur-la-partie-recettes-du-budget-de-la-securite-sociale_8325156.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-kiev-explosion-voiture-general-tue",
+    "titre": "Kiev : un général et deux hauts gradés parmi les morts de l'explosion d'une voiture",
+    "portee": "international",
+    "detectee_le": "2026-12-11T16:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : même événement que l'explosion de Kiev déjà écartée, une seule source pour l'identité des victimes",
+    "sources": [
+      "https://www.france24.com/fr/europe/20261211-en-direct-ukraine-russie-frappes-zelensky-poutine-chine",
+      "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-quatre-morts-dans-lexplosion-dune-voiture-a-kiev-le-service-de-securite-denonce-une-campagne-de-destabilisation-russe-3b29fe1e-f563-11f1-a42a-9e0dd52ecb90"
+    ],
+    "plannerUrls": []
   }
 ]
