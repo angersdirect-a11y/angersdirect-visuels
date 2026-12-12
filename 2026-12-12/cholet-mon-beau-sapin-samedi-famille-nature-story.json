@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/cholet-mon-beau-sapin-samedi-famille-nature.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Cholet : « Mon beau sapin », sortie nature en famille",
+ "points": [
+  {
+   "chiffre": "10H-12H",
+   "texte": "Ce samedi, sur le site des Noues, à Cholet."
+  },
+  {
+   "chiffre": "3 TEMPS",
+   "texte": "Découverte du sapin, observation, puis bricolage."
+  },
+  {
+   "chiffre": "6,50 €",
+   "texte": "Tarif unique par famille, deux générations minimum."
+  },
+  {
+   "chiffre": "1 / MOIS",
+   "texte": "Le Samedi Famille Nature revient chaque mois."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
