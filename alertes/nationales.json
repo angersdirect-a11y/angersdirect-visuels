@@ -8688,5 +8688,25 @@
       "https://en.apa.az/social/earthquake-hits-azerbaijans-neftchala-felt-at-intensity-of-4-at-epicenter-updated-541811"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-12-serbie-explosion-usine-prva-iskra-baric",
+    "titre": "Serbie : explosions dans une usine d'explosifs près de Belgrade (Prva Iskra, Barič)",
+    "portee": "international",
+    "detectee_le": "2026-12-12T10:17:00+01:00",
+    "statut": "proposee",
+    "sources": [
+      "https://www.kptv.com/2026/12/12/fatalities-reported-least-600-injured-serbian-explosives-factory-blast/",
+      "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+      "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents",
+      "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
+      "https://www.rferl.org/a/explosions-baric-serbia-factory/33918339.html",
+      "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+    ],
+    "plannerUrls": [],
+    "visuels": [
+      "2026-12-12/serbie-explosion-usine-baric-alerte-post.png",
+      "2026-12-12/serbie-explosion-usine-baric-alerte-story.png"
+    ]
   }
 ]

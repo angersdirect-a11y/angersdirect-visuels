@@ -1,0 +1,20 @@
+{
+ "tag": "INTERNATIONAL",
+ "titre": "Serbie : explosions dans une usine d'explosifs près de Belgrade",
+ "modele": "info",
+ "format": "post",
+ "blocs": [
+  {
+   "label": "OÙ",
+   "texte": "Usine Prva Iskra de Barič, à 30 km au sud-ouest de Belgrade."
+  },
+  {
+   "label": "BILAN PROVISOIRE",
+   "texte": "Des morts et plus de 600 personnes soignées, selon les autorités."
+  },
+  {
+   "label": "ET APRÈS",
+   "texte": "Explosions vers 3h30 ce samedi. Toute la ville est évacuée."
+  }
+ ]
+}
