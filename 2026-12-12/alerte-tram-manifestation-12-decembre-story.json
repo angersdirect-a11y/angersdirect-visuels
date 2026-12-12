@@ -1,0 +1,9 @@
+{"modele": "trafic", "format": "story", "tag": "TRAMWAY · MANIFESTATION",
+ "titre": "Tram : le centre-ville n'est plus desservi",
+ "blocs": [
+  {"label": "DEPUIS", "texte": "15h15, lignes A, B et C."},
+  {"label": "DE ROSERAIE", "texte": "Terminus Les Gares."},
+  {"label": "D'AVRILLÉ", "texte": "Terminus Jean Moulin."},
+  {"label": "DE MONPLAISIR", "texte": "Terminus Conservatoire."},
+  {"label": "DE BELLE-BEILLE", "texte": "Terminus Le Quai."},
+  {"label": "CENTRE-VILLE", "texte": "Stations non desservies : se reporter aux arrêts de bus les plus proches."}]}
