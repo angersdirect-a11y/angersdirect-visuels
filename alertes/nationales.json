@@ -8615,5 +8615,66 @@
       "https://www.democracynow.org/2026/12/11/headlines"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-poutine-trump-treves-fetes-echange-prisonniers",
+    "titre": "Ukraine : Poutine et Trump annoncent deux trêves pour les fêtes et un échange de 3 404 prisonniers",
+    "portee": "international",
+    "detectee_le": "2026-12-12T08:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre de 3 heures : annonce du vendredi 11 décembre avant 19h (heure de Paris), non captée par les passages de la veille",
+    "sources": [
+      "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays",
+      "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-milwaukee-fusillade-mosquee",
+    "titre": "États-Unis : fusillade dans une mosquée de Milwaukee, deux morts dont le tireur",
+    "portee": "international",
+    "detectee_le": "2026-12-12T08:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers à l'étranger, faits du 11 décembre ; une seule source lue",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-11-motions-censure-rejetees-plfss",
+    "titre": "Assemblée nationale : les deux motions de censure contre le gouvernement Lecornu rejetées",
+    "portee": "france",
+    "detectee_le": "2026-12-12T08:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : le gouvernement reste en place, aucun changement institutionnel ; faits du 11 décembre",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-12-ormuz-petrolier-projectile",
+    "titre": "Détroit d'Ormuz : un pétrolier touché par un projectile, équipage sain et sauf",
+    "portee": "international",
+    "detectee_le": "2026-12-12T08:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime, suite d'une guerre en cours ; une seule source",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-12-seoul-voiture-pietons-yaksu",
+    "titre": "Séoul : une voiture fauche des piétons près de la station Yaksu, deux morts",
+    "portee": "international",
+    "detectee_le": "2026-12-12T08:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : accident de la route à l'étranger ; une seule source",
+    "sources": [
+      "https://news.sbs.co.kr/english/article.do?news_id=N1008889600"
+    ],
+    "plannerUrls": []
   }
 ]
