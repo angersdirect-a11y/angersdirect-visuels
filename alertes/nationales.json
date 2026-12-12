@@ -8739,7 +8739,7 @@
   "portee": "international",
   "detectee_le": "2026-12-12T14:17:00+01:00",
   "statut": "ignoree",
-  "raison": "même événement déjà proposé à 10h17, en attente de validation : pas de nouvelle proposition. Bilan revu selon un responsable de la police serbe (au moins 7 morts, plus de 1 300 blessés) à reprendre dans les visuels et textes si Valentin valide. 15h17 : bilan officiel revu à au moins 11 morts et 1 642 blessés, annoncé à 14h par Luka Čaušić, chef des services d'urgence serbes (bilan provisoire). Toujours une seule proposition en attente : à reprendre dans les visuels et textes si Valentin valide",
+  "raison": "même événement déjà proposé à 10h17, en attente de validation : pas de nouvelle proposition. Bilan revu selon un responsable de la police serbe (au moins 7 morts, plus de 1 300 blessés) à reprendre dans les visuels et textes si Valentin valide. 15h17 : bilan officiel revu à au moins 11 morts et 1 642 blessés, annoncé à 14h par Luka Čaušić, chef des services d'urgence serbes (bilan provisoire). Toujours une seule proposition en attente : à reprendre dans les visuels et textes si Valentin valide. 16h17 : bilan inchangé (au moins 11 morts, environ 1 600 blessés, bilan provisoire), pas de nouvelle proposition",
   "sources": [
    "https://ouest-france.fr/europe/serbie/direct-de-violentes-explosions-en-serbie-font-700-blesses-et-plusieurs-morts-nous-n-excluons-pas-la-possibilite-d-un-sabotage-1c05922e-66e9-4532-b805-a5ff58abe367",
    "https://www.thenews.com.pk/latest/1427393-serbia-explosions-at-least-7-killed-over-1300-injured-in-factory-blasts",
@@ -8747,7 +8747,34 @@
    "https://www.b92.net/english/society/292961/eleven-people-killed-in-baric/vest",
    "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184",
    "https://www.courrierdesbalkans.fr/serbie-enorme-explosion-dans-lusine-dexplosifs-de-baric-pres-de-belgrade-104097/",
-   "https://www.dawn.com/news/2050759/serbia-blasts-toll-rises-to-11-dead-more-than-1600-injured"
+   "https://www.dawn.com/news/2050759/serbia-blasts-toll-rises-to-11-dead-more-than-1600-injured",
+   "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-12-yemen-frappe-prison-saada",
+  "titre": "Yémen : frappe sur une prison de Saada, 55 morts selon les Houthis",
+  "portee": "international",
+  "detectee_le": "2026-12-12T16:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "une seule source : bilan uniquement revendiqué par les Houthis, non confirmé de façon indépendante",
+  "sources": [
+   "https://www.newarab.com/news/houthis-say-55-killed-prison-strike-yemen",
+   "https://www.lapresse.ca/international/moyen-orient/2026-12-12/yemen/55-morts-dans-une-frappe-sur-une-prison-selon-les-houthis.php"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-12-france-manifestations-vie-chere",
+  "titre": "France : des centaines de milliers de manifestants contre la vie chère",
+  "portee": "france",
+  "detectee_le": "2026-12-12T16:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour une alerte nationale : mobilisation sociale annoncée, pas de paralysie du pays ; volet angevin traité par la veille locale",
+  "sources": [
+   "https://www.ledevoir.com/monde/europe/1022585/centaines-milliers-francais-manifestent-contre-vie-chere",
+   "https://www.tntvnews.pf/monde/france-des-centaines-de-milliers-de-manifestants-contre-la-vie-chere/"
   ],
   "plannerUrls": []
  }
