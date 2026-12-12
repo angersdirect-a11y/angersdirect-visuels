@@ -8739,11 +8739,15 @@
   "portee": "international",
   "detectee_le": "2026-12-12T14:17:00+01:00",
   "statut": "ignoree",
-  "raison": "même événement déjà proposé à 10h17, en attente de validation : pas de nouvelle proposition. Bilan revu selon un responsable de la police serbe (au moins 7 morts, plus de 1 300 blessés) à reprendre dans les visuels et textes si Valentin valide",
+  "raison": "même événement déjà proposé à 10h17, en attente de validation : pas de nouvelle proposition. Bilan revu selon un responsable de la police serbe (au moins 7 morts, plus de 1 300 blessés) à reprendre dans les visuels et textes si Valentin valide. 15h17 : bilan officiel revu à au moins 11 morts et 1 642 blessés, annoncé à 14h par Luka Čaušić, chef des services d'urgence serbes (bilan provisoire). Toujours une seule proposition en attente : à reprendre dans les visuels et textes si Valentin valide",
   "sources": [
    "https://ouest-france.fr/europe/serbie/direct-de-violentes-explosions-en-serbie-font-700-blesses-et-plusieurs-morts-nous-n-excluons-pas-la-possibilite-d-un-sabotage-1c05922e-66e9-4532-b805-a5ff58abe367",
    "https://www.thenews.com.pk/latest/1427393-serbia-explosions-at-least-7-killed-over-1300-injured-in-factory-blasts",
-   "https://stmaartenmediacenter.com/a-serbian-police-official-says-at-least-7-dead-over-1300-injured-at-explosives-factory/"
+   "https://stmaartenmediacenter.com/a-serbian-police-official-says-at-least-7-dead-over-1300-injured-at-explosives-factory/",
+   "https://www.b92.net/english/society/292961/eleven-people-killed-in-baric/vest",
+   "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184",
+   "https://www.courrierdesbalkans.fr/serbie-enorme-explosion-dans-lusine-dexplosifs-de-baric-pres-de-belgrade-104097/",
+   "https://www.dawn.com/news/2050759/serbia-blasts-toll-rises-to-11-dead-more-than-1600-injured"
   ],
   "plannerUrls": []
  }
