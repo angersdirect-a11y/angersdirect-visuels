@@ -8739,7 +8739,7 @@
   "portee": "international",
   "detectee_le": "2026-12-12T14:17:00+01:00",
   "statut": "ignoree",
-  "raison": "même événement déjà proposé à 10h17, en attente de validation : pas de nouvelle proposition. Bilan revu selon un responsable de la police serbe (au moins 7 morts, plus de 1 300 blessés) à reprendre dans les visuels et textes si Valentin valide. 15h17 : bilan officiel revu à au moins 11 morts et 1 642 blessés, annoncé à 14h par Luka Čaušić, chef des services d'urgence serbes (bilan provisoire). Toujours une seule proposition en attente : à reprendre dans les visuels et textes si Valentin valide. 16h17 : bilan inchangé (au moins 11 morts, environ 1 600 blessés, bilan provisoire), pas de nouvelle proposition. 18h17 : bilan inchangé (au moins 11 morts, plus de 1 600 blessés, bilan provisoire), trois jours de deuil national décrétés par le gouvernement serbe ; pas de nouvelle proposition",
+  "raison": "même événement déjà proposé à 10h17, en attente de validation : pas de nouvelle proposition. Bilan revu selon un responsable de la police serbe (au moins 7 morts, plus de 1 300 blessés) à reprendre dans les visuels et textes si Valentin valide. 15h17 : bilan officiel revu à au moins 11 morts et 1 642 blessés, annoncé à 14h par Luka Čaušić, chef des services d'urgence serbes (bilan provisoire). Toujours une seule proposition en attente : à reprendre dans les visuels et textes si Valentin valide. 16h17 : bilan inchangé (au moins 11 morts, environ 1 600 blessés, bilan provisoire), pas de nouvelle proposition. 18h17 : bilan inchangé (au moins 11 morts, plus de 1 600 blessés, bilan provisoire), trois jours de deuil national décrétés par le gouvernement serbe ; pas de nouvelle proposition 19h17 : bilan des morts inchangé (au moins 11), 1 772 personnes prises en charge dans les hôpitaux selon le Premier ministre par intérim Djuro Macut (15h locales), deuil national du 13 au 15 décembre ; pas de nouvelle proposition",
   "sources": [
    "https://ouest-france.fr/europe/serbie/direct-de-violentes-explosions-en-serbie-font-700-blesses-et-plusieurs-morts-nous-n-excluons-pas-la-possibilite-d-un-sabotage-1c05922e-66e9-4532-b805-a5ff58abe367",
    "https://www.thenews.com.pk/latest/1427393-serbia-explosions-at-least-7-killed-over-1300-injured-in-factory-blasts",
@@ -8749,7 +8749,8 @@
    "https://www.courrierdesbalkans.fr/serbie-enorme-explosion-dans-lusine-dexplosifs-de-baric-pres-de-belgrade-104097/",
    "https://www.dawn.com/news/2050759/serbia-blasts-toll-rises-to-11-dead-more-than-1600-injured",
    "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html",
-   "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
+   "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
+   "https://actu.orange.fr/monde/explosion-en-serbie-au-moins-11-morts-et-pres-de-1-800-blesses-trois-jours-de-deuil-national-CNT000002ugLsx.html"
   ],
   "plannerUrls": []
  },
@@ -8776,6 +8777,55 @@
   "sources": [
    "https://www.ledevoir.com/monde/europe/1022585/centaines-milliers-francais-manifestent-contre-vie-chere",
    "https://www.tntvnews.pf/monde/france-des-centaines-de-milliers-de-manifestants-contre-la-vie-chere/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-12-belgique-chute-gouvernement-de-wever",
+  "titre": "Belgique : le gouvernement de Bart De Wever tombe sur le budget",
+  "portee": "international",
+  "detectee_le": "2026-12-12T19:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : politique intérieure étrangère, pas un chef d'État renversé",
+  "sources": [
+   "https://fr.euronews.com/video/2026/12/12/linfo-du-jour-12-decembre-2026-soir"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-12-bercy-cyberattaque-tresor",
+  "titre": "Bercy : la direction générale du Trésor visée par une cyberattaque",
+  "portee": "france",
+  "detectee_le": "2026-12-12T19:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : intrusion informatique sans impact direct pour le grand public",
+  "sources": [
+   "https://ouest-france.fr/societe/cyberattaque/cyberattaque-bercy-de-nouveau-victime-dun-piratage-la-direction-generale-du-tresor-visee-b9fde1ec-f649-11f1-a42a-9e0dd52ecb90",
+   "https://www.lejdd.fr/Societe/apres-le-fisc-la-direction-generale-du-tresor-a-son-tour-victime-dune-cyberattaque-191172"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-11-somalie-crash-helicoptere-baidoa",
+  "titre": "Somalie : crash d'un hélicoptère militaire près de Baidoa, 13 morts",
+  "portee": "international",
+  "detectee_le": "2026-12-12T19:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "hors fenêtre de 3 heures : crash du 11 décembre ; trop mineur",
+  "sources": [
+   "https://militarnyi.com/en/news/bell-412-military-helicopter-crash-somalia-13-dead"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-12-yemen-aden-attaque-houthis",
+  "titre": "Yémen : quatre morts dans une attaque houthie à Aden",
+  "portee": "international",
+  "detectee_le": "2026-12-12T19:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : suite d'un conflit en cours ; une seule source (titre seul)",
+  "sources": [
+   "https://actu.orange.fr/monde/explosion-en-serbie-au-moins-11-morts-et-pres-de-1-800-blesses-trois-jours-de-deuil-national-CNT000002ugLsx.html"
   ],
   "plannerUrls": []
  }
