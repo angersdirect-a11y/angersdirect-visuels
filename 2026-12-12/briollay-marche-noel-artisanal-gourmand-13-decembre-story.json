@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/marche-noel-stand-cologne-cc0.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Marché de Noël à Briollay",
+ "points": [
+  {
+   "chiffre": "Dim. 13",
+   "texte": "Artisans, créations et idées cadeaux"
+  },
+  {
+   "chiffre": "9h-17h",
+   "texte": "Restauration sur place toute la journée"
+  },
+  {
+   "chiffre": "11h",
+   "texte": "Le Père Noël passe de 11h à 12h30, puis de 15h à 16h30"
+  },
+  {
+   "chiffre": "Poneys",
+   "texte": "Tours de poney et maquillage pour les enfants"
+  }
+ ],
+ "encart": {
+  "label": "OÙ ?",
+  "texte": "Centre commercial des Varennes, Briollay"
+ }
+}

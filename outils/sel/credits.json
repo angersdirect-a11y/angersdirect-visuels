@@ -188,5 +188,19 @@
   "page": "https://www.pexels.com/photo/festive-christmas-market-with-warm-outdoor-lighting-30675754/",
   "licence": "Licence Pexels (libre, sans crédit obligatoire)",
   "usage": "2026-12-11/week-end (article week-end 12-13 décembre)"
+ },
+ "marche-noel-stand-cologne-cc0": {
+  "source": "wikimedia",
+  "titre": "File:Stall - Cologne Christmas markets - DSC09720.jpg",
+  "license": "CC0",
+  "fichier": "outils/sel/marche-noel-stand-cologne-cc0.jpg",
+  "usage": "2026-12-12/briollay-marche-noel-artisanal-gourmand-13-decembre (photo d'ambiance générique, pas Briollay)"
+ },
+ "orchestre-cordes-cc0": {
+  "source": "wikimedia",
+  "titre": "File:Great Amber Concert Hall - Liepāja Symphony Orchestra - Matthias Manasi.jpg (recadrée)",
+  "license": "CC0",
+  "fichier": "outils/sel/orchestre-cordes-cc0.jpg",
+  "usage": "2026-12-12/onpl-musiques-de-ballets-centre-congres-angers-18-decembre (photo d'ambiance générique, pas l'ONPL)"
  }
 }

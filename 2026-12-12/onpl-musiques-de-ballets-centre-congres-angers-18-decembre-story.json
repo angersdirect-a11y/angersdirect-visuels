@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/orchestre-cordes-cc0.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "L'ONPL joue les grands ballets",
+ "points": [
+  {
+   "chiffre": "Ven. 18",
+   "texte": "Concert au Centre de congrès d'Angers"
+  },
+  {
+   "chiffre": "20h",
+   "texte": "Environ 1h30 de musique de ballet"
+  },
+  {
+   "chiffre": "3",
+   "texte": "Suites : Massenet, Delibes et Tchaïkovski"
+  },
+  {
+   "chiffre": "Cheffe",
+   "texte": "Zofia Kiniorska dirige l'orchestre"
+  }
+ ],
+ "encart": {
+  "label": "OÙ ?",
+  "texte": "Centre de congrès d'Angers, boulevard Carnot"
+ }
+}
