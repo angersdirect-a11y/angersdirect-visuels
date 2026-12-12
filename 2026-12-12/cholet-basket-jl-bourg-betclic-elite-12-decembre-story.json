@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/cholet-basket-jl-bourg-betclic-elite-12-decembre.jpg",
+ "credit": "",
+ "rubrique": "SPORT",
+ "titre": "Cholet Basket face à JL Bourg",
+ "points": [
+  {
+   "chiffre": "20h",
+   "texte": "Coup d'envoi ce samedi au Parc de la Meilleraie."
+  },
+  {
+   "chiffre": "Élite",
+   "texte": "Un match de Betclic Élite, le championnat de France."
+  },
+  {
+   "chiffre": "11 mois",
+   "texte": "Sans jouer pour JeQuan Lewis, de retour après les croisés."
+  },
+  {
+   "chiffre": "2 fronts",
+   "texte": "Cholet dispute aussi la Ligue des champions."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}

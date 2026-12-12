@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/open-gare-sevremoine-visites-chantier-torfou.jpg",
+ "credit": "",
+ "rubrique": "ÉCONOMIE",
+ "titre": "Open Gare : le chantier se visite",
+ "points": [
+  {
+   "chiffre": "26 janv.",
+   "texte": "Première visite, puis une seconde le vendredi 5 mars 2027."
+  },
+  {
+   "chiffre": "17h-20h",
+   "texte": "Un départ toutes les 30 minutes, gratuit et ouvert à tous."
+  },
+  {
+   "chiffre": "3",
+   "texte": "Guides : un artisan, la commune et le Cabinet À propos."
+  },
+  {
+   "chiffre": "Mai",
+   "texte": "Ouverture du tiers-lieu en 2027 : café-cantine, boutique, coworking."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}

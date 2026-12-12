@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/gaz-prix-repere-hausse-3-9-pourcent-1er-janvier-2027.jpg",
+ "credit": "",
+ "rubrique": "VIE PRATIQUE",
+ "titre": "Gaz : nouvelle hausse au 1er janvier",
+ "points": [
+  {
+   "chiffre": "+3,9 %",
+   "texte": "La hausse du prix repère par rapport à décembre."
+  },
+  {
+   "chiffre": "214,37 €",
+   "texte": "Le prix TTC du mégawattheure au 1er janvier 2027."
+  },
+  {
+   "chiffre": "12 €",
+   "texte": "Le surcoût moyen sur la facture de janvier."
+  },
+  {
+   "chiffre": "Fixe",
+   "texte": "Les contrats à prix fixe ne bougent pas, seules les offres indexées montent."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
