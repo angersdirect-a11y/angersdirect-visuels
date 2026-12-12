@@ -8708,5 +8708,29 @@
       "2026-12-12/serbie-explosion-usine-baric-alerte-post.png",
       "2026-12-12/serbie-explosion-usine-baric-alerte-story.png"
     ]
+  },
+  {
+    "id": "2026-12-12-puigdemont-retour-espagne",
+    "titre": "Espagne : Carles Puigdemont de retour après neuf ans d'exil",
+    "portee": "international",
+    "detectee_le": "2026-12-12T12:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : politique intérieure étrangère ; une seule source lue",
+    "sources": [
+      "https://fr.euronews.com/2026/12/12/lindependantiste-catalan-puigdemont-de-retour-en-espagne-apres-neuf-ans-dexil"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-12-boxe-joshua-fury-cardiff",
+    "titre": "Boxe : Anthony Joshua bat Tyson Fury à Cardiff",
+    "portee": "international",
+    "detectee_le": "2026-12-12T12:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas un exploit sportif français",
+    "sources": [
+      "https://www.theguardian.com/sport/live/2026/dec/11/tyson-fury-v-anthony-joshua-heavyweight-boxing-updates-live"
+    ],
+    "plannerUrls": []
   }
 ]
