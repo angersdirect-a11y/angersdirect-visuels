@@ -8864,5 +8864,17 @@
    "https://www.usmuslims.com/morning-briefing-13-december-2026-386936h.htm"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-13-australie-festival-epik-deux-morts",
+  "titre": "Australie : deux morts après un festival de musique en Nouvelle-Galles du Sud",
+  "portee": "international",
+  "detectee_le": "2026-12-13T08:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : fait divers à l'étranger ; une seule source (titre seul)",
+  "sources": [
+   "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994"
+  ],
+  "plannerUrls": []
  }
 ]
