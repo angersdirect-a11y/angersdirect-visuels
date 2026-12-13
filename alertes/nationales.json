@@ -8739,7 +8739,7 @@
   "portee": "international",
   "detectee_le": "2026-12-12T14:17:00+01:00",
   "statut": "ignoree",
-  "raison": "même événement déjà proposé à 10h17, en attente de validation : pas de nouvelle proposition. Bilan revu selon un responsable de la police serbe (au moins 7 morts, plus de 1 300 blessés) à reprendre dans les visuels et textes si Valentin valide. 15h17 : bilan officiel revu à au moins 11 morts et 1 642 blessés, annoncé à 14h par Luka Čaušić, chef des services d'urgence serbes (bilan provisoire). Toujours une seule proposition en attente : à reprendre dans les visuels et textes si Valentin valide. 16h17 : bilan inchangé (au moins 11 morts, environ 1 600 blessés, bilan provisoire), pas de nouvelle proposition. 18h17 : bilan inchangé (au moins 11 morts, plus de 1 600 blessés, bilan provisoire), trois jours de deuil national décrétés par le gouvernement serbe ; pas de nouvelle proposition 19h17 : bilan des morts inchangé (au moins 11), 1 772 personnes prises en charge dans les hôpitaux selon le Premier ministre par intérim Djuro Macut (15h locales), deuil national du 13 au 15 décembre ; pas de nouvelle proposition 20h17 : bilan inchangé (au moins 11 morts, plus de 1 700 blessés), pas de nouvelle proposition 21h17 : bilan inchangé (au moins 11 morts, plus de 1 700 blessés), pas de nouvelle proposition",
+  "raison": "même événement déjà proposé à 10h17, en attente de validation : pas de nouvelle proposition. Bilan revu selon un responsable de la police serbe (au moins 7 morts, plus de 1 300 blessés) à reprendre dans les visuels et textes si Valentin valide. 15h17 : bilan officiel revu à au moins 11 morts et 1 642 blessés, annoncé à 14h par Luka Čaušić, chef des services d'urgence serbes (bilan provisoire). Toujours une seule proposition en attente : à reprendre dans les visuels et textes si Valentin valide. 16h17 : bilan inchangé (au moins 11 morts, environ 1 600 blessés, bilan provisoire), pas de nouvelle proposition. 18h17 : bilan inchangé (au moins 11 morts, plus de 1 600 blessés, bilan provisoire), trois jours de deuil national décrétés par le gouvernement serbe ; pas de nouvelle proposition 19h17 : bilan des morts inchangé (au moins 11), 1 772 personnes prises en charge dans les hôpitaux selon le Premier ministre par intérim Djuro Macut (15h locales), deuil national du 13 au 15 décembre ; pas de nouvelle proposition 20h17 : bilan inchangé (au moins 11 morts, plus de 1 700 blessés), pas de nouvelle proposition 21h17 : bilan inchangé (au moins 11 morts, plus de 1 700 blessés), pas de nouvelle proposition 13/12 7h17 : bilan inchangé (11 morts confirmés, près de 1 800 blessés dont environ 180 hospitalisés selon le ministre de l'Intérieur par intérim Ivica Dačić), deuil national et Conseil de sécurité nationale dimanche, enquête ouverte ; pas de nouvelle proposition",
   "sources": [
    "https://ouest-france.fr/europe/serbie/direct-de-violentes-explosions-en-serbie-font-700-blesses-et-plusieurs-morts-nous-n-excluons-pas-la-possibilite-d-un-sabotage-1c05922e-66e9-4532-b805-a5ff58abe367",
    "https://www.thenews.com.pk/latest/1427393-serbia-explosions-at-least-7-killed-over-1300-injured-in-factory-blasts",
@@ -8838,6 +8838,30 @@
   "raison": "trop mineur : accident d'ULM, fait divers ; une seule source",
   "sources": [
    "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/deux-morts-dans-le-crash-d-un-ulm-en-allemagne-a-quelques-kilometres-de-l-alsace-3465416.html"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-12-iran-drone-mq9-bushehr",
+  "titre": "L'Iran dit avoir abattu un drone américain MQ-9 près de Bushehr",
+  "portee": "international",
+  "detectee_le": "2026-12-13T07:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : suite d'une guerre en cours, aucune victime ; une seule source (revendication iranienne)",
+  "sources": [
+   "https://www.usmuslims.com/morning-briefing-13-december-2026-386936h.htm"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-12-ormuz-superpetrolier-mine",
+  "titre": "Un superpétrolier en feu après avoir heurté une mine au sud d'Ormuz, selon les Gardiens de la révolution",
+  "portee": "international",
+  "detectee_le": "2026-12-13T07:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : aucune victime, suite d'une guerre en cours ; une seule source",
+  "sources": [
+   "https://www.usmuslims.com/morning-briefing-13-december-2026-386936h.htm"
   ],
   "plannerUrls": []
  }
