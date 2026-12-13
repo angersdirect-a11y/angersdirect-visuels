@@ -8739,7 +8739,7 @@
   "portee": "international",
   "detectee_le": "2026-12-12T14:17:00+01:00",
   "statut": "ignoree",
-  "raison": "même événement déjà proposé à 10h17, en attente de validation : pas de nouvelle proposition. Bilan revu selon un responsable de la police serbe (au moins 7 morts, plus de 1 300 blessés) à reprendre dans les visuels et textes si Valentin valide. 15h17 : bilan officiel revu à au moins 11 morts et 1 642 blessés, annoncé à 14h par Luka Čaušić, chef des services d'urgence serbes (bilan provisoire). Toujours une seule proposition en attente : à reprendre dans les visuels et textes si Valentin valide. 16h17 : bilan inchangé (au moins 11 morts, environ 1 600 blessés, bilan provisoire), pas de nouvelle proposition. 18h17 : bilan inchangé (au moins 11 morts, plus de 1 600 blessés, bilan provisoire), trois jours de deuil national décrétés par le gouvernement serbe ; pas de nouvelle proposition 19h17 : bilan des morts inchangé (au moins 11), 1 772 personnes prises en charge dans les hôpitaux selon le Premier ministre par intérim Djuro Macut (15h locales), deuil national du 13 au 15 décembre ; pas de nouvelle proposition 20h17 : bilan inchangé (au moins 11 morts, plus de 1 700 blessés), pas de nouvelle proposition 21h17 : bilan inchangé (au moins 11 morts, plus de 1 700 blessés), pas de nouvelle proposition 13/12 7h17 : bilan inchangé (11 morts confirmés, près de 1 800 blessés dont environ 180 hospitalisés selon le ministre de l'Intérieur par intérim Ivica Dačić), deuil national et Conseil de sécurité nationale dimanche, enquête ouverte ; pas de nouvelle proposition 13/12 9h17 : bilan inchangé (au moins 11 morts, plus de 1 700 blessés), deuil national en cours ; pas de nouvelle proposition",
+  "raison": "même événement déjà proposé à 10h17, en attente de validation : pas de nouvelle proposition. Bilan revu selon un responsable de la police serbe (au moins 7 morts, plus de 1 300 blessés) à reprendre dans les visuels et textes si Valentin valide. 15h17 : bilan officiel revu à au moins 11 morts et 1 642 blessés, annoncé à 14h par Luka Čaušić, chef des services d'urgence serbes (bilan provisoire). Toujours une seule proposition en attente : à reprendre dans les visuels et textes si Valentin valide. 16h17 : bilan inchangé (au moins 11 morts, environ 1 600 blessés, bilan provisoire), pas de nouvelle proposition. 18h17 : bilan inchangé (au moins 11 morts, plus de 1 600 blessés, bilan provisoire), trois jours de deuil national décrétés par le gouvernement serbe ; pas de nouvelle proposition 19h17 : bilan des morts inchangé (au moins 11), 1 772 personnes prises en charge dans les hôpitaux selon le Premier ministre par intérim Djuro Macut (15h locales), deuil national du 13 au 15 décembre ; pas de nouvelle proposition 20h17 : bilan inchangé (au moins 11 morts, plus de 1 700 blessés), pas de nouvelle proposition 21h17 : bilan inchangé (au moins 11 morts, plus de 1 700 blessés), pas de nouvelle proposition 13/12 7h17 : bilan inchangé (11 morts confirmés, près de 1 800 blessés dont environ 180 hospitalisés selon le ministre de l'Intérieur par intérim Ivica Dačić), deuil national et Conseil de sécurité nationale dimanche, enquête ouverte ; pas de nouvelle proposition 13/12 9h17 : bilan inchangé (au moins 11 morts, plus de 1 700 blessés), deuil national en cours ; pas de nouvelle proposition 13/12 20h17 : bilan porté à 13 morts après la découverte de nouveaux corps (bilan provisoire), hausse modérée ; pas de nouvelle proposition",
   "sources": [
    "https://ouest-france.fr/europe/serbie/direct-de-violentes-explosions-en-serbie-font-700-blesses-et-plusieurs-morts-nous-n-excluons-pas-la-possibilite-d-un-sabotage-1c05922e-66e9-4532-b805-a5ff58abe367",
    "https://www.thenews.com.pk/latest/1427393-serbia-explosions-at-least-7-killed-over-1300-injured-in-factory-blasts",
@@ -8923,6 +8923,18 @@
   "raison": "trop mineur ; faits de samedi 12/12",
   "sources": [
    "https://globetv.app/news/world-news-24-hours-december-13-2026"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-13-kenya-collision-matatu-bus-nairobi-mombasa",
+  "titre": "Kenya : collision entre un minibus et un car sur l'axe Nairobi-Mombasa, 12 morts",
+  "portee": "international",
+  "detectee_le": "2026-12-13T20:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : accident de la route à l'étranger ; une seule source",
+  "sources": [
+   "https://nglobenews.com/en/article/kenya-nairobi-mombasa-highway-matatu-bus-crash-12-killed-2026-12-13"
   ],
   "plannerUrls": []
  }
