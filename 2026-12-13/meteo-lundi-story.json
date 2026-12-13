@@ -1,0 +1,22 @@
+{
+ "type": "meteo_story",
+ "jour": "Lundi 14 décembre",
+ "creneaux": [
+  {
+   "label": "Matin",
+   "icone": "nuage",
+   "temp": 9
+  },
+  {
+   "label": "Après-midi",
+   "icone": "nuage",
+   "temp": 13
+  },
+  {
+   "label": "Soir",
+   "icone": "nuage",
+   "temp": 12
+  }
+ ],
+ "bas": "Min. 8° · Max. 13° · Vent 10 km/h · Pluie 0 %"
+}
