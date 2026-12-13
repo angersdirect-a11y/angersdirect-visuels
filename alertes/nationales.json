@@ -8877,5 +8877,53 @@
    "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-13-deces-jean-christophe-mitterrand",
+  "titre": "Décès de Jean-Christophe Mitterrand à 79 ans",
+  "portee": "france",
+  "detectee_le": "2026-12-13T10:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : pas une personnalité de tout premier plan ; décès survenu samedi 12/12 vers 11h, hors fenêtre des 3 heures",
+  "sources": [
+   "https://www.e-sante.fr/jean-christophe-mitterrand-est-mort-a-79-ans-son-frere-evoque-une-infection-fulgurante/actualite/744070"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-13-ethel-caterham-doyenne-humanite",
+  "titre": "Mort d'Ethel Caterham, doyenne de l'humanité, à 117 ans",
+  "portee": "international",
+  "detectee_le": "2026-12-13T10:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur ; une seule source (titre seul), non recoupé",
+  "sources": [
+   "https://english.aaj.tv/news/330484641/saudi-arabia-middle-east-tensions-war-latest-updates-08-am-headlines-13-dec-2026"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-13-nicaragua-ortega-hospitalise",
+  "titre": "Nicaragua : Daniel Ortega hospitalisé dans un état grave, selon des médias en exil",
+  "portee": "international",
+  "detectee_le": "2026-12-13T10:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "une seule source, non officiel, faits de vendredi",
+  "sources": [
+   "https://globetv.app/news/world-news-24-hours-december-13-2026"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-13-etats-unis-loi-financement-signee",
+  "titre": "États-Unis : Trump signe une loi de financement temporaire, shutdown évité",
+  "portee": "international",
+  "detectee_le": "2026-12-13T10:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur ; faits de samedi 12/12",
+  "sources": [
+   "https://globetv.app/news/world-news-24-hours-december-13-2026"
+  ],
+  "plannerUrls": []
  }
 ]
