@@ -8952,7 +8952,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261214-chine-seisme-tremblement-de-terre-5-8-morts-blesses-gansu"
   ],
   "plannerUrls": [],
-  "raison": "Proposée à 8h27 (visuels chine-seisme-gansu-alerte). Bilan Xinhua/autorités locales à 13h locales : 61 morts, 121 blessés. Magnitude 5,8 (autorités chinoises), 5,4 selon l'USGS. 12h17 : bilan inchangé (au moins 61 morts), pas de mise à jour 13h17 : bilan inchangé (au moins 61 morts), pas de mise à jour 14h17 : bilan porté à 62 morts selon les autorités chinoises, hausse mineure, pas de mise à jour 17h17 : bilan inchangé (62 morts, plus de 120 blessés selon les autorités chinoises), pas de mise à jour 19h17 : bilan inchangé (62 morts selon les autorités chinoises), pas de mise à jour"
+  "raison": "Proposée à 8h27 (visuels chine-seisme-gansu-alerte). Bilan Xinhua/autorités locales à 13h locales : 61 morts, 121 blessés. Magnitude 5,8 (autorités chinoises), 5,4 selon l'USGS. 12h17 : bilan inchangé (au moins 61 morts), pas de mise à jour 13h17 : bilan inchangé (au moins 61 morts), pas de mise à jour 14h17 : bilan porté à 62 morts selon les autorités chinoises, hausse mineure, pas de mise à jour 17h17 : bilan inchangé (62 morts, plus de 120 blessés selon les autorités chinoises), pas de mise à jour 19h17 : bilan inchangé (62 morts selon les autorités chinoises), pas de mise à jour 22h17 : aucun nouveau bilan officiel trouvé, pas de mise à jour"
  },
  {
   "id": "2026-12-14-equateur-urgence-el-nino",
@@ -9086,6 +9086,20 @@
   "raison": "trop mineur : incident local francilien ; une seule source",
   "sources": [
    "https://www.sortiraparis.com/actualites/a-paris/articles/361261-cable-c1-le-trafic-interrompu-ce-lundi-14-decembre-apres-une-coupure-de-courant"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-14-g20-treve-noel-ukraine-russie",
+  "titre": "Trump annonce au G20 une trêve de Noël du 24 au 26 décembre entre la Russie et l'Ukraine",
+  "portee": "international",
+  "detectee_le": "2026-12-14T22:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "hors fenêtre de 3 heures : annonce de Trump vers 17h40 (heure de Paris) à l'ouverture du G20 de Doral ; extension des trêves des fêtes déjà écartées le 12/12 ; aucune confirmation officielle de Kiev ni du Kremlin sur les dates du 24 au 26",
+  "sources": [
+   "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+   "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+   "https://www.kyivpost.com/post/92950"
   ],
   "plannerUrls": []
  }
