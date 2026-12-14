@@ -9052,5 +9052,41 @@
    "https://www.titrespresse.com/32803282603/greve-rer-saint"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-14-censure-lecornu-plf-rejetees",
+  "titre": "Assemblée nationale : les motions de censure contre le gouvernement Lecornu rejetées, nouveau 49.3 sur le budget",
+  "portee": "france",
+  "detectee_le": "2026-12-14T16:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : le gouvernement reste en place, aucun changement institutionnel",
+  "sources": [
+   "https://www.boursorama.com/impots/actualites/france-nouvel-echec-des-motions-de-censure-de-la-gauche-contre-le-gouvernement-bb808d49e5289f21c8ab48632641a473"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-14-colombie-attaque-sud-ouest-13-morts",
+  "titre": "Colombie : au moins 13 morts dans une attaque dans le sud-ouest du pays",
+  "portee": "international",
+  "detectee_le": "2026-12-14T16:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : suite de l'attaque déjà écartée à 11h17 (bilan revu) ; une seule source",
+  "sources": [
+   "https://www.usnews.com/news/world/articles/2026-12-14/at-least-13-killed-seven-injured-in-southwest-colombia-attack"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-14-cable-c1-coupure-courant",
+  "titre": "Câble C1 (Val-de-Marne) : trafic interrompu après une coupure de courant",
+  "portee": "france",
+  "detectee_le": "2026-12-14T16:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : incident local francilien ; une seule source",
+  "sources": [
+   "https://www.sortiraparis.com/actualites/a-paris/articles/361261-cable-c1-le-trafic-interrompu-ce-lundi-14-decembre-apres-une-coupure-de-courant"
+  ],
+  "plannerUrls": []
  }
 ]
