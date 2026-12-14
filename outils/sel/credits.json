@@ -220,5 +220,11 @@
   "page": "https://commons.wikimedia.org/wiki/File:Angers_-_grand_th%C3%A9%C3%A2tre_07.jpg",
   "fichier": "outils/sel/grand-theatre-angers-facade-cc0.jpg",
   "usage": "2026-12-14/experience-theatrale-berleand-boublil-grand-theatre-angers-17-decembre"
+ },
+ "angers-rive-droite-maine": {
+  "source": "wikimedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Angers_-_rive_droite.jpg",
+  "licence": "CC0 (domaine public)",
+  "auteur": "Fab5669"
  }
 }
