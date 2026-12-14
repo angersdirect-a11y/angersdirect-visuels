@@ -8951,7 +8951,7 @@
    "https://boursorama.com/actualite-economique/actualites/seisme-dans-le-nord-ouest-de-la-chine-39-morts-ff3cac0f057786703f5b65c5adfe67ac"
   ],
   "plannerUrls": [],
-  "raison": "Proposée à 8h27 (visuels chine-seisme-gansu-alerte). Bilan Xinhua/autorités locales à 13h locales : 61 morts, 121 blessés. Magnitude 5,8 (autorités chinoises), 5,4 selon l'USGS. 12h17 : bilan inchangé (au moins 61 morts), pas de mise à jour"
+  "raison": "Proposée à 8h27 (visuels chine-seisme-gansu-alerte). Bilan Xinhua/autorités locales à 13h locales : 61 morts, 121 blessés. Magnitude 5,8 (autorités chinoises), 5,4 selon l'USGS. 12h17 : bilan inchangé (au moins 61 morts), pas de mise à jour 13h17 : bilan inchangé (au moins 61 morts), pas de mise à jour"
  },
  {
   "id": "2026-12-14-equateur-urgence-el-nino",
@@ -9037,6 +9037,18 @@
   "sources": [
    "https://www.europe1.fr/international/facebook-instagram-whatsapp-les-applications-de-meta-touchees-par-une-panne-mondiale-1257398",
    "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-midday"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-14-greve-transilien-ligne-l",
+  "titre": "Île-de-France : grève sur la ligne L, un train par heure",
+  "portee": "france",
+  "detectee_le": "2026-12-14T13:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : grève locale francilienne, pas de paralysie nationale",
+  "sources": [
+   "https://www.titrespresse.com/32803282603/greve-rer-saint"
   ],
   "plannerUrls": []
  }
