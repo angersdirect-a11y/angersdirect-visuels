@@ -1,0 +1,20 @@
+{
+ "type": "jdm_story",
+ "entete": "AVANT-MATCH",
+ "sport": "handball",
+ "competition": "Nationale 1",
+ "journee": "",
+ "dom": {
+  "nom": "Angers SCO Handball",
+  "logo": ""
+ },
+ "ext": {
+  "nom": "Lanester",
+  "logo": ""
+ },
+ "date": "SAMEDI 19 DÉCEMBRE",
+ "heure": "18 H 30",
+ "stade": "Salle du Haras",
+ "diffusion": "",
+ "live": false
+}
