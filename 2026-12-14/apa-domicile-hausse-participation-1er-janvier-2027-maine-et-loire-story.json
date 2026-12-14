@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/apa-domicile-hausse-participation-1er-janvier-2027-maine-et-loire.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "APA à domicile : ce qui change",
+ "points": [
+  {
+   "chiffre": "2027",
+   "texte": "Nouveau calcul au 1er janvier, anciens dossiers compris."
+  },
+  {
+   "chiffre": "+12 €",
+   "texte": "Par mois en moyenne pour les foyers concernés."
+  },
+  {
+   "chiffre": "934 €",
+   "texte": "À 3 439 € de revenus mensuels : la tranche visée."
+  },
+  {
+   "chiffre": "50 %",
+   "texte": "De crédit d'impôt, qui amortit la hausse."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
