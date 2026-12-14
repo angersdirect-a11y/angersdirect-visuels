@@ -226,5 +226,14 @@
   "page": "https://commons.wikimedia.org/wiki/File:Angers_-_rive_droite.jpg",
   "licence": "CC0 (domaine public)",
   "auteur": "Fab5669"
+ },
+ "cirque-chapiteau-bleu-blanc": {
+  "source": "wikimedia",
+  "titre": "File:Circus tent (Großenzersdorf, Austria - 2007).jpg",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Circus_tent_(Gro%C3%9Fenzersdorf,_Austria_-_2007).jpg",
+  "fichier": "outils/sel/cirque-chapiteau-bleu-blanc.jpg",
+  "note": "recadrée sous l'enseigne (nom d'un autre cirque retiré), sans personnes",
+  "usage": "2026-12-14/cirque-noel-place-francois-mitterrand-angers-19-decembre"
  }
 }
