@@ -1,0 +1,28 @@
+{
+ "photo": "2026-12-14/promenade-reculee-photo.jpg",
+ "credit": "",
+ "rubrique": "ENVIRONNEMENT",
+ "titre": "Reculée médaillée de bronze",
+ "points": [
+  {
+   "chiffre": "9 déc.",
+   "texte": "Médaille de bronze aux Victoires du Paysage"
+  },
+  {
+   "chiffre": "1,7 km",
+   "texte": "De berges réaménagées le long de la Maine"
+  },
+  {
+   "chiffre": "4 478 m²",
+   "texte": "Végétalisés, avec une vélorue de 650 m"
+  },
+  {
+   "chiffre": "2e prix",
+   "texte": "Après le Prix des Défis urbains en novembre"
+  }
+ ],
+ "encart": {
+  "label": "À LIRE",
+  "texte": "Toute l'histoire sur angersdirect.fr"
+ }
+}
