@@ -8976,5 +8976,55 @@
   ],
   "plannerUrls": [],
   "raison": "campagne politique"
+ },
+ {
+  "id": "2026-12-14-ormuz-petrolier-projectile-limah",
+  "titre": "Ormuz : un pétrolier touché par un projectile au large d'Oman, sans victime",
+  "portee": "international",
+  "detectee_le": "2026-12-14T11:17:00+01:00",
+  "statut": "ignoree",
+  "sources": [
+   "https://lenergeek.com/2026/12/14/petrole-ormuz-attaque-exportations-golfe-decembre-2026/",
+   "https://moncloa.com/2026/12/14/estrecho-ormuz-petrolero-ataque-crudo-3486610"
+  ],
+  "plannerUrls": [],
+  "raison": "trop mineur : suite d'une guerre en cours, sans victime"
+ },
+ {
+  "id": "2026-12-14-motions-censure-plf-plfss-lundi",
+  "titre": "Assemblée nationale : quatre motions de censure contre le gouvernement Lecornu examinées lundi",
+  "portee": "france",
+  "detectee_le": "2026-12-14T11:17:00+01:00",
+  "statut": "ignoree",
+  "sources": [
+   "https://lcp.fr/actualites/budget-2027-entre-493-et-motions-de-censure-quel-calendrier-pour-la-fin-de-la-sequence",
+   "https://www.politiquematin.fr/plfss-2027-motions-censure-14-decembre"
+  ],
+  "plannerUrls": [],
+  "raison": "trop mineur : vote en cours, rejet attendu (RN ne votera pas) ; à reproposer seulement si le gouvernement tombe"
+ },
+ {
+  "id": "2026-12-14-colombie-drones-six-militaires",
+  "titre": "Colombie : six militaires tués dans une attaque de drones",
+  "portee": "international",
+  "detectee_le": "2026-12-14T11:17:00+01:00",
+  "statut": "ignoree",
+  "sources": [
+   "https://specialdefense.over-blog.com/2026/12/en-colombie-six-militaires-tues-dans-une-nouvelle-attaque-de-drones-charges-d-explosifs.html"
+  ],
+  "plannerUrls": [],
+  "raison": "trop mineur, une seule source"
+ },
+ {
+  "id": "2026-12-13-deces-lee-majors",
+  "titre": "Mort de l'acteur américain Lee Majors à 87 ans",
+  "portee": "international",
+  "detectee_le": "2026-12-14T11:17:00+01:00",
+  "statut": "ignoree",
+  "sources": [
+   "https://dailydigest.com/story/lee-majors-dead-the-six-million-dollar-man-actor-was-87-1060138/"
+  ],
+  "plannerUrls": [],
+  "raison": "trop mineur : pas une personnalité de tout premier plan pour le public français, une seule source consultée"
  }
 ]
