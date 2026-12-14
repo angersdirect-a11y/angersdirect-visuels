@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/michelin-cholet.jpg",
+ "credit": "",
+ "rubrique": "ÉCONOMIE",
+ "titre": "Revitalisation Michelin : 23 aides de plus",
+ "points": [
+  {
+   "chiffre": "931 600",
+   "texte": "euros de subventions et de prêts validés le 10 décembre"
+  },
+  {
+   "chiffre": "212",
+   "texte": "postes pérennes visés d'ici 2028"
+  },
+  {
+   "chiffre": "333",
+   "texte": "emplois déjà créés en un an de convention"
+  },
+  {
+   "chiffre": "11 MARS",
+   "texte": "prochain comité d'engagement, en 2027"
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
