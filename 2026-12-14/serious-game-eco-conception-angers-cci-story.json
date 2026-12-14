@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/serious-game-brocante.jpg",
+ "credit": "",
+ "rubrique": "ÉCONOMIE",
+ "titre": "Éco-conception : un serious game à la CCI",
+ "points": [
+  {
+   "chiffre": "Lundi",
+   "texte": "Aujourd'hui 14 décembre, à Angers."
+  },
+  {
+   "chiffre": "Jeu",
+   "texte": "Dans la peau d'une entreprise qui crée son premier produit éco-conçu."
+  },
+  {
+   "chiffre": "3",
+   "texte": "Conseillers de la CCI animent la séance."
+  }
+ ],
+ "encart": {
+  "label": "OÙ",
+  "texte": "CCI de Maine-et-Loire, 11 avenue de la Constitution, Angers"
+ }
+}
