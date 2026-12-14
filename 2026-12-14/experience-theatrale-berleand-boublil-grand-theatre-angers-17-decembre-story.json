@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/grand-theatre-angers-facade-cc0.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Berléand et Boublil à Angers",
+ "points": [
+  {"chiffre": "Jeu. 17", "texte": "L'Expérience théâtrale, comédie de Laurent Ruquier"},
+  {"chiffre": "20h", "texte": "Lever de rideau, fin vers 21h20"},
+  {"chiffre": "8-45 €", "texte": "Selon la catégorie de place"},
+  {"chiffre": "Duo", "texte": "François Berléand et Max Boublil, mis en scène par Anne Bouvier"}
+ ],
+ "encart": {"label": "OÙ ?", "texte": "Grand-Théâtre, place du Ralliement, Angers"}
+}

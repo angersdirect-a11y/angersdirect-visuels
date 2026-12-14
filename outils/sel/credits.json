@@ -202,5 +202,23 @@
   "license": "CC0",
   "fichier": "outils/sel/orchestre-cordes-cc0.jpg",
   "usage": "2026-12-12/onpl-musiques-de-ballets-centre-congres-angers-18-decembre (photo d'ambiance générique, pas l'ONPL)"
+ },
+ "course-nocturne-coureurs-pd": {
+  "source": "wikimedia",
+  "titre": "File:CFAY MWR Hosts Night Run (9873959).jpg",
+  "auteur": "U.S. Navy photo by Sheryl Sullivan",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:CFAY_MWR_Hosts_Night_Run_(9873959).jpg",
+  "fichier": "outils/sel/course-nocturne-coureurs-pd.jpg",
+  "usage": "2026-12-14/ronde-noel-la-meignanne-19-decembre-2026 (photo d'ambiance générique, pas la Ronde de Noël)"
+ },
+ "grand-theatre-angers-facade-cc0": {
+  "source": "wikimedia",
+  "titre": "File:Angers - grand théâtre 07.jpg",
+  "auteur": "Fab5669",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Angers_-_grand_th%C3%A9%C3%A2tre_07.jpg",
+  "fichier": "outils/sel/grand-theatre-angers-facade-cc0.jpg",
+  "usage": "2026-12-14/experience-theatrale-berleand-boublil-grand-theatre-angers-17-decembre"
  }
 }
