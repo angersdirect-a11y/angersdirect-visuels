@@ -9212,7 +9212,7 @@
   "portee": "international",
   "detectee_le": "2026-12-15T09:17:00+01:00",
   "statut": "ignoree",
-  "raison": "bilan toujours contradictoire entre responsables au passage du 15/12 10h17 (1 mort et 57 piégés, ou 2 morts et 51 piégés), secours en cours, explosion de dimanche 13/12 ; à réexaminer si un bilan officiel lourd est publié ; 11h17 : plus de 50 mineurs toujours piégés selon l'exploitant ECL, aucun contact, pas de bilan officiel de morts revu ; 12h17 : une cinquantaine de mineurs toujours piégés, bilan de morts encore contradictoire (1 ou 2), 5 secouristes blessés ; 13h17 : plus de 50 mineurs toujours piégés, aucun contact, pas de bilan officiel de morts",
+  "raison": "bilan toujours contradictoire entre responsables au passage du 15/12 10h17 (1 mort et 57 piégés, ou 2 morts et 51 piégés), secours en cours, explosion de dimanche 13/12 ; à réexaminer si un bilan officiel lourd est publié ; 11h17 : plus de 50 mineurs toujours piégés selon l'exploitant ECL, aucun contact, pas de bilan officiel de morts revu ; 12h17 : une cinquantaine de mineurs toujours piégés, bilan de morts encore contradictoire (1 ou 2), 5 secouristes blessés ; 13h17 : plus de 50 mineurs toujours piégés, aucun contact, pas de bilan officiel de morts ; 14h17 : aucun nouveau bilan officiel trouvé",
   "sources": [
    "https://www.express-gazette.com/world/india-coal-mine-blast-traps-over-50-workers-kills-at-least-two-275663",
    "https://www.yahoo.com/news/world/articles/coal-mine-blast-traps-dozens-012126330.html",
@@ -9384,8 +9384,10 @@
   "portee": "international",
   "detectee_le": "2026-12-15T13:17:00+01:00",
   "statut": "ignoree",
-  "raison": "EN ATTENTE, À RÉEXAMINER au prochain passage : échange annoncé par l'agence officielle biélorusse pour les 15 et 16/12 (501 par camp attendus mardi selon RT, 1 702 par camp au total selon Trump), mais aucune libération confirmée par Kiev ou Moscou à 13h30. À proposer dès que Zelensky, le centre de coordination ukrainien ou le ministère russe de la Défense confirme les premiers retours et leur nombre.",
+  "raison": "EN ATTENTE, À RÉEXAMINER au prochain passage : échange annoncé par l'agence officielle biélorusse pour les 15 et 16/12 (501 par camp attendus mardi selon RT, 1 702 par camp au total selon Trump), mais aucune libération confirmée par Kiev ou Moscou à 13h30. À proposer dès que Zelensky, le centre de coordination ukrainien ou le ministère russe de la Défense confirme les premiers retours et leur nombre. 14h17 : TOUJOURS EN ATTENTE, à réexaminer au prochain passage : l'agence allemande dpa dit l'échange commencé (14h03) sur la foi des médias d'État biélorusses, bus en route vers le poste-frontière de Novaïa Gouta, mais aucun retour ni nombre confirmé par Zelensky, le centre de coordination ukrainien ou le ministère russe de la Défense.",
   "sources": [
+   "https://mezha.net/eng/news/a8c46101_buses_carrying_ukrainian_pows",
+   "https://www.yahoo.com/news/world/articles/largest-prisoner-exchange-ukraine-war-130350981.html",
    "https://www.boursorama.com/actualite-economique/actualites/la-russie-et-l-ukraine-vont-proceder-a-un-echange-de-prisonniers-sans-precedent-8884fbcf0db119ea6047c84bade7c258",
    "https://www.euronews.com/2026/12/15/large-russia-ukraine-prisoner-swap-set-for-tuesday-and-wednesday-belarus-says",
    "https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/",
