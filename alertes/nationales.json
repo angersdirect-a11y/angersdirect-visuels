@@ -1278,7 +1278,7 @@
   "portee": "international",
   "detectee_le": "2026-11-21T13:25:00+01:00",
   "statut": "ignoree",
-  "raison": "une seule source : affirmation de la marine iranienne seule, suite des attaques de navires déjà écartées à 10h, aucun bilan ; 20h17 : toujours aucune confirmation indépendante, aucune victime signalée",
+  "raison": "une seule source : affirmation de la marine iranienne seule, suite des attaques de navires déjà écartées à 10h, aucun bilan",
   "sources": [
    "https://www.lorientlejour.com/article/1553659/un-petrolier-en-feu-apres-avoir-heurte-une-mine-dans-le-detroit-dormuz-selon-la-marine-iranienne.html"
   ],
@@ -9290,7 +9290,7 @@
   "portee": "international",
   "detectee_le": "2026-12-15T11:17:00+01:00",
   "statut": "ignoree",
-  "raison": "affirmation iranienne seule, démentie par le commandement américain ; un seul navire touché confirmé par l'UKMTO ; à réexaminer si confirmation indépendante, victimes ou fermeture du détroit ; 13h17 : toujours des affirmations iraniennes, pas de confirmation indépendante ni de victime trouvée ; 15h17 : aucune confirmation indépendante trouvée ; 16h17 : toujours aucune confirmation indépendante trouvée ; 17h17 : toujours aucune confirmation indépendante trouvée ; 18h17 : affirmations iraniennes toujours non confirmées ; un méthanier touché lundi soir selon l'UKMTO, équipage en sécurité ; 19h17 : toujours aucune confirmation indépendante",
+  "raison": "affirmation iranienne seule, démentie par le commandement américain ; un seul navire touché confirmé par l'UKMTO ; à réexaminer si confirmation indépendante, victimes ou fermeture du détroit ; 13h17 : toujours des affirmations iraniennes, pas de confirmation indépendante ni de victime trouvée ; 15h17 : aucune confirmation indépendante trouvée ; 16h17 : toujours aucune confirmation indépendante trouvée ; 17h17 : toujours aucune confirmation indépendante trouvée ; 18h17 : affirmations iraniennes toujours non confirmées ; un méthanier touché lundi soir selon l'UKMTO, équipage en sécurité ; 19h17 : toujours aucune confirmation indépendante ; 20h17 : toujours aucune confirmation indépendante, aucune victime signalée",
   "sources": [
    "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308",
    "https://armees.com/ormuz-attaque-petrolier-mines-iran-etats-unis-decembre-2026/",
