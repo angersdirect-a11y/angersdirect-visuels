@@ -1,0 +1,24 @@
+{
+ "modele": "trafic",
+ "format": "story",
+ "tag": "ROUTES",
+ "titre": "Accident mortel sur la RD 160 : appel à témoins à Chemillé",
+ "blocs": [
+  {
+   "label": "QUOI",
+   "texte": "Un piéton a été mortellement percuté par un poids lourd. La gendarmerie cherche des témoins."
+  },
+  {
+   "label": "OÙ",
+   "texte": "Sur la RD 160, entre Chemillé et Saint-Lambert-du-Lattay."
+  },
+  {
+   "label": "QUAND",
+   "texte": "Lundi 14 décembre 2026 au matin."
+  },
+  {
+   "label": "VOUS ÉTIEZ SUR PLACE ?",
+   "texte": "Gendarmerie de Chemillé-en-Anjou : 02 41 49 85 79, ou le 17."
+  }
+ ]
+}
