@@ -9153,5 +9153,44 @@
    "https://www.philstar.com/nation/2026/12/15/2576874/7-killed-6-wounded-metro-manila-shootings"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-15-fin-2g-sfr-bouygues",
+  "titre": "Fin de la 2G chez SFR et Bouygues Telecom au 15 décembre",
+  "portee": "france",
+  "detectee_le": "2026-12-15T08:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour une alerte : arrêt progressif annoncé de longue date, pas un événement de dernière minute ; sujet de service possible hors alerte",
+  "sources": [
+   "https://www.bouyguestelecom.fr/reseau/arret-2g",
+   "https://www.swigg.fr/actu/fin-2g-teleassistance-15-decembre"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-15-riyad-missile-houthi-hodeidah",
+  "titre": "Arabie saoudite : missile houthi visant Riyad intercepté, frappe sur Hodeidah",
+  "portee": "international",
+  "detectee_le": "2026-12-15T08:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : suite d'un conflit en cours, titres seuls consultés, aucun bilan vérifié",
+  "sources": [
+   "https://gulfnews.com/world/mena/saudi-coalition-says-intercepted-houthi-ballistic-missile-fired-at-riyadh-1.500783956",
+   "https://www.news4jax.com/news/world/2026/12/15/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-14-torrance-camion-vole-15-corps",
+  "titre": "Californie : quinze corps retrouvés dans un camion volé à Torrance",
+  "portee": "international",
+  "detectee_le": "2026-12-15T08:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : fait divers à l'étranger, titres seuls consultés",
+  "sources": [
+   "https://ktla.com/news/local-news/stolen-uhaul-human-remains-torrance/",
+   "https://www.nbclosangeles.com/news/local/torrance-stolen-moving-truck-15-sets-of-remains/3982510/"
+  ],
+  "plannerUrls": []
  }
 ]
