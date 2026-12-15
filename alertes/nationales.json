@@ -9212,7 +9212,7 @@
   "portee": "international",
   "detectee_le": "2026-12-15T09:17:00+01:00",
   "statut": "ignoree",
-  "raison": "bilan toujours contradictoire entre responsables au passage du 15/12 10h17 (1 mort et 57 piégés, ou 2 morts et 51 piégés), secours en cours, explosion de dimanche 13/12 ; à réexaminer si un bilan officiel lourd est publié ; 11h17 : plus de 50 mineurs toujours piégés selon l'exploitant ECL, aucun contact, pas de bilan officiel de morts revu",
+  "raison": "bilan toujours contradictoire entre responsables au passage du 15/12 10h17 (1 mort et 57 piégés, ou 2 morts et 51 piégés), secours en cours, explosion de dimanche 13/12 ; à réexaminer si un bilan officiel lourd est publié ; 11h17 : plus de 50 mineurs toujours piégés selon l'exploitant ECL, aucun contact, pas de bilan officiel de morts revu ; 12h17 : une cinquantaine de mineurs toujours piégés, bilan de morts encore contradictoire (1 ou 2), 5 secouristes blessés",
   "sources": [
    "https://www.express-gazette.com/world/india-coal-mine-blast-traps-over-50-workers-kills-at-least-two-275663",
    "https://www.yahoo.com/news/world/articles/coal-mine-blast-traps-dozens-012126330.html",
@@ -9339,6 +9339,42 @@
   "raison": "campagne politique / étape de consultation ; à réexaminer à l'annonce officielle des dates",
   "sources": [
    "https://www.francemag.fr/article/4429/presidentielle-2027-laurent-nunez-recoit-partis-dates-scrutin"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-14-paris-10e-tirs-policier-blesse",
+  "titre": "Paris 10e : un policier blessé par balle, le tireur retrouvé mort",
+  "portee": "france",
+  "detectee_le": "2026-12-15T12:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour une alerte nationale : différend conjugal, piste terroriste écartée ; hors fenêtre de 3 heures (lundi 14/12 au soir)",
+  "sources": [
+   "https://sevenradio.fr/2026/12/15/fusillade-dans-le-10e-arrondissement-un-agent-blesse-et-le-suspect-retrouve-mort/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-14-grigny-incendie-tour",
+  "titre": "Grigny (Essonne) : incendie dans une tour, huit blessés dont trois graves",
+  "portee": "france",
+  "detectee_le": "2026-12-15T12:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : incident local, aucun décès signalé ; hors fenêtre de 3 heures ; une seule source, bilan officiel non cité",
+  "sources": [
+   "https://sevenradio.fr/2026/12/15/essonne-un-incendie-dans-une-tour-de-grigny-fait-huit-blesses-dont-trois-graves/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-15-jfk-collision-el-al-delta",
+  "titre": "New York : deux avions se heurtent au sol à l'aéroport JFK, trois blessés légers",
+  "portee": "international",
+  "detectee_le": "2026-12-15T12:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : collision au sol, trois blessés légers, aéroport en service ; hors fenêtre de 3 heures",
+  "sources": [
+   "https://www.yahoo.com/news/us/articles/delta-el-al-passenger-planes-073153260.html"
   ],
   "plannerUrls": []
  }
