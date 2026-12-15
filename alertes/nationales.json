@@ -9212,10 +9212,11 @@
   "portee": "international",
   "detectee_le": "2026-12-15T09:17:00+01:00",
   "statut": "ignoree",
-  "raison": "bilan contradictoire entre responsables (1 ou 2 morts, 48 à 57 piégés), explosion de dimanche 13/12 ; à réexaminer si un bilan officiel lourd est publié",
+  "raison": "bilan toujours contradictoire entre responsables au passage du 15/12 10h17 (1 mort et 57 piégés, ou 2 morts et 51 piégés), secours en cours, explosion de dimanche 13/12 ; à réexaminer si un bilan officiel lourd est publié",
   "sources": [
    "https://www.express-gazette.com/world/india-coal-mine-blast-traps-over-50-workers-kills-at-least-two-275663",
-   "https://www.yahoo.com/news/world/articles/coal-mine-blast-traps-dozens-012126330.html"
+   "https://www.yahoo.com/news/world/articles/coal-mine-blast-traps-dozens-012126330.html",
+   "https://thefederal.com/category/states/east/west-bengal/asansol-mine-blast-live-updates-266196"
   ],
   "plannerUrls": []
  },
@@ -9240,6 +9241,42 @@
   "raison": "trop mineur : faits de juin, sans impact en France",
   "sources": [
    "https://globetv.app/news/world-news-24-hours-december-15-2026"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-13-deces-paul-martin",
+  "titre": "Canada : mort de l'ancien Premier ministre Paul Martin à 88 ans",
+  "portee": "international",
+  "detectee_le": "2026-12-15T10:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "hors fenêtre de 3 heures (décès dimanche 13/12) ; trop mineur pour le public français",
+  "sources": [
+   "https://www.nation.com.pk/15-Dec-2026/canada-s-former-prime-minister-paul-martin-dies-aged-88"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-15-perou-urgence-dengue",
+  "titre": "Pérou : état d'urgence sanitaire de 90 jours contre la dengue",
+  "portee": "international",
+  "detectee_le": "2026-12-15T10:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : sans impact en France ; une seule source",
+  "sources": [
+   "https://www.10things.news/p/10-things-global-news-15th-december-b1b"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-15-liban-frappes-bekaa",
+  "titre": "Liban : frappes dans la Bekaa",
+  "portee": "international",
+  "detectee_le": "2026-12-15T10:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "conflit israélo-palestinien (ligne éditoriale)",
+  "sources": [
+   "https://www.10things.news/p/10-things-global-news-15th-december-b1b"
   ],
   "plannerUrls": []
  }
