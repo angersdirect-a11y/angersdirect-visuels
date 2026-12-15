@@ -8952,7 +8952,7 @@
    "https://www.france24.com/fr/asie-pacifique/20261214-chine-seisme-tremblement-de-terre-5-8-morts-blesses-gansu"
   ],
   "plannerUrls": [],
-  "raison": "Proposée à 8h27 (visuels chine-seisme-gansu-alerte). Bilan Xinhua/autorités locales à 13h locales : 61 morts, 121 blessés. Magnitude 5,8 (autorités chinoises), 5,4 selon l'USGS. 12h17 : bilan inchangé (au moins 61 morts), pas de mise à jour 13h17 : bilan inchangé (au moins 61 morts), pas de mise à jour 14h17 : bilan porté à 62 morts selon les autorités chinoises, hausse mineure, pas de mise à jour 17h17 : bilan inchangé (62 morts, plus de 120 blessés selon les autorités chinoises), pas de mise à jour 19h17 : bilan inchangé (62 morts selon les autorités chinoises), pas de mise à jour 22h17 : aucun nouveau bilan officiel trouvé, pas de mise à jour 23h17 : bilan inchangé (62 morts selon les autorités chinoises), pas de mise à jour"
+  "raison": "Proposée à 8h27 (visuels chine-seisme-gansu-alerte). Bilan Xinhua/autorités locales à 13h locales : 61 morts, 121 blessés. Magnitude 5,8 (autorités chinoises), 5,4 selon l'USGS. 12h17 : bilan inchangé (au moins 61 morts), pas de mise à jour 13h17 : bilan inchangé (au moins 61 morts), pas de mise à jour 14h17 : bilan porté à 62 morts selon les autorités chinoises, hausse mineure, pas de mise à jour 17h17 : bilan inchangé (62 morts, plus de 120 blessés selon les autorités chinoises), pas de mise à jour 19h17 : bilan inchangé (62 morts selon les autorités chinoises), pas de mise à jour 22h17 : aucun nouveau bilan officiel trouvé, pas de mise à jour 23h17 : bilan inchangé (62 morts selon les autorités chinoises), pas de mise à jour 15/12 7h17 : bilan inchangé (62 morts), secours en grande partie terminés, pas de mise à jour"
  },
  {
   "id": "2026-12-14-equateur-urgence-el-nino",
@@ -9100,6 +9100,57 @@
    "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
    "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
    "https://www.kyivpost.com/post/92950"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-15-ukraine-trois-treves-fetes-confirmees",
+  "titre": "Ukraine : Moscou et Kiev confirment trois trêves pour les fêtes",
+  "portee": "international",
+  "detectee_le": "2026-12-15T07:17:00+01:00",
+  "statut": "proposee",
+  "raison": "Fait nouveau par rapport aux entrées du 12/12 et du 14/12 : confirmation du ministère russe de la Défense et de Zelensky lundi 14/12, trois périodes (24-26/12, 31/12-2/01, 6-8/01). Annonce datant de la veille, signalé à Valentin.",
+  "sources": [
+   "https://www.arabnews.pk/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3009996",
+   "https://www.aol.com/articles/russian-confirms-ukraine-ceasefire-over-141529000.html",
+   "https://fr.qz.com/russia-holiday-ceasefires-ukraine-christmas-truce-121426",
+   "https://beninwebtv.com/ukraine-zelensky-confirme-trois-treves-pour-les-fetes-les-modalites-militaires-restent-a-fixer/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-15-greve-sncf-ligne-l-rer-a",
+  "titre": "Île-de-France : grève SNCF sur la ligne L et le RER A mardi 15 décembre",
+  "portee": "france",
+  "detectee_le": "2026-12-15T07:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : grève locale francilienne",
+  "sources": [
+   "https://www.titrespresse.com/32885402603/greve-sncf-rer"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-14-inde-indigo-panne-azure",
+  "titre": "Inde : 287 vols IndiGo annulés après une panne Microsoft Azure",
+  "portee": "international",
+  "detectee_le": "2026-12-15T07:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur ; une seule source ; pas d'impact constaté en France",
+  "sources": [
+   "https://english.dainikjagranmpcg.com/top-stories/december-15-2026-top-national-world-and-business-news/article-51404"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-15-manille-fusillades-7-morts",
+  "titre": "Philippines : sept morts dans des fusillades à Manille",
+  "portee": "international",
+  "detectee_le": "2026-12-15T07:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur ; une seule source (titre seul)",
+  "sources": [
+   "https://www.philstar.com/nation/2026/12/15/2576874/7-killed-6-wounded-metro-manila-shootings"
   ],
   "plannerUrls": []
  }
