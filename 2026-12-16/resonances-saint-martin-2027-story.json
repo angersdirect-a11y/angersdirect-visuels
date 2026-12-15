@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/resonances-2026-12-16.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Résonances Saint-Martin : les places sont en vente",
+ "points": [
+  {
+   "chiffre": "3 €",
+   "texte": "Tarif étudiant avec la Carte Culture."
+  },
+  {
+   "chiffre": "5 €",
+   "texte": "Pour les moins de 25 ans, le jour du spectacle."
+  },
+  {
+   "chiffre": "50 €",
+   "texte": "Formule famille pour le cirque : deux adultes, deux enfants."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}

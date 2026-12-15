@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/guichet-2026-12-16.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Urbanisme à Angers : coupure du 17 au 22 décembre",
+ "points": [
+  {
+   "chiffre": "17 DÉC.",
+   "texte": "À 17h, fermeture de l'ancien guichet en ligne."
+  },
+  {
+   "chiffre": "22 DÉC.",
+   "texte": "Ouverture du nouveau, pour les 29 communes de l'agglo."
+  },
+  {
+   "chiffre": "PAPIER",
+   "texte": "Possible pour les particuliers, pas pour les professionnels."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}

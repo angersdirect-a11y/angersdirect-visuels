@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/facture-cadre-2026-12-16.jpg",
+ "credit": "",
+ "rubrique": "ÉCONOMIE",
+ "titre": "Électricité, gaz : la facture devient plus claire",
+ "points": [
+  {
+   "chiffre": "2027",
+   "texte": "Nouvelles mentions obligatoires dès le 1er janvier."
+  },
+  {
+   "chiffre": "TTC",
+   "texte": "Le prix du kWh et de l'abonnement, taxes comprises."
+  },
+  {
+   "chiffre": "0 €",
+   "texte": "Aucun effet sur les tarifs : seul l'affichage change."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
