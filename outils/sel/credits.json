@@ -235,5 +235,12 @@
   "fichier": "outils/sel/cirque-chapiteau-bleu-blanc.jpg",
   "note": "recadrée sous l'enseigne (nom d'un autre cirque retiré), sans personnes",
   "usage": "2026-12-14/cirque-noel-place-francois-mitterrand-angers-19-decembre"
+ },
+ "chef-raoni-amazonie": {
+  "source": "wikimedia",
+  "author": "NASA MODIS",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Rivers_of_Brazil_(MODIS_2026-07-27).jpg",
+  "title": "Rivers of Brazil"
  }
 }

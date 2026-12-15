@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/chef-raoni-amazonie.jpg",
+ "credit": "",
+ "rubrique": "ENVIRONNEMENT",
+ "titre": "Le chef Raoni est mort",
+ "points": [
+  {
+   "chiffre": "94 ans",
+   "texte": "C'est l'âge estimé du chef kayapo, mort lundi 14 décembre au Brésil."
+  },
+  {
+   "chiffre": "Forêt",
+   "texte": "Il a alerté le monde entier sur la déforestation de l'Amazonie."
+  },
+  {
+   "chiffre": "Xingu",
+   "texte": "Dès 1989, il s'oppose aux grands barrages sur le fleuve de son peuple."
+  },
+  {
+   "chiffre": "Terres",
+   "texte": "Il voulait que la loi protège les territoires des peuples autochtones."
+  }
+ ],
+ "encart": {
+  "label": "SA DERNIÈRE VICTOIRE",
+  "texte": "Le 19 novembre, le Brésil a reconnu les droits de son peuple sur la terre de ses ancêtres."
+ }
+}
