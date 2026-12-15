@@ -15,7 +15,7 @@ Fiche « meteo » :
 Fiche « article » (photo en haut, style Angers Direct) :
     {"type": "article", "photo": "chemin/photo.jpg", "credit": "",
      (crédit vide pour les photos d'illustration ; à remplir seulement si la licence l'impose, ex. Wikimedia CC BY-SA)
-     "bloc": "SCORE FINAL", "rubrique": "SPORT", "titre": "...", "texte": "..."}
+     "bloc": "SCORE FINAL", "rubrique": "SPORT", "titre": "...", "texte": "...", "page": "2/6" (facultatif, carrousel)}
     rubriques : ACTU, VILLE, SPORT, CULTURE, SOCIÉTÉ, ÉCONOMIE, ENVIRONNEMENT, MÉTÉO
 
 Fiche « fiche » (carte de carrousel sans photo, gros chiffre en tête) :
@@ -118,7 +118,7 @@ def article(f):
 <div style="font-family:'Barlow Condensed';font-weight:700;font-size:66px;line-height:1.08">{e(f['titre'].replace('[','').replace(']',''))}</div>
 <div style="font-size:32px;line-height:1.55;color:#3B4656">{e(f['texte'])}</div></div>
 <img src="file://{ICI}/assets/logo_bleu.png" style="position:absolute;left:72px;top:1222px;width:146px">
-<div style="position:absolute;right:70px;top:1240px;font-size:26px;letter-spacing:1px;color:#3B4656">angersdirect.fr</div></div>'''
+<div style="position:absolute;right:70px;top:1240px;font-size:26px;letter-spacing:1px;color:#3B4656">{e(f.get('page') or 'angersdirect.fr')}</div></div>'''
 
 
 def carte(f):
@@ -151,7 +151,7 @@ def sombre(f):
 <div style="padding:6px 22px;background:{couleur};transform:skewX(-12deg);margin-bottom:26px"><div style="transform:skewX(12deg);font-family:'Barlow Condensed';font-weight:600;font-size:34px;letter-spacing:1px;color:#FFFFFF">{e(f['rubrique'].upper())}</div></div>
 <div style="font-family:'Barlow Condensed';font-weight:700;font-size:88px;line-height:1.02">{titre}</div>{sous}</div>
 <div style="position:absolute;left:72px;bottom:70px;font-weight:500;font-size:26px;color:#C9D3E0">{e(f.get('date', ''))}</div>
-<div style="position:absolute;right:72px;bottom:70px;font-weight:500;font-size:26px;letter-spacing:1px;color:#C9D3E0">angersdirect.fr</div></div>'''
+<div style="position:absolute;right:72px;bottom:70px;font-weight:500;font-size:26px;letter-spacing:1px;color:#C9D3E0">{e(f.get('page') or 'angersdirect.fr')}</div></div>'''
 
 
 def main():
