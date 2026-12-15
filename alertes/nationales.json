@@ -9211,13 +9211,16 @@
   "titre": "Inde : explosion dans une mine de charbon près d'Asansol, une cinquantaine de mineurs piégés",
   "portee": "international",
   "detectee_le": "2026-12-15T09:17:00+01:00",
-  "statut": "ignoree",
-  "raison": "bilan toujours contradictoire entre responsables au passage du 15/12 10h17 (1 mort et 57 piégés, ou 2 morts et 51 piégés), secours en cours, explosion de dimanche 13/12 ; à réexaminer si un bilan officiel lourd est publié ; 11h17 : plus de 50 mineurs toujours piégés selon l'exploitant ECL, aucun contact, pas de bilan officiel de morts revu ; 12h17 : une cinquantaine de mineurs toujours piégés, bilan de morts encore contradictoire (1 ou 2), 5 secouristes blessés ; 13h17 : plus de 50 mineurs toujours piégés, aucun contact, pas de bilan officiel de morts ; 14h17 : aucun nouveau bilan officiel trouvé ; 15h17 : toujours une cinquantaine de mineurs piégés, pas de nouveau bilan officiel ; 16h17 : au moins 50 mineurs toujours sans contact plus de 40 heures après l'explosion, pas de bilan officiel lourd ; 17h17 : aucun nouveau bilan officiel trouvé ; 18h17 : plus de 50 mineurs toujours piégés, aucun contact, pas de bilan officiel de morts trouvé",
+  "statut": "proposee",
+  "raison": "bilan toujours contradictoire entre responsables au passage du 15/12 10h17 (1 mort et 57 piégés, ou 2 morts et 51 piégés), secours en cours, explosion de dimanche 13/12 ; à réexaminer si un bilan officiel lourd est publié ; 11h17 : plus de 50 mineurs toujours piégés selon l'exploitant ECL, aucun contact, pas de bilan officiel de morts revu ; 12h17 : une cinquantaine de mineurs toujours piégés, bilan de morts encore contradictoire (1 ou 2), 5 secouristes blessés ; 13h17 : plus de 50 mineurs toujours piégés, aucun contact, pas de bilan officiel de morts ; 14h17 : aucun nouveau bilan officiel trouvé ; 15h17 : toujours une cinquantaine de mineurs piégés, pas de nouveau bilan officiel ; 16h17 : au moins 50 mineurs toujours sans contact plus de 40 heures après l'explosion, pas de bilan officiel lourd ; 17h17 : aucun nouveau bilan officiel trouvé ; 18h17 : plus de 50 mineurs toujours piégés, aucun contact, pas de bilan officiel de morts trouvé ; 19h17 : PROPOSÉE À VALENTIN (visuels 2026-12-15/inde-mine-asansol-alerte) : quatre nouveaux corps trouvés mardi, bilan officiel de 5 morts selon le chef du gouvernement du Bengale-Occidental (une dépêche AFP compte 6 morts, d'où « au moins cinq »), une cinquantaine de mineurs piégés",
   "sources": [
    "https://www.express-gazette.com/world/india-coal-mine-blast-traps-over-50-workers-kills-at-least-two-275663",
    "https://www.yahoo.com/news/world/articles/coal-mine-blast-traps-dozens-012126330.html",
    "https://thefederal.com/category/states/east/west-bengal/asansol-mine-blast-live-updates-266196",
-   "https://theprint.in/world/no-contact-with-50-miners-trapped-in-india-coal-mine-over-40-hours-after-blast/3127263/"
+   "https://theprint.in/world/no-contact-with-50-miners-trapped-in-india-coal-mine-over-40-hours-after-blast/3127263/",
+   "https://www.deccanherald.com/india/west-bengal/bengal-mine-blast-toll-rises-to-five-army-and-australian-team-join-rescue-4255508",
+   "https://gulfnews.com/world/asia/india/four-bodies-found-inside-indian-coal-mine-as-rescue-operations-continue-1.500784259",
+   "https://www.thedailyjagran.com/india/news/asansol-coal-mine-blast-death-toll-reaches-5-after-4-more-bodies-identified-army-australian-expert-to-aid-rescue-10340080"
   ],
   "plannerUrls": []
  },
@@ -9287,7 +9290,7 @@
   "portee": "international",
   "detectee_le": "2026-12-15T11:17:00+01:00",
   "statut": "ignoree",
-  "raison": "affirmation iranienne seule, démentie par le commandement américain ; un seul navire touché confirmé par l'UKMTO ; à réexaminer si confirmation indépendante, victimes ou fermeture du détroit ; 13h17 : toujours des affirmations iraniennes, pas de confirmation indépendante ni de victime trouvée ; 15h17 : aucune confirmation indépendante trouvée ; 16h17 : toujours aucune confirmation indépendante trouvée ; 17h17 : toujours aucune confirmation indépendante trouvée ; 18h17 : affirmations iraniennes toujours non confirmées ; un méthanier touché lundi soir selon l'UKMTO, équipage en sécurité",
+  "raison": "affirmation iranienne seule, démentie par le commandement américain ; un seul navire touché confirmé par l'UKMTO ; à réexaminer si confirmation indépendante, victimes ou fermeture du détroit ; 13h17 : toujours des affirmations iraniennes, pas de confirmation indépendante ni de victime trouvée ; 15h17 : aucune confirmation indépendante trouvée ; 16h17 : toujours aucune confirmation indépendante trouvée ; 17h17 : toujours aucune confirmation indépendante trouvée ; 18h17 : affirmations iraniennes toujours non confirmées ; un méthanier touché lundi soir selon l'UKMTO, équipage en sécurité ; 19h17 : toujours aucune confirmation indépendante",
   "sources": [
    "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308",
    "https://armees.com/ormuz-attaque-petrolier-mines-iran-etats-unis-decembre-2026/",
@@ -9337,7 +9340,7 @@
   "portee": "france",
   "detectee_le": "2026-12-15T11:17:00+01:00",
   "statut": "ignoree",
-  "raison": "campagne politique / étape de consultation ; à réexaminer à l'annonce officielle des dates ; 16h17 : réunion prévue à 17h30, aucune date officielle annoncée ; 17h17 : pas de décision ; le ministre avait indiqué une décision finale fin janvier ou début février",
+  "raison": "campagne politique / étape de consultation ; à réexaminer à l'annonce officielle des dates ; 16h17 : réunion prévue à 17h30, aucune date officielle annoncée ; 17h17 : pas de décision ; le ministre avait indiqué une décision finale fin janvier ou début février ; 19h17 : aucune date officielle trouvée",
   "sources": [
    "https://www.francemag.fr/article/4429/presidentielle-2027-laurent-nunez-recoit-partis-dates-scrutin",
    "https://www.varactu.fr/presidentielle-2027-les-dates-du-scrutin-pourraient-changer-une-reunion-prevue-ce-mardi-a-17h30/"
