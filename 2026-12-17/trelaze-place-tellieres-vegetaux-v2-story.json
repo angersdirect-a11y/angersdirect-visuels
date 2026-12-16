@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/trelaze-place-tellieres.jpg",
+ "credit": "",
+ "rubrique": "ENVIRONNEMENT",
+ "titre": "Trélazé : la place des Tellières se végétalise",
+ "points": [
+  {
+   "chiffre": "1 500",
+   "texte": "Plus de 1 500 végétaux déjà en terre sur la place."
+  },
+  {
+   "chiffre": "LE FRESNE",
+   "texte": "Des lycéens en aménagements paysagers au travail."
+  },
+  {
+   "chiffre": "PRINTEMPS",
+   "texte": "La première floraison est attendue."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
