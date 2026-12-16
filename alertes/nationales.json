@@ -9992,5 +9992,30 @@
    "https://www.yahoo.com/news/us/articles/trump-weighs-military-action-cuba-205344076.html"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-16-yemen-frappe-tentes-15-morts",
+  "titre": "Yémen : 15 morts dans une frappe attribuée à l'Arabie saoudite, selon les Houthis",
+  "portee": "international",
+  "detectee_le": "2026-12-16T23:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "une seule source : bilan uniquement donné par les Houthis (titres seuls consultés) ; suite d'une guerre en cours ; à réexaminer en cas de confirmation indépendante (ONU) ou d'escalade majeure",
+  "sources": [
+   "https://www.lapresse.ca/international/moyen-orient/2026-12-16/yemen/les-houthis-affirment-qu-une-frappe-saoudienne-a-tue-neuf-enfants.php",
+   "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586075"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-16-loi-logement-nouvelle-lecture",
+  "titre": "Logement : l'Assemblée adopte en nouvelle lecture le projet de loi qui assouplit l'interdiction de louer les passoires thermiques",
+  "portee": "france",
+  "detectee_le": "2026-12-16T23:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour une alerte : nouvelle lecture, pas l'adoption définitive (titre seul consulté) ; à réexaminer à l'adoption définitive",
+  "sources": [
+   "https://www.titrespresse.com/33148042603/projet-loi-logement"
+  ],
+  "plannerUrls": []
  }
 ]
