@@ -1,0 +1,22 @@
+{
+ "type": "meteo",
+ "jour": "Jeudi 17 décembre",
+ "creneaux": [
+  {
+   "label": "Matin",
+   "icone": "nuage",
+   "temp": 8
+  },
+  {
+   "label": "Après-midi",
+   "icone": "nuage",
+   "temp": 11
+  },
+  {
+   "label": "Soir",
+   "icone": "nuage",
+   "temp": 9
+  }
+ ],
+ "bas": "Min. 7° · Max. 11° · Vent 10 km/h · Pluie 25 %"
+}
