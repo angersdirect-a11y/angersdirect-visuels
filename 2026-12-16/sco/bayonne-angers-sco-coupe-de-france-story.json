@@ -1,0 +1,20 @@
+{
+ "entete": "AVANT-MATCH",
+ "sport": "football",
+ "competition": "Coupe de France",
+ "journee": "32es de finale",
+ "dom": {
+  "nom": "Aviron Bayonnais",
+  "logo": "aviron-bayonnais"
+ },
+ "ext": {
+  "nom": "Angers SCO",
+  "logo": "angers-sco"
+ },
+ "date": "VENDREDI 18 DÉCEMBRE",
+ "heure": "20 H 45",
+ "stade": "Stade Didier-Deschamps, Bayonne",
+ "diffusion": "beIN SPORTS (multiplex)",
+ "live": false,
+ "type": "jdm_story"
+}
