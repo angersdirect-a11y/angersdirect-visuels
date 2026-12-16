@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/quernon-chocolats-2026-12-17.jpg",
+ "credit": "",
+ "rubrique": "ÉCONOMIE",
+ "titre": "Le quernon d'ardoise, la douceur bleue d'Angers",
+ "points": [
+  {
+   "chiffre": "ANNÉES 60",
+   "texte": "La confiserie apparaît à Angers."
+  },
+  {
+   "chiffre": "QUERNON",
+   "texte": "Un mot d'ardoisier : le bloc de schiste à refendre."
+  },
+  {
+   "chiffre": "22",
+   "texte": "Rue des Lices, l'adresse de la boutique historique."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}

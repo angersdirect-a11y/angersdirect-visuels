@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/rd-962-route-2026-12-17.jpg",
+ "credit": "",
+ "rubrique": "ACTU",
+ "titre": "RD 962 : votre avis sur la route Laval-Angers",
+ "points": [
+  {
+   "chiffre": "36,5 KM",
+   "texte": "De route à aménager entre Laval et Angers."
+  },
+  {
+   "chiffre": "4",
+   "texte": "Scénarios en discussion, dont le maintien de la route actuelle."
+  },
+  {
+   "chiffre": "22 FÉV.",
+   "texte": "Réunion publique au Lion-d'Angers, à 18h30."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}

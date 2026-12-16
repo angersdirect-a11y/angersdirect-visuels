@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/bce-francfort-2026-12-17.jpg",
+ "credit": "",
+ "rubrique": "ÉCONOMIE",
+ "titre": "Crédit immobilier : la BCE décide ce jeudi",
+ "points": [
+  {
+   "chiffre": "3,80 %",
+   "texte": "Taux moyen sur 20 ans début décembre."
+  },
+  {
+   "chiffre": "+65 €",
+   "texte": "Par mois en un an, pour 200 000 € sur 20 ans."
+  },
+  {
+   "chiffre": "2,50 %",
+   "texte": "Taux de dépôt de la BCE, depuis le 16 septembre."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
