@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/ginette-kolinka-2026-12-17.jpg",
+ "credit": "",
+ "rubrique": "ACTU",
+ "titre": "Ginette Kolinka, l’hommage d’une nation",
+ "points": [
+  {
+   "chiffre": "19 ANS",
+   "texte": "Son âge lors de son arrestation, le 13 mars 1944."
+  },
+  {
+   "chiffre": "4 CAMPS",
+   "texte": "Nazis, auxquels elle a survécu."
+  },
+  {
+   "chiffre": "101 ANS",
+   "texte": "Jusqu'au bout, elle a témoigné devant les élèves."
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
