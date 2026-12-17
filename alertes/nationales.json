@@ -10154,5 +10154,42 @@
    "https://www.cnews.fr/france/2026-12-17/vers-un-taux-dinteret-275-la-bce-rend-sa-decision-ce-jeudi-1973538"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-philippines-destitution-sara-duterte",
+  "titre": "Philippines : la vice-présidente Sara Duterte destituée par le Sénat",
+  "portee": "international",
+  "detectee_le": "2026-12-17T12:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour le public visé : vice-présidente et non chef d'État, hors critères ; vote du Sénat 15-4-1, inéligibilité",
+  "sources": [
+   "https://www.pna.gov.ph/article/senate-court-convicts-vp-sara-bars-her-from-public-office",
+   "https://www.manilatimes.net/2026/12/17/news/sara-duterte-convicted/2493290"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-toulon-tirs-policiers",
+  "titre": "Près de Toulon (Var) : trois blessés par des tirs policiers après un refus d'obtempérer",
+  "portee": "france",
+  "detectee_le": "2026-12-17T12:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : pas de décès annoncé, page source illisible",
+  "sources": [
+   "https://www.cnews.fr/faits-divers/2026-12-17/var-trois-blesses-par-des-tirs-policiers-apres-un-refus-dobtemperer-pres-de"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-16-aigleville-n13",
+  "titre": "Aigleville (Eure) : un mort dans un accident sur la N13",
+  "portee": "france",
+  "detectee_le": "2026-12-17T12:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur",
+  "sources": [
+   "https://www.titrespresse.com/33188032603/n13-eure-accident"
+  ],
+  "plannerUrls": []
  }
 ]
