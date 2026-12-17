@@ -10191,5 +10191,54 @@
    "https://www.titrespresse.com/33188032603/n13-eure-accident"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-imprescriptibilite-viols-mineurs",
+  "titre": "Viols sur mineurs : la fin de la prescription votée au Parlement",
+  "portee": "france",
+  "detectee_le": "2026-12-17T13:17:00+01:00",
+  "statut": "proposee",
+  "sources": [
+   "https://www.boursorama.com/actualite-economique/actualites/le-parlement-grave-dans-le-marbre-l-imprescriptibilite-des-crimes-sexuels-sur-des-mineurs-5068ba234b3212a5cc54e48d8ae0c0be",
+   "https://www.franceinfo.fr/societe/enfance-et-adolescence/l-imprescriptibilite-des-crimes-sexuels-sur-des-mineurs-definitivement-adoptee-par-le-parlement_8333508.html",
+   "https://lcp.fr/actualites/protection-de-l-enfance-ce-que-prevoit-le-projet-de-loi-en-passe-d-etre-definitivement"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-ukraine-huit-morts-kharkiv-zaporijjia",
+  "titre": "Ukraine : au moins huit morts à Kharkiv et Zaporijjia en 24 heures",
+  "portee": "international",
+  "detectee_le": "2026-12-17T13:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "suite d'une guerre en cours, pas d'escalade majeure ; une seule source lue",
+  "sources": [
+   "https://www.boursorama.com/actualite-economique/actualites/des-attaques-russes-font-huit-morts-a-kharkiv-et-zaporijjia-en-ukraine-ae143c4fe4bafc05cf568baa7a2cc36f"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-madrid-perquisition-vox",
+  "titre": "Espagne : perquisition au siège du parti Vox à Madrid",
+  "portee": "international",
+  "detectee_le": "2026-12-17T13:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour le public français ; titre seul consulté",
+  "sources": [
+   "https://www.boursorama.com/actualite-economique/actualites/des-attaques-russes-font-huit-morts-a-kharkiv-et-zaporijjia-en-ukraine-ae143c4fe4bafc05cf568baa7a2cc36f"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-corse-plongeur-marine",
+  "titre": "Corse : un plongeur de la Marine nationale retrouvé mort après un exercice",
+  "portee": "france",
+  "detectee_le": "2026-12-17T13:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour une alerte nationale ; titre seul consulté",
+  "sources": [
+   "https://www.titrespresse.com/33197142603/ginette-kolinka-invalides"
+  ],
+  "plannerUrls": []
  }
 ]
