@@ -9978,7 +9978,7 @@
   "portee": "france",
   "detectee_le": "2026-12-16T22:17:00+01:00",
   "statut": "ignoree",
-  "raison": "mouvement annoncé, impact non confirmé ; une seule source lue ; à réexaminer jeudi 17/12 au matin en cas d'annulations massives confirmées",
+  "raison": "mouvement annoncé, impact non confirmé ; une seule source lue ; à réexaminer jeudi 17/12 au matin en cas d'annulations massives confirmées ; 17/12 08h17 : préavis Air France et Transavia levé le 12/12 selon un site spécialisé, préavis ADP maintenu du 17 au 20/12, aucune annulation massive trouvée",
   "sources": [
    "https://mavigilance.fr/jour/2026-12-17"
   ],
@@ -10042,6 +10042,18 @@
   "raison": "trop mineur",
   "sources": [
    "https://spectrumlocalnews.com/nc/charlotte/news/2026/12/16/deadly-plane-crash"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-golfe-petroliers-djibouti",
+  "titre": "Golfe et mer Rouge : pétroliers attaqués, l'un coule au large de Djibouti, quatre marins portés disparus",
+  "portee": "international",
+  "detectee_le": "2026-12-17T08:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "une seule source pour les disparus ; suite d'une guerre en cours, heure des attaques non donnée ; à réexaminer en cas de bilan confirmé, de fermeture d'Ormuz confirmée ou de frappes américaines",
+  "sources": [
+   "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/"
   ],
   "plannerUrls": []
  }
