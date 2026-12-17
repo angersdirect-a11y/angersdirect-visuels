@@ -10462,5 +10462,17 @@
    "https://www.journaldunet.com/business/action-publique/1560583-sebastien-lecornu-declenche-deux-derniers-49-3-sur-les-budgets-de-2027/"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-huit-petroliers-24h",
+  "titre": "Golfe et mer Rouge : au moins huit pétroliers touchés en 24 heures",
+  "portee": "international",
+  "detectee_le": "2026-12-17T23:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "hors fenêtre de 3 heures (article de 18h22) ; suite d'une guerre en cours déjà examinée, aucun bilan humain officiel, une seule source d'origine (Reuters)",
+  "sources": [
+   "https://news.antiwar.com/2026/12/17/iran-hits-eight-oil-tankers-in-24-hours-the-most-strikes-in-a-single-day-since-war-began/"
+  ],
+  "plannerUrls": []
  }
 ]
