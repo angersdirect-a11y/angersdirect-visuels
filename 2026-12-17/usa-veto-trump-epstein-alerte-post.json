@@ -1,0 +1,20 @@
+{
+ "modele": "info",
+ "format": "post",
+ "tag": "INTERNATIONAL",
+ "titre": "Dossiers Epstein : le Congrès américain passe outre le veto de Trump",
+ "blocs": [
+  {
+   "label": "QUOI",
+   "texte": "La loi sur l'accès aux dossiers Epstein est adoptée malgré le veto présidentiel."
+  },
+  {
+   "label": "LES VOTES",
+   "texte": "Jeudi 17 décembre : 415 voix contre 5 à la Chambre, 98 contre 1 au Sénat."
+  },
+  {
+   "label": "CE QUE ÇA CHANGE",
+   "texte": "Victimes, élus et procureurs des États pourront saisir la justice pour obtenir des documents."
+  }
+ ]
+}
