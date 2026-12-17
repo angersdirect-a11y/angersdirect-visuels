@@ -10277,5 +10277,41 @@
    "https://www.spa.gov.sa/fr/N2756020"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-bourg-des-comptes-car-scolaire",
+  "titre": "Bourg-des-Comptes (Ille-et-Vilaine) : un car scolaire au fossé, vingt collégiens indemnes",
+  "portee": "france",
+  "detectee_le": "2026-12-17T15:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : aucun élève blessé ; faits vers 8h, hors fenêtre de 3 heures",
+  "sources": [
+   "https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/un-car-scolaire-termine-sa-course-dans-un-fosse-en-ille-et-vilaine-une-vingtaine-d-enfants-indemnes-3467648.html"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-reseaux-sociaux-15-ans-conseil-ministres",
+  "titre": "Réseaux sociaux interdits aux moins de 15 ans : nouveau projet de loi présenté en Conseil des ministres",
+  "portee": "france",
+  "detectee_le": "2026-12-17T15:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "étape de procédure : texte pas encore voté, examen à l'Assemblée annoncé à partir du 18 janvier ; à réexaminer en cas d'adoption définitive (titres seuls consultés)",
+  "sources": [
+   "https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-texte-presente"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-belgique-de-wever-elections-anticipees",
+  "titre": "Belgique : Bart De Wever appelle à des élections anticipées devant la Chambre",
+  "portee": "international",
+  "detectee_le": "2026-12-17T15:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : suite de la chute du gouvernement belge du 12/12, déjà écartée ; aucune décision (titres seuls consultés)",
+  "sources": [
+   "https://www.parismatch.be/actualites/politique/2026/12/17/chute-du-gouvernement-devant-la-chambre-bart-de-wever-propose-des-elections-anticipees-RY63QOZK6BHZ5LUCTI5BZO66NU/"
+  ],
+  "plannerUrls": []
  }
 ]
