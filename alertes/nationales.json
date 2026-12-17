@@ -10313,5 +10313,29 @@
    "https://www.parismatch.be/actualites/politique/2026/12/17/chute-du-gouvernement-devant-la-chambre-bart-de-wever-propose-des-elections-anticipees-RY63QOZK6BHZ5LUCTI5BZO66NU/"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-nouvelle-zelande-fausse-alerte-seisme-kaikoura",
+  "titre": "Nouvelle-Zélande : séisme de magnitude 6,4 à 6,5 près de Kaikoura, une fausse alerte",
+  "portee": "international",
+  "detectee_le": "2026-12-17T16:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "fausse alerte : GeoNet s'est excusé d'une erreur (titres seuls consultés) ; ne jamais publier ce séisme",
+  "sources": [
+   "https://www.rnz.co.nz/news/emergencies/3250945/geonet-apologises-for-6-point-5-quake-alert-error"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-greve-aeroports-parisiens",
+  "titre": "Aéroports de Paris : grève de quatre jours du 17 au 20 décembre",
+  "portee": "france",
+  "detectee_le": "2026-12-17T16:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "aucune annulation massive trouvée (titres seuls consultés) ; à reproposer seulement si la paralysie est confirmée",
+  "sources": [
+   "https://www.cnews.fr/france/2026-12-17/greve-de-quatre-jours-annoncee-avant-noel-dans-les-aeroports-de-paris-quoi"
+  ],
+  "plannerUrls": []
  }
 ]
