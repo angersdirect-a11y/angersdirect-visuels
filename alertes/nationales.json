@@ -10344,7 +10344,7 @@
   "portee": "france",
   "detectee_le": "2026-12-17T17:17:00+01:00",
   "statut": "ignoree",
-  "raison": "fait divers local, aucun décès annoncé ; bilan sans attribution officielle dans les pages lues ; à réexaminer si décès ou bilan officiel revu ; 18h17 : toujours aucun décès annoncé, bilans divergents selon les titres (quatre à six blessés graves)",
+  "raison": "fait divers local, aucun décès annoncé ; bilan sans attribution officielle dans les pages lues ; à réexaminer si décès ou bilan officiel revu ; 18h17 : toujours aucun décès annoncé, bilans divergents selon les titres (quatre à six blessés graves) ; 19h17 : bilan du parquet, sept victimes dont six blessés graves, toujours aucun décès annoncé, reste un fait divers local",
   "sources": [
    "https://actu17.fr/faits-divers/alencon-sept-blesses-dans-une-collision-apres-une-course-poursuite-avec-des-hommes-cagoules-et-armes.html",
    "https://entrevue.fr/accidents-et-catastrophes-monde/alencon-sept-blesses-dont-cinq-en-urgence-absolue-apres-une-course-poursuite/"
@@ -10357,7 +10357,7 @@
   "portee": "international",
   "detectee_le": "2026-12-17T17:17:00+01:00",
   "statut": "ignoree",
-  "raison": "étape de procédure : vote du Sénat pas encore trouvé (titres seuls consultés) ; à réexaminer si le Sénat lève aussi le veto ; 18h17 : vote du Sénat toujours pas trouvé",
+  "raison": "étape de procédure : vote du Sénat pas encore trouvé (titres seuls consultés) ; à réexaminer si le Sénat lève aussi le veto ; 18h17 : vote du Sénat toujours pas trouvé ; 19h17 : Chambre 415 voix contre 5, résultat du Sénat toujours pas trouvé",
   "sources": [
    "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
   ],
@@ -10372,6 +10372,30 @@
   "raison": "décès du 17/12 confirmé par la famille, mais pas une personnalité de tout premier plan au sens des critères d'alerte ; sujet possible hors format alerte",
   "sources": [
    "https://www.ouest-france.fr/necrologie/le-journaliste-et-documentariste-serge-moati-est-mort-a-lage-de-80-ans-b03a3b54-fa38-11f1-bc35-f5b0b2963f67"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-cote-ivoire-expulsion-orpailleurs",
+  "titre": "Côte d'Ivoire : expulsion annoncée d'environ 1 500 orpailleurs clandestins",
+  "portee": "international",
+  "detectee_le": "2026-12-17T19:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour le public français ; titre seul consulté",
+  "sources": [
+   "https://actu.orange.fr/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-inde-mine-asansol-36-morts",
+  "titre": "Inde : le bilan de l'explosion de la mine d'Asansol porté à 36 morts",
+  "portee": "international",
+  "detectee_le": "2026-12-17T19:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "hausse limitée (33 morts déjà proposés) ; titre seul consulté, pas de nouvelle mise à jour",
+  "sources": [
+   "https://actu.orange.fr/"
   ],
   "plannerUrls": []
  }
