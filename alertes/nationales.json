@@ -10426,5 +10426,41 @@
    "https://www.washingtontimes.com/news/2026/dec/17/irgc-declares-new-era-maritime-control-4-ships-explode-strait-hormuz/"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-ue-amende-tiktok",
+  "titre": "Union européenne : amende record infligée à TikTok",
+  "portee": "international",
+  "detectee_le": "2026-12-17T22:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "hors fenêtre de 3 heures (annoncée avant 18h) ; une seule source, montant non trouvé",
+  "sources": [
+   "https://fr.euronews.com/video/2026/12/17/linfo-du-jour-17-decembre-2026-soir"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-japon-crash-ehime",
+  "titre": "Japon : trois morts dans un accident d'avion au large d'Ehime",
+  "portee": "international",
+  "detectee_le": "2026-12-17T22:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour le public français ; titre seul consulté",
+  "sources": [
+   "https://jen.jiji.com/japan/society/2026121701290/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-18-budget-2027-adoption-definitive",
+  "titre": "Budget 2027 : adoption définitive attendue vendredi 18 décembre au soir",
+  "portee": "france",
+  "detectee_le": "2026-12-17T22:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "pas encore voté : adoption attendue si les motions de censure sont rejetées ; à réexaminer vendredi 18/12 au soir",
+  "sources": [
+   "https://www.journaldunet.com/business/action-publique/1560583-sebastien-lecornu-declenche-deux-derniers-49-3-sur-les-budgets-de-2027/"
+  ],
+  "plannerUrls": []
  }
 ]
