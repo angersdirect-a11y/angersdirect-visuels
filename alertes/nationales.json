@@ -10337,5 +10337,30 @@
    "https://www.cnews.fr/france/2026-12-17/greve-de-quatre-jours-annoncee-avant-noel-dans-les-aeroports-de-paris-quoi"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-alencon-refus-obtemperer",
+  "titre": "Alençon (Orne) : sept blessés dont cinq en urgence absolue après un refus d'obtempérer",
+  "portee": "france",
+  "detectee_le": "2026-12-17T17:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "fait divers local, aucun décès annoncé ; bilan sans attribution officielle dans les pages lues ; à réexaminer si décès ou bilan officiel revu",
+  "sources": [
+   "https://actu17.fr/faits-divers/alencon-sept-blesses-dans-une-collision-apres-une-course-poursuite-avec-des-hommes-cagoules-et-armes.html",
+   "https://entrevue.fr/accidents-et-catastrophes-monde/alencon-sept-blesses-dont-cinq-en-urgence-absolue-apres-une-course-poursuite/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-epstein-veto-chambre",
+  "titre": "États-Unis : la Chambre des représentants passe outre le veto de Donald Trump sur les dossiers Epstein",
+  "portee": "international",
+  "detectee_le": "2026-12-17T17:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "étape de procédure : vote du Sénat pas encore trouvé (titres seuls consultés) ; à réexaminer si le Sénat lève aussi le veto",
+  "sources": [
+   "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+  ],
+  "plannerUrls": []
  }
 ]
