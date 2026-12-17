@@ -10145,13 +10145,14 @@
  },
  {
   "id": "2026-12-17-bce-hausse-taux",
-  "titre": "BCE : décision sur les taux attendue jeudi 17 décembre",
+  "titre": "BCE : les taux directeurs relevés de 0,25 point, jeudi 17 décembre",
   "portee": "international",
   "detectee_le": "2026-12-17T11:17:00+01:00",
   "statut": "ignoree",
-  "raison": "décision pas encore rendue à 11h17, hausse à 2,75 % seulement attendue ; sujet déjà traité par la rédaction à 10h05 ; à réexaminer seulement en cas de décision très inattendue",
+  "raison": "hausse attendue, confirmée à 14h16 (fourchette de 2,75 à 3,15 %) ; sujet déjà traité par la rédaction à 10h05 ; décision économique sans effet immédiat",
   "sources": [
-   "https://www.cnews.fr/france/2026-12-17/vers-un-taux-dinteret-275-la-bce-rend-sa-decision-ce-jeudi-1973538"
+   "https://www.cnews.fr/france/2026-12-17/vers-un-taux-dinteret-275-la-bce-rend-sa-decision-ce-jeudi-1973538",
+   "https://www.ouest-france.fr/economie/banques-finance/la-banque-centrale-europeenne-releve-ses-taux-dinteret-directeurs-voici-les-consequences-concretes-de-cette-decision-ecd060cc-f7ca-11f1-b219-3f5f3696a494"
   ],
   "plannerUrls": []
  },
@@ -10238,6 +10239,42 @@
   "raison": "trop mineur pour une alerte nationale ; titre seul consulté",
   "sources": [
    "https://www.titrespresse.com/33197142603/ginette-kolinka-invalides"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-bayrou-relaxe-appel",
+  "titre": "Assistants d'eurodéputés : François Bayrou relaxé en appel",
+  "portee": "france",
+  "detectee_le": "2026-12-17T14:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "affaire judiciaire et politique, hors critères ; titre seul consulté",
+  "sources": [
+   "https://www.titrespresse.com/33197222603/inde-morts-dizaines"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-cjue-nitrates-france",
+  "titre": "Nitrates : la France condamnée par la Cour de justice de l'UE",
+  "portee": "france",
+  "detectee_le": "2026-12-17T14:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour une alerte ; titre seul consulté",
+  "sources": [
+   "https://www.titrespresse.com/33197222603/inde-morts-dizaines"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-ogasawara-seisme-m6",
+  "titre": "Japon : séisme de magnitude 6 au large des îles Ogasawara",
+  "portee": "international",
+  "detectee_le": "2026-12-17T14:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : pas de victime signalée dans les résultats, date exacte non vérifiée ; titre seul consulté",
+  "sources": [
+   "https://www.spa.gov.sa/fr/N2756020"
   ],
   "plannerUrls": []
  }
