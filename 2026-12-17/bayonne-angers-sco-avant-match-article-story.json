@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/bayonne-angers-sco-avant-match-article-story.jpg",
+ "credit": "",
+ "rubrique": "SPORT",
+ "titre": "Bayonne - Angers SCO : ce qui attend les Angevins",
+ "points": [
+  {
+   "chiffre": "20h45",
+   "texte": "Coup d'envoi vendredi 18 décembre, au stade Didier-Deschamps de Bayonne"
+  },
+  {
+   "chiffre": "3e",
+   "texte": "La place de l'Aviron Bayonnais dans sa poule de National 1"
+  },
+  {
+   "chiffre": "1-0",
+   "texte": "La victoire du SCO contre Strasbourg, après huit matchs sans gagner"
+  },
+  {
+   "chiffre": "beIN",
+   "texte": "Le match est diffusé sur beIN SPORTS, aussi dans le multiplex"
+  }
+ ],
+ "encart": {
+  "label": "TOUT SAVOIR",
+  "texte": "L'article complet sur angersdirect.fr"
+ }
+}
