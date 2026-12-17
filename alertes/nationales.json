@@ -10344,7 +10344,7 @@
   "portee": "france",
   "detectee_le": "2026-12-17T17:17:00+01:00",
   "statut": "ignoree",
-  "raison": "fait divers local, aucun décès annoncé ; bilan sans attribution officielle dans les pages lues ; à réexaminer si décès ou bilan officiel revu ; 18h17 : toujours aucun décès annoncé, bilans divergents selon les titres (quatre à six blessés graves) ; 19h17 : bilan du parquet, sept victimes dont six blessés graves, toujours aucun décès annoncé, reste un fait divers local ; 20h17 : toujours aucun décès trouvé (titres seuls)",
+  "raison": "fait divers local, aucun décès annoncé ; bilan sans attribution officielle dans les pages lues ; à réexaminer si décès ou bilan officiel revu ; 18h17 : toujours aucun décès annoncé, bilans divergents selon les titres (quatre à six blessés graves) ; 19h17 : bilan du parquet, sept victimes dont six blessés graves, toujours aucun décès annoncé, reste un fait divers local ; 20h17 : toujours aucun décès trouvé (titres seuls) ; 21h17 : toujours aucun décès trouvé (titres seuls)",
   "sources": [
    "https://actu17.fr/faits-divers/alencon-sept-blesses-dans-une-collision-apres-une-course-poursuite-avec-des-hommes-cagoules-et-armes.html",
    "https://entrevue.fr/accidents-et-catastrophes-monde/alencon-sept-blesses-dont-cinq-en-urgence-absolue-apres-une-course-poursuite/"
@@ -10357,7 +10357,7 @@
   "portee": "international",
   "detectee_le": "2026-12-17T20:17:00+01:00",
   "statut": "proposee",
-  "raison": "20h17 : Sénat 98-1 après la Chambre 415-5, veto levé, loi adoptée ; proposée à Valentin",
+  "raison": "20h17 : Sénat 98-1 après la Chambre 415-5, veto levé, loi adoptée ; proposée à Valentin ; 21h17 : pas de fait nouveau, proposition toujours en attente de validation",
   "sources": [
    "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
    "https://www.forbes.com/sites/alisondurkee/2026/12/17/epstein-files-bill-will-become-law-as-senate-overrides-trumps-veto/",
@@ -10399,6 +10399,31 @@
   "raison": "hausse limitée (33 morts déjà proposés) ; titre seul consulté, pas de nouvelle mise à jour",
   "sources": [
    "https://actu.orange.fr/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-tanzanie-inondations-dar-es-salaam",
+  "titre": "Tanzanie : inondations à Dar es Salaam, cinq morts",
+  "portee": "international",
+  "detectee_le": "2026-12-17T21:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "bilan limité pour une alerte, annoncé mercredi 16/12 par les autorités régionales, hors fenêtre de 3 heures ; à réexaminer si le bilan officiel s'alourdit fortement",
+  "sources": [
+   "https://www.africanews.com/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-ormuz-petroliers-mines",
+  "titre": "Ormuz : deux à quatre navires touchés par des explosions, selon l'Iran",
+  "portee": "international",
+  "detectee_le": "2026-12-17T21:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "affirmation iranienne, nombres divergents (titres seuls consultés), pas de confirmation indépendante ni de victime trouvée ; suite d'une guerre en cours ; à réexaminer si confirmation, victimes ou fermeture du détroit",
+  "sources": [
+   "https://www.marinelink.com/news/iran-claims-two-tankers-hit-mines-545163",
+   "https://www.washingtontimes.com/news/2026/dec/17/irgc-declares-new-era-maritime-control-4-ships-explode-strait-hormuz/"
   ],
   "plannerUrls": []
  }
