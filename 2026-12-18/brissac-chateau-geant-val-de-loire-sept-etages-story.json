@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/brissac-chateau-geant-val-de-loire-sept-etages.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Brissac, le géant du Val de Loire",
+ "points": [
+  {"chiffre": "7", "texte": "étages : le plus haut château de France"},
+  {"chiffre": "204", "texte": "pièces, dans une maison toujours habitée"},
+  {"chiffre": "1502", "texte": "la famille de Cossé-Brissac achète la seigneurie"},
+  {"chiffre": "200", "texte": "places dans le théâtre caché, inauguré en 1890"}
+ ],
+ "encart": {"label": "TOUT SAVOIR", "texte": "L'article complet sur angersdirect.fr"}
+}
