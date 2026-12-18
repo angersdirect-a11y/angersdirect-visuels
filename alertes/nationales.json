@@ -10474,5 +10474,66 @@
    "https://news.antiwar.com/2026/12/17/iran-hits-eight-oil-tankers-in-24-hours-the-most-strikes-in-a-single-day-since-war-began/"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-dnipro-drone-cathedrale",
+  "titre": "Ukraine : frappe de drone russe sur le centre de Dnipro, au moins trois blessés",
+  "portee": "international",
+  "detectee_le": "2026-12-18T07:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur au regard de la guerre en cours : aucun mort annoncé",
+  "sources": [
+   "https://www.kyivpost.com/thread/93302"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-18-roumanie-sabotages-dejoues",
+  "titre": "Roumanie : plusieurs tentatives de sabotage liées à la Russie déjouées, selon Bucarest",
+  "portee": "international",
+  "detectee_le": "2026-12-18T07:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour une alerte ; une seule source lue, aucun détail",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-18-canada-toronto-fusillades-iran",
+  "titre": "Canada : Ottawa évoque un lien entre l'Iran et des fusillades à Toronto",
+  "portee": "international",
+  "detectee_le": "2026-12-18T07:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "hors fenêtre de 3 heures (faits antérieurs, rapport du 16/12) ; peu de détails officiels",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details",
+   "https://www.bostonglobe.com/2026/12/16/world/canada-spy-chief-iran-us-consulate-synagogues-shootings/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-17-pyeongtaek-entrepot",
+  "titre": "Corée du Sud : un ouvrier mort dans l'effondrement d'étagères d'un entrepôt à Pyeongtaek",
+  "portee": "international",
+  "detectee_le": "2026-12-18T07:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur",
+  "sources": [
+   "https://news.sbs.co.kr/english/article.do?news_id=N1008899460"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-18-cuba-defenses",
+  "titre": "Cuba renforce ses défenses face à la pression militaire américaine",
+  "portee": "international",
+  "detectee_le": "2026-12-18T07:17:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : aucune décision ni action militaire",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+  ],
+  "plannerUrls": []
  }
 ]
