@@ -10572,5 +10572,17 @@
       "https://www.radiolac.ch/sport/le-directeur-de-ferrari-frederic-vasseur-a-demissionne/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-banque-japon-hausse-taux",
+    "titre": "Japon : la Banque du Japon relève son taux directeur à un plus haut depuis 31 ans",
+    "portee": "international",
+    "detectee_le": "2026-12-18T09:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour une alerte ; titre seul consulté",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/18/latest-news-bulletin-december-18th-2026-morning"
+    ],
+    "plannerUrls": []
   }
 ]
