@@ -10457,7 +10457,7 @@
     "portee": "france",
     "detectee_le": "2026-12-17T22:17:00+01:00",
     "statut": "ignoree",
-    "raison": "pas encore voté : adoption attendue si les motions de censure sont rejetées ; à réexaminer vendredi 18/12 au soir",
+    "raison": "pas encore voté : adoption attendue si les motions de censure sont rejetées ; à réexaminer vendredi 18/12 au soir ; 18/12 17h18 : adoption définitive pas encore confirmée dans les pages lues (lecture définitive et motions de censure examinées vendredi) ; à réexaminer ce soir",
     "sources": [
       "https://www.journaldunet.com/business/action-publique/1560583-sebastien-lecornu-declenche-deux-derniers-49-3-sur-les-budgets-de-2027/"
     ],
@@ -10644,6 +10644,18 @@
     "raison": "trop mineur : pas de paralysie du pays constatée (titres seuls)",
     "sources": [
       "https://www.frontignan.fr/preavis-de-greve-nationale-vendredi-18-decembre/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-iran-attaque-mosquee-deux-morts",
+    "titre": "Iran : au moins deux morts dans une attaque près d'une mosquée",
+    "portee": "international",
+    "detectee_le": "2026-12-18T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour une alerte ; une seule source (titre seul consulté)",
+    "sources": [
+      "https://www.ouest-france.fr/monde/iran/iran-au-moins-deux-morts-et-douze-blesses-dans-une-attaque-pres-dune-mosquee-lassaillant-arrete-d67cbdc2-fad4-11f1-ac39-07ca3283b1bc"
     ],
     "plannerUrls": []
   }
