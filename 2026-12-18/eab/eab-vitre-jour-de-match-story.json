@@ -1,0 +1,17 @@
+{
+ "sport": "basket",
+ "competition": "Nationale 1",
+ "journee": "17e journée",
+ "dom": {
+  "nom": "Étoile Angers Basket",
+  "logo": ""
+ },
+ "ext": {
+  "nom": "Aurore Vitré",
+  "logo": ""
+ },
+ "date": "VENDREDI 18 DÉCEMBRE",
+ "heure": "20 H 00",
+ "stade": "Salle Jean-Bouin, Angers",
+ "type": "jdm_story"
+}
