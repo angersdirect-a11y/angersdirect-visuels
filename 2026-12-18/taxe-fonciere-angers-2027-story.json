@@ -1,0 +1,12 @@
+{
+ "photo": "outils/sel/taxe-fonciere-avis-2026-12-18.jpg",
+ "credit": "",
+ "rubrique": "ÉCONOMIE",
+ "titre": "Taxe foncière : la facture grimpe encore en 2027",
+ "points": [
+  {"chiffre": "+3,1 %", "texte": "Hausse des bases en 2027, contre 0,8 % en 2026."},
+  {"chiffre": "1 140 €", "texte": "Payés en moyenne par logement à Angers en 2025."},
+  {"chiffre": "+36 €", "texte": "Environ, pour un logement moyen, à taux inchangés."}
+ ],
+ "encart": {"label": "TOUT SAVOIR", "texte": "L'article complet sur angersdirect.fr"}
+}
