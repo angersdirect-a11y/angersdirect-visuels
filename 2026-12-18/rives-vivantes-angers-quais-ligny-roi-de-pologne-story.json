@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/rives-vivantes-angers-quais-ligny-roi-de-pologne.jpg",
+ "credit": "",
+ "rubrique": "ACTU",
+ "titre": "Rives vivantes : ce qui change quai de Ligny",
+ "points": [
+  {"chiffre": "2", "texte": "Promenades, une en haut, une au bord de l'eau."},
+  {"chiffre": "1", "texte": "Passerelle entre les deux quais, à la Basse-Chaîne."},
+  {"chiffre": "37", "texte": "Arbres plantés, deux seulement supprimés."},
+  {"chiffre": "6 km/h", "texte": "Sur le quai haut, classé aire piétonne."}
+ ],
+ "encart": {"label": "TOUT SAVOIR", "texte": "L'article complet sur angersdirect.fr"}
+}
