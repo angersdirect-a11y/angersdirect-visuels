@@ -10457,7 +10457,7 @@
     "portee": "france",
     "detectee_le": "2026-12-17T22:17:00+01:00",
     "statut": "ignoree",
-    "raison": "pas encore voté : adoption attendue si les motions de censure sont rejetées ; à réexaminer vendredi 18/12 au soir ; 18/12 17h18 : adoption définitive pas encore confirmée dans les pages lues (lecture définitive et motions de censure examinées vendredi) ; à réexaminer ce soir",
+    "raison": "pas encore voté : adoption attendue si les motions de censure sont rejetées ; à réexaminer vendredi 18/12 au soir ; 18/12 17h18 : adoption définitive pas encore confirmée dans les pages lues (lecture définitive et motions de censure examinées vendredi) ; à réexaminer ce soir ; 19h18 : vote des quatre dernières motions de censure en cours ou sans résultat dans les pages lues (rejet attendu, RN ne les vote pas) ; une adoption définitive sans chute du gouvernement reste hors critères d'alerte ; à reproposer seulement si une censure était adoptée",
     "sources": [
       "https://www.journaldunet.com/business/action-publique/1560583-sebastien-lecornu-declenche-deux-derniers-49-3-sur-les-budgets-de-2027/"
     ],
@@ -10656,6 +10656,32 @@
     "raison": "trop mineur pour une alerte ; une seule source (titre seul consulté)",
     "sources": [
       "https://www.ouest-france.fr/monde/iran/iran-au-moins-deux-morts-et-douze-blesses-dans-une-attaque-pres-dune-mosquee-lassaillant-arrete-d67cbdc2-fad4-11f1-ac39-07ca3283b1bc"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-lampedusa-naufrage-15-morts",
+    "titre": "Italie : au moins 15 migrants morts dans un naufrage près de Lampedusa",
+    "portee": "international",
+    "detectee_le": "2026-12-18T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre de 3 heures (naufrage dans la nuit du 17 au 18/12, annoncé vers 15h) ; trop mineur pour une alerte",
+    "sources": [
+      "https://ouest-france.fr/monde/migrants/au-moins-quinze-migrants-tous-des-femmes-et-enfants-morts-dans-un-naufrage-pres-de-lile-italienne-de-lampedusa-a22384f4-faf5-11f1-a606-fb5dc38b9a4b",
+      "https://www.boursorama.com/actualite-economique/actualites/au-moins-15-migrants-tous-des-femmes-et-enfants-morts-dans-un-naufrage-a-lampedusa-199a5aa1f21768e97c4626c85878d015"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-japon-seisme-hokkaido-m72",
+    "titre": "Japon : séisme de magnitude 7,2 au large de Hokkaido",
+    "portee": "international",
+    "detectee_le": "2026-12-18T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime ni dégât signalés, pas d'alerte tsunami (JMA) ; survenu à 13h55 heure de Paris, hors fenêtre de 3 heures ; à réexaminer seulement si victimes ou alerte spéciale confirmées",
+    "sources": [
+      "https://www.lavenir.net/actu/monde/2026/12/18/un-puissant-seisme-de-magnitude-72-au-large-de-lile-de-kokkaido-dans-le-nord-du-japon-T2M7ZK377RDFRA4DN36VQAEXDQ/",
+      "https://infoslocalesaujapon.org/seisme/seisme-du-18-decembre-2026-a-21h55-hokkaido"
     ],
     "plannerUrls": []
   }
