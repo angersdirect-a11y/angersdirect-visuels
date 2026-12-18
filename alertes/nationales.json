@@ -10584,5 +10584,67 @@
       "https://www.euronews.com/video/2026/12/18/latest-news-bulletin-december-18th-2026-morning"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-mort-william-sheller",
+    "titre": "Chanson française : William Sheller est mort à 80 ans",
+    "portee": "france",
+    "detectee_le": "2026-12-18T10:17:00+01:00",
+    "statut": "proposee",
+    "raison": "décès annoncé par sa fille vendredi 18/12, repris par plusieurs grands médias ; jour exact du décès divergent (jeudi 17 ou vendredi 18), non affiché ; proposée à Valentin",
+    "sources": [
+      "https://www.sortiraparis.com/actualites/a-paris/articles/361645-william-sheller-interprete-d-un-homme-heureux-est-mort-a-80-ans",
+      "https://www.titrespresse.com/33327022603/william-sheller-mort",
+      "https://www.la-croix.com/culture/mort-de-william-sheller-chanteur-et-interprete-d-un-homme-heureux-20261218"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-inde-mine-asansol-42-morts",
+    "titre": "Inde : le bilan de la mine d'Asansol porté à 42 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-18T10:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "hausse limitée (33 morts déjà proposés, 36 déjà écarté) ; titre seul consulté",
+    "sources": [
+      "https://afreeque.com/fr/news/l-explosion-d-une-mine-en-inde-fait-desormais-42-morts"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-rdc-djugu-codeco",
+    "titre": "RDC : plus de dix morts dans une attaque de la milice CODECO à Djugu",
+    "portee": "international",
+    "detectee_le": "2026-12-18T10:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour le public français ; une seule source (titre seul)",
+    "sources": [
+      "https://actualite.cd/2026/12/18/rdc-djugu-plus-de-dix-morts-dans-une-attaque-de-la-milice-codeco-largu-des-commerces"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-pont-kertch-frappe",
+    "titre": "Ukraine : nouvelle frappe sur le pont de Kertch, selon un responsable installé par la Russie",
+    "portee": "international",
+    "detectee_le": "2026-12-18T10:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source, page illisible, aucun bilan ; suite d'une guerre en cours ; à réexaminer si dégâts majeurs confirmés",
+    "sources": [
+      "https://www.wtnh.com/news/international/ap-ukraine-strikes-the-kerch-bridge-in-crimea-again-a-russia-appointed-official-says"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-greve-nationale-18-decembre",
+    "titre": "Grève et préavis nationaux du 18 décembre",
+    "portee": "france",
+    "detectee_le": "2026-12-18T10:17:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas de paralysie du pays constatée (titres seuls)",
+    "sources": [
+      "https://www.frontignan.fr/preavis-de-greve-nationale-vendredi-18-decembre/"
+    ],
+    "plannerUrls": []
   }
 ]
