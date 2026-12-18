@@ -10457,7 +10457,7 @@
     "portee": "france",
     "detectee_le": "2026-12-17T22:17:00+01:00",
     "statut": "ignoree",
-    "raison": "pas encore voté : adoption attendue si les motions de censure sont rejetées ; à réexaminer vendredi 18/12 au soir ; 18/12 17h18 : adoption définitive pas encore confirmée dans les pages lues (lecture définitive et motions de censure examinées vendredi) ; à réexaminer ce soir ; 19h18 : vote des quatre dernières motions de censure en cours ou sans résultat dans les pages lues (rejet attendu, RN ne les vote pas) ; une adoption définitive sans chute du gouvernement reste hors critères d'alerte ; à reproposer seulement si une censure était adoptée",
+    "raison": "pas encore voté : adoption attendue si les motions de censure sont rejetées ; à réexaminer vendredi 18/12 au soir ; 18/12 17h18 : adoption définitive pas encore confirmée dans les pages lues (lecture définitive et motions de censure examinées vendredi) ; à réexaminer ce soir ; 19h18 : vote des quatre dernières motions de censure en cours ou sans résultat dans les pages lues (rejet attendu, RN ne les vote pas) ; une adoption définitive sans chute du gouvernement reste hors critères d'alerte ; à reproposer seulement si une censure était adoptée ; 20h18 : aucune censure adoptée trouvée (motions « sans succès » selon les titres), toujours hors critères",
     "sources": [
       "https://www.journaldunet.com/business/action-publique/1560583-sebastien-lecornu-declenche-deux-derniers-49-3-sur-les-budgets-de-2027/"
     ],
@@ -10682,6 +10682,54 @@
     "sources": [
       "https://www.lavenir.net/actu/monde/2026/12/18/un-puissant-seisme-de-magnitude-72-au-large-de-lile-de-kokkaido-dans-le-nord-du-japon-T2M7ZK377RDFRA4DN36VQAEXDQ/",
       "https://infoslocalesaujapon.org/seisme/seisme-du-18-decembre-2026-a-21h55-hokkaido"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-245078",
+    "titre": "Brésil : inondations meurtrières dans l'État de São Paulo",
+    "portee": "international",
+    "detectee_le": "2026-12-18T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour une alerte, bilans cumulés depuis début décembre, aucun bilan officiel récent dans la fenêtre de 3 heures (titres seuls)",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/18/linfo-du-jour-18-decembre-2026-soir"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-654761",
+    "titre": "Serbie : l'UE débloque 60 millions d'euros après une explosion meurtrière",
+    "portee": "international",
+    "detectee_le": "2026-12-18T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aide européenne, explosion antérieure ; titre seul consulté",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/18/linfo-du-jour-18-decembre-2026-soir"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-579274",
+    "titre": "Liban : incendie près du siège du gouvernement à Beyrouth lors d'une manifestation",
+    "portee": "international",
+    "detectee_le": "2026-12-18T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, aucune victime signalée ; titre seul consulté",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/18/linfo-du-jour-18-decembre-2026-soir"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-820912",
+    "titre": "Kosovo : bagarre au Parlement puis manifestation à Pristina",
+    "portee": "international",
+    "detectee_le": "2026-12-18T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; titre seul consulté",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/18/linfo-du-jour-18-decembre-2026-soir"
     ],
     "plannerUrls": []
   }
