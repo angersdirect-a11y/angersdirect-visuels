@@ -10732,5 +10732,17 @@
       "https://fr.euronews.com/video/2026/12/18/linfo-du-jour-18-decembre-2026-soir"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-queven-rn165-accident-mortel",
+    "titre": "Quéven (Morbihan) : un mort dans un accident à contresens sur la RN165",
+    "portee": "france",
+    "detectee_le": "2026-12-18T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.ouest-france.fr/faits-divers/accidents/accident-mortel-sur-la-rn165-a-hauteur-de-queven-le-conducteur-decede-un-membre-de-la-communaute-des-gens-du-voyage-roulait-a-contresens-ce2252c2-fabb-11f1-ac39-07ca3283b1bc"
+    ],
+    "plannerUrls": []
   }
 ]
