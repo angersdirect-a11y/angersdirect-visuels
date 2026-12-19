@@ -1,0 +1,24 @@
+{
+ "photo": "outils/photos/angers-rive-droite-maine.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Angers continue de grandir",
+ "points": [
+  {
+   "chiffre": "162 845",
+   "texte": "habitants au 1er janvier 2025, selon l'Insee"
+  },
+  {
+   "chiffre": "+0,7 %",
+   "texte": "par an depuis 2019, contre +0,6 % entre 2013 et 2019"
+  },
+  {
+   "chiffre": "2027",
+   "texte": "ces chiffres deviennent officiels le 1er janvier"
+  }
+ ],
+ "encart": {
+  "label": "LA VILLE",
+  "texte": "« Grandir, oui. Mais de manière maîtrisée », dit Christophe Béchu."
+ }
+}

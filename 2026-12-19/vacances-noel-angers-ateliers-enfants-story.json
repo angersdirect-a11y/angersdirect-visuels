@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/enfants-atelier-bricolage-noel.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Vacances de Noël : ateliers pour les enfants",
+ "points": [
+  {
+   "chiffre": "Gratuit",
+   "texte": "les ateliers des lutins, salons Curnonsky, chaque jour jusqu'au 26 déc., sauf le 25"
+  },
+  {
+   "chiffre": "5 €",
+   "texte": "les ateliers du Repaire Urbain, 22, 23 et 24 déc., sur réservation"
+  },
+  {
+   "chiffre": "15 €",
+   "texte": "le forfait famille de la visite Kimono et Cie, musée Pincé, 20 et 24 déc. à 10h30"
+  }
+ ],
+ "encart": {
+  "label": "RÉSERVER",
+  "texte": "Repaire Urbain : 02 41 05 59 65. Musée Pincé : 02 41 05 38 38."
+ }
+}
