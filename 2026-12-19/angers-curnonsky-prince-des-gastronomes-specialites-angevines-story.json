@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/angers-curnonsky-prince-des-gastronomes-specialites-angevines.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Curnonsky, le prince des gastronomes né à Angers",
+ "points": [
+  {"chiffre": "1872", "texte": "Curnonsky naît à Angers le 12 octobre"},
+  {"chiffre": "1927", "texte": "il est élu « prince des gastronomes »"},
+  {"chiffre": "1928", "texte": "il cofonde l'Académie des gastronomes"},
+  {"chiffre": "Crémet", "texte": "d'Anjou, un « régal des dieux » selon lui"}
+ ],
+ "encart": {"label": "TOUT SAVOIR", "texte": "L'article complet sur angersdirect.fr"}
+}
