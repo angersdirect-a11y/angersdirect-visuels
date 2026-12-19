@@ -57,7 +57,7 @@ if os.path.exists(_c):
 # ---------- Blocs ----------
 une = f"""{entete(etiquette("À LA UNE",BLEU,degrade=("#1665D8",BLEU),angle=110))}<div style="height:18px;line-height:18px;font-size:0">&nbsp;</div>
 <a href="{UNE['url']}"><img src="{RAW}{UNE['img']}" width="512" alt="" style="display:block;width:100%;max-width:512px;height:auto;border:0"></a>
-<div style="margin-top:-22px"><table role="presentation" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="border-collapse:collapse;background:#ffffff"><tr><td style="padding:5px 5px 5px 0">{etiquette(UNE['rub'],UNE['deg'][0],degrade=UNE['deg'],angle=110,taille=19,pad="7px 16px")}</td></tr></table></div>
+<div style="margin-top:-14px">{badge(UNE['rub'],UNE['deg'])}</div>
 <h1 style="margin:16px 0 12px;font-family:{FC};font-weight:600;font-size:30px;line-height:34px;color:{NUIT}"><a href="{UNE['url']}" style="color:{NUIT};text-decoration:none">{UNE['titre']}</a></h1>
 {P(UNE['texte'],"0 0 18px")}{lien("Lire l’article",UNE['url'])}"""
 
