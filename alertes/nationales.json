@@ -10812,7 +10812,7 @@
     "portee": "france",
     "detectee_le": "2026-12-19T15:18:00+01:00",
     "statut": "ignoree",
-    "raison": "trop mineur : vigilance jaune seulement (aucune orange ou rouge trouvée), aucune victime signalée ; à réexaminer si vigilance rouge ; 20h18 : pic attendu dans la nuit, aucune vigilance rouge ni victime trouvée",
+    "raison": "trop mineur : vigilance jaune seulement (aucune orange ou rouge trouvée), aucune victime signalée ; à réexaminer si vigilance rouge ; 20h18 : pic attendu dans la nuit, aucune vigilance rouge ni victime trouvée ; 21h18 : toujours vigilance jaune (aucune orange ou rouge trouvée), 1 700 foyers privés d'électricité dans l'Yonne (titre ICI), aucune victime trouvée",
     "sources": [
       "https://www.tameteo.com/actualites/previsions/tempete-diane-des-rafales-de-pres-de-100-km-h-attendues-demain-52-departements-places-en-vigilance-jaune.html"
     ],
@@ -10972,6 +10972,18 @@
     "raison": "trop mineur pour une alerte grand public ; titre seul",
     "sources": [
       "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-evening"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-ariane6-kourou-tentative",
+    "titre": "Ariane 6 : nouvelle tentative de décollage samedi soir à Kourou",
+    "portee": "france",
+    "detectee_le": "2026-12-19T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : simple tentative de lancement, aucun incident ; titre seul",
+    "sources": [
+      "https://la1ere.franceinfo.fr/guyane/ariane-6-nouvelle-tentative-de-decollage-samedi-soir-a-kourou-1768919.html"
     ],
     "plannerUrls": []
   }
