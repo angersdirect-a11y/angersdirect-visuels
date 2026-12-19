@@ -10744,5 +10744,66 @@
       "https://www.ouest-france.fr/faits-divers/accidents/accident-mortel-sur-la-rn165-a-hauteur-de-queven-le-conducteur-decede-un-membre-de-la-communaute-des-gens-du-voyage-roulait-a-contresens-ce2252c2-fabb-11f1-ac39-07ca3283b1bc"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-18-kouriles-seisme-m71",
+    "titre": "Séisme de magnitude 7,1 au large des Kouriles du Sud",
+    "portee": "international",
+    "detectee_le": "2026-12-19T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre de 3 heures (survenu le 18/12) ; aucune victime signalée",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-19-2026/4164362",
+      "https://tafs.uz/en/2026/12/18/magnitude-7-1-earthquake-strikes-off-the-southern-kuril-islands"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-ukraine-frappes-nocturnes-1-mort",
+    "titre": "Frappes russes nocturnes en Ukraine : 1 mort, 16 blessés",
+    "portee": "international",
+    "detectee_le": "2026-12-19T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours ; titre seul",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-19-2026/4164362"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-belgique-cyberattaque-spf-finances",
+    "titre": "Cyberattaque contre le SPF Finances belge, données de 600 000 personnes",
+    "portee": "international",
+    "detectee_le": "2026-12-19T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour le public français ; une seule source",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-19-2026/4164362"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-mobilisation-19-decembre",
+    "titre": "Mobilisation nationale du 19 décembre, 70 000 policiers et gendarmes",
+    "portee": "france",
+    "detectee_le": "2026-12-19T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur à 8h18 : manifestations annoncées, aucun incident majeur ni paralysie du pays établis ; à réexaminer seulement si événement grave",
+    "sources": [
+      "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-l-appel-a-manifester-n-a-pas-grand-chose-a-voir-avec-la-mobilisation-lyceenne-affirme-le-ministre-de-l-education-nationale_8334792.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-serbie-prva-iskra-bilan-16-morts",
+    "titre": "Explosion de Prva Iskra (Serbie) : bilan porté à 16 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-19T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "même événement déjà proposé le 12/12 ; hausse progressive, pas de fait nouveau majeur",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-19-2026/4164362"
+    ],
+    "plannerUrls": []
   }
 ]
