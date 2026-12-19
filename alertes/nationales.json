@@ -10812,7 +10812,7 @@
     "portee": "france",
     "detectee_le": "2026-12-19T15:18:00+01:00",
     "statut": "ignoree",
-    "raison": "trop mineur : vigilance jaune seulement (aucune orange ou rouge trouvée), aucune victime signalée ; à réexaminer si vigilance rouge",
+    "raison": "trop mineur : vigilance jaune seulement (aucune orange ou rouge trouvée), aucune victime signalée ; à réexaminer si vigilance rouge ; 20h18 : pic attendu dans la nuit, aucune vigilance rouge ni victime trouvée",
     "sources": [
       "https://www.tameteo.com/actualites/previsions/tempete-diane-des-rafales-de-pres-de-100-km-h-attendues-demain-52-departements-places-en-vigilance-jaune.html"
     ],
@@ -10884,7 +10884,7 @@
     "portee": "france",
     "detectee_le": "2026-12-19T19:18:00+01:00",
     "statut": "ignoree",
-    "raison": "trop mineur : aucun décès ni fait grave confirmé, mouvement social déjà écarté le matin",
+    "raison": "trop mineur : aucun décès ni fait grave confirmé, mouvement social déjà écarté le matin ; 20h18 : 662 interpellations selon le ministre de l'Intérieur (titre CNews), toujours aucun décès ni paralysie, hors critères",
     "sources": [
       "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html",
       "https://www.titrespresse.com/33493062603/soir-europe-info"
@@ -10924,6 +10924,54 @@
     "raison": "conflit israélo-palestinien",
     "sources": [
       "https://www.titrespresse.com/33493062603/soir-europe-info"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-chine-gansu-seisme-61-morts",
+    "titre": "Séisme de magnitude 5,8 au Gansu (Chine), au moins 61 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-19T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre de 3 heures : séisme du 14/12, remonté par la recherche",
+    "sources": [
+      "https://fr.euronews.com/2026/12/14/chine-au-moins-61-morts-dans-un-seisme-de-magnitude-58-au-gansu-dans-le-nord-ouest-du-pays"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-liban-frappe-deux-morts",
+    "titre": "Frappe israélienne dans le sud du Liban, deux morts",
+    "portee": "international",
+    "detectee_le": "2026-12-19T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; titre seul",
+    "sources": [
+      "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-une-frappe-israelienne-fait-deux-morts-dans-le-sud-du-pays_8336805.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-ukraine-centre-missiles-1-mort",
+    "titre": "Frappes russes sur le centre de l'Ukraine, un mort et sept blessés",
+    "portee": "international",
+    "detectee_le": "2026-12-19T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours ; titre seul",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-evening"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-hongrie-veto-adhesion-ukraine",
+    "titre": "La Hongrie lève son veto à l'adhésion de l'Ukraine à l'UE",
+    "portee": "international",
+    "detectee_le": "2026-12-19T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour une alerte grand public ; titre seul",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-evening"
     ],
     "plannerUrls": []
   }
