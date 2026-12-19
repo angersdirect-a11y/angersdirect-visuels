@@ -10788,7 +10788,7 @@
     "portee": "france",
     "detectee_le": "2026-12-19T08:18:00+01:00",
     "statut": "ignoree",
-    "raison": "trop mineur à 8h18 : manifestations annoncées, aucun incident majeur ni paralysie du pays établis ; à réexaminer seulement si événement grave ; 09h18 : manifestations à venir, parcours parisien République-Nation interdit (justice), aucun incident majeur ni paralysie établis ; 15h18 : 3 600 manifestants en France à 14h dont 600 à Paris selon le ministère de l'Intérieur (titre franceinfo), tensions à Bordeaux et cortèges sauvages à Paris (titres), aucun bilan grave officiel ni paralysie, toujours hors critères",
+    "raison": "trop mineur à 8h18 : manifestations annoncées, aucun incident majeur ni paralysie du pays établis ; à réexaminer seulement si événement grave ; 09h18 : manifestations à venir, parcours parisien République-Nation interdit (justice), aucun incident majeur ni paralysie établis ; 15h18 : 3 600 manifestants en France à 14h dont 600 à Paris selon le ministère de l'Intérieur (titre franceinfo), tensions à Bordeaux et cortèges sauvages à Paris (titres), aucun bilan grave officiel ni paralysie, toujours hors critères ; 17h18 : 27 interpellations à Nantes (préfecture, 15h45), 3 interpellations porte de Vincennes après découverte d'engins artisanaux (préfecture de police), tensions à Rennes, Nantes, Marseille ; aucun décès ni bilan grave officiel, pas de paralysie, toujours hors critères",
     "sources": [
       "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-l-appel-a-manifester-n-a-pas-grand-chose-a-voir-avec-la-mobilisation-lyceenne-affirme-le-ministre-de-l-education-nationale_8334792.html"
     ],
@@ -10827,6 +10827,18 @@
     "raison": "hors fenêtre de 3 heures : événement antérieur (articles d'il y a plusieurs mois), remonté par la recherche",
     "sources": [
       "https://www.franceinfo.fr/monde/russie/au-moins-3-morts-et-15-blesses-apres-une-explosion-dans-un-cafe-a-moscou-en-russie_8131613.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-bangladesh-affrontements-5-morts",
+    "titre": "Bangladesh : cinq morts dans des affrontements",
+    "portee": "international",
+    "detectee_le": "2026-12-19T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour une alerte ; titres seuls (dépêche AP reprise)",
+    "sources": [
+      "https://whbl.com/2026/12/19/five-people-killed-scores-hurt-in-bangladesh-clashes-ap-reports/"
     ],
     "plannerUrls": []
   }
