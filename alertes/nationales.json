@@ -10788,7 +10788,7 @@
     "portee": "france",
     "detectee_le": "2026-12-19T08:18:00+01:00",
     "statut": "ignoree",
-    "raison": "trop mineur à 8h18 : manifestations annoncées, aucun incident majeur ni paralysie du pays établis ; à réexaminer seulement si événement grave ; 09h18 : manifestations à venir, parcours parisien République-Nation interdit (justice), aucun incident majeur ni paralysie établis",
+    "raison": "trop mineur à 8h18 : manifestations annoncées, aucun incident majeur ni paralysie du pays établis ; à réexaminer seulement si événement grave ; 09h18 : manifestations à venir, parcours parisien République-Nation interdit (justice), aucun incident majeur ni paralysie établis ; 15h18 : 3 600 manifestants en France à 14h dont 600 à Paris selon le ministère de l'Intérieur (titre franceinfo), tensions à Bordeaux et cortèges sauvages à Paris (titres), aucun bilan grave officiel ni paralysie, toujours hors critères",
     "sources": [
       "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-l-appel-a-manifester-n-a-pas-grand-chose-a-voir-avec-la-mobilisation-lyceenne-affirme-le-ministre-de-l-education-nationale_8334792.html"
     ],
@@ -10803,6 +10803,30 @@
     "raison": "même événement déjà proposé le 12/12 ; hausse progressive, pas de fait nouveau majeur",
     "sources": [
       "https://www.aa.com.tr/en/world/morning-briefing-dec-19-2026/4164362"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-tempete-diane",
+    "titre": "Tempête Diane : rafales près de 100 km/h en Bretagne, vigilance jaune",
+    "portee": "france",
+    "detectee_le": "2026-12-19T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : vigilance jaune seulement (aucune orange ou rouge trouvée), aucune victime signalée ; à réexaminer si vigilance rouge",
+    "sources": [
+      "https://www.tameteo.com/actualites/previsions/tempete-diane-des-rafales-de-pres-de-100-km-h-attendues-demain-52-departements-places-en-vigilance-jaune.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "moscou-explosion-cafe-3-morts",
+    "titre": "Moscou : explosion dans un café, 3 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-19T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre de 3 heures : événement antérieur (articles d'il y a plusieurs mois), remonté par la recherche",
+    "sources": [
+      "https://www.franceinfo.fr/monde/russie/au-moins-3-morts-et-15-blesses-apres-une-explosion-dans-un-cafe-a-moscou-en-russie_8131613.html"
     ],
     "plannerUrls": []
   }
