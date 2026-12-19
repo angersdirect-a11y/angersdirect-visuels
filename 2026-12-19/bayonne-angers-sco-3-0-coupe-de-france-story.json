@@ -1,0 +1,25 @@
+{
+ "type": "score_story",
+ "sport": "football",
+ "competition": "Coupe de France",
+ "journee": "32es de finale",
+ "dom": {
+  "nom": "Aviron Bayonnais",
+  "logo": "aviron-bayonnais"
+ },
+ "ext": {
+  "nom": "Angers SCO",
+  "logo": "angers-sco"
+ },
+ "score": [
+  3,
+  0
+ ],
+ "buteurs_dom": [
+  "Fortunato 50'",
+  "Koné 78'",
+  "Nfati 88'"
+ ],
+ "buteurs_ext": [],
+ "pied": "Le récit du match sur angersdirect.fr"
+}
