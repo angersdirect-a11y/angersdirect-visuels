@@ -10865,5 +10865,66 @@
       "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-evening"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-lampedusa-bilan-19-morts",
+    "titre": "Italie : le bilan du naufrage près de Lampedusa porté à 19 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-19T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "hausse limitée d'un événement déjà écarté (hors fenêtre) ; trop mineur",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/19/linfo-du-jour-19-decembre-2026-soir"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-mobilisation-19-decembre-soir",
+    "titre": "Mobilisation du 19 décembre : heurts à Paris, Bordeaux, Lyon ; 73 000 manifestants selon l'Intérieur",
+    "portee": "france",
+    "detectee_le": "2026-12-19T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun décès ni fait grave confirmé, mouvement social déjà écarté le matin",
+    "sources": [
+      "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html",
+      "https://www.titrespresse.com/33493062603/soir-europe-info"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-nigeria-reseau-electrique",
+    "titre": "Nigeria : deux effondrements du réseau électrique national en 24 heures",
+    "portee": "international",
+    "detectee_le": "2026-12-19T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour le public français ; une seule source",
+    "sources": [
+      "https://www.titrespresse.com/33493062603/soir-europe-info"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-cote-ivoire-thiam-pdci",
+    "titre": "Côte d'Ivoire : la justice annule l'élection de Tidjane Thiam à la tête du PDCI",
+    "portee": "international",
+    "detectee_le": "2026-12-19T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; politique partisane",
+    "sources": [
+      "https://www.titrespresse.com/33493062603/soir-europe-info"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-gaza-cisjordanie",
+    "titre": "Gaza et Cisjordanie",
+    "portee": "international",
+    "detectee_le": "2026-12-19T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://www.titrespresse.com/33493062603/soir-europe-info"
+    ],
+    "plannerUrls": []
   }
 ]
