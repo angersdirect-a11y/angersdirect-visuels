@@ -11264,5 +11264,42 @@
       "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-midday"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-2118-1",
+    "titre": "Handball : les Bleues championnes d'Europe face à l'Allemagne (28-18)",
+    "portee": "international",
+    "detectee_le": "2026-12-20T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : titre européen, hors critères (mondial ou olympique)",
+    "sources": [
+      "https://www.eurosport.fr/handball/championnat-d-europe/2026/euro-de-handball-lequipe-de-france-remporte-le-2e-titre-de-son-histoire-apres-une-demonstration-en-finale-face-a-lallemagne-28-18_sto23366546/story.shtml",
+      "https://www.ouest-france.fr/sport/handball/euro-feminin/direct-allemagne-france-suivez-la-finale-de-leuro-feminin-de-handball-en-live-f60e7283-670d-4d72-94d3-dfa483ca3f00"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-2118-2",
+    "titre": "Thaïlande : plus de 120 migrants découverts sur une île",
+    "portee": "international",
+    "detectee_le": "2026-12-20T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source",
+    "sources": [
+      "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-2118-3",
+    "titre": "RDC : le chef de l'OMS dans l'est du Congo touché par Ebola",
+    "portee": "international",
+    "detectee_le": "2026-12-20T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : visite, pas de fait nouveau majeur",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces"
+    ],
+    "plannerUrls": []
   }
 ]
