@@ -1,0 +1,18 @@
+{
+ "sport": "hockey",
+ "competition": "Ligue Magnus",
+ "journee": "23e journée",
+ "dom": {
+  "nom": "Ducs d'Angers",
+  "logo": ""
+ },
+ "ext": {
+  "nom": "Diables Rouges de Briançon",
+  "logo": ""
+ },
+ "date": "DIMANCHE 20 DÉCEMBRE",
+ "heure": "16 H 30",
+ "stade": "Angers IceParc",
+ "diffusion": "",
+ "type": "jdm_story"
+}
