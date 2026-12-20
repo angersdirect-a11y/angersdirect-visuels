@@ -11022,5 +11022,78 @@
       "https://ouest-france.fr/faits-divers/incendie/la-longere-de-150-m2-a-ete-entierement-detruite-un-homme-de-61-ans-decede-dans-lincendie-de-sa-maison-en-normandie-5a79e236-f9f3-11f1-bc35-f5b0b2963f67"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-volgograd-hopital-militaire-incendie",
+    "titre": "Incendie d'un hôpital militaire à Volgograd (Russie), 7 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-20T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre de 3 heures (samedi 19/12 au matin) ; une seule source lue (bulletin Anadolu citant Izvestia)",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-20-2026/4164911"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-jordanie-neuf-executions",
+    "titre": "Jordanie : neuf exécutions pour terrorisme",
+    "portee": "international",
+    "detectee_le": "2026-12-20T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour une alerte grand public",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-20-2026/4164911",
+      "https://www.presse-evasion.fr/article/revue-presse-20-12-2026"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-ormuz-fermeture-temporaire-tempete",
+    "titre": "Iran : fermeture temporaire du détroit d'Ormuz pour tempête (samedi soir à dimanche matin)",
+    "portee": "international",
+    "detectee_le": "2026-12-20T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fermeture météo de quelques heures ; une seule source",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-20-2026/4164911"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-houthis-menace-jeddah",
+    "titre": "Houthis : menace contre le port de Djeddah et les ports saoudiens",
+    "portee": "international",
+    "detectee_le": "2026-12-20T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : menace sans fait ; une seule source",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-20-2026/4164911"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-19-syrie-casques-bleus-nepalais",
+    "titre": "Quatre Casques bleus népalais tués dans le sud de la Syrie",
+    "portee": "international",
+    "detectee_le": "2026-12-20T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre de 3 heures ; une seule source (bulletin)",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-20-2026/4164911"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-clansayes-accident",
+    "titre": "Accident de la route à Clansayes (Drôme), quatre blessés légers",
+    "portee": "france",
+    "detectee_le": "2026-12-20T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://ici.fr/auvergne-rhone-alpes/drome-26/clansayes/accident-de-la-route-en-pleine-nuit-a-clansayes-dans-la-drome-ce-dimanche-20-decembre-quatre-jeunes-legerement-blesses-2919088"
+    ],
+    "plannerUrls": []
   }
 ]
