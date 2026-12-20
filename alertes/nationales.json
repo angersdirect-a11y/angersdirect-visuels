@@ -11144,5 +11144,89 @@
       "https://www.thestandard.com.hk/news/article/351895/French-cities-stage-new-cleanup-after-protest-clashes"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-1918-1",
+    "titre": "Handball : les Bleues en finale de l'Euro féminin face à l'Allemagne à Katowice",
+    "portee": "international",
+    "detectee_le": "2026-12-20T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : titre européen, hors critères (mondial ou olympique) ; match en cours au moment de la veille",
+    "sources": [
+      "https://fr.news.yahoo.com/derni%C3%A8re-minute-france-2-d%C3%A9programme-095200353.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-1918-2",
+    "titre": "Projet d'attentat déjoué : deux jeunes, dont un mineur, mis en examen, annonce Laurent Nuñez",
+    "portee": "france",
+    "detectee_le": "2026-12-20T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : projet déjoué sans attaque, dimension politique ; mineur mis en cause",
+    "sources": [
+      "https://www.franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-1918-3",
+    "titre": "Ukraine : nouvelle attaque contre le pont de Crimée, trafic suspendu selon Moscou",
+    "portee": "international",
+    "detectee_le": "2026-12-20T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, attaque du 18/12 déjà écartée ; affirmations d'une seule partie",
+    "sources": [
+      "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-1918-4",
+    "titre": "Yémen : des frappes saoudiennes font 10 morts à Sanaa, selon les Houthis",
+    "portee": "international",
+    "detectee_le": "2026-12-20T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (bilan des Houthis)",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-midday"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-1918-5",
+    "titre": "Australie : cyberattaque contre le ministère de l'Intérieur",
+    "portee": "international",
+    "detectee_le": "2026-12-20T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; titre seul",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-midday"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-1918-6",
+    "titre": "Turquie : séisme de magnitude 5,7, cinq blessés",
+    "portee": "international",
+    "detectee_le": "2026-12-20T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun mort ; une seule source",
+    "sources": [
+      "https://afreeque.com/fr/news/seisme-de-magnitude-5-7-en-turquie-74-repliques-cinq-blesses"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-1918-7",
+    "titre": "Métropole lilloise : deux hommes tués par balles dans une nouvelle fusillade",
+    "portee": "france",
+    "detectee_le": "2026-12-20T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur (fait divers régional)",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/lille/c-est-un-vrai-drame-un-jeune-homme-tue-par-balles-dans-une-deuxieme-fusillade-au-sein-de-la-metropole-lilloise-en-24-heures-3469253.html"
+    ],
+    "plannerUrls": []
   }
 ]
