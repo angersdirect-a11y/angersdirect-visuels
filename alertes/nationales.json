@@ -11095,5 +11095,17 @@
       "https://ici.fr/auvergne-rhone-alpes/drome-26/clansayes/accident-de-la-route-en-pleine-nuit-a-clansayes-dans-la-drome-ce-dimanche-20-decembre-quatre-jeunes-legerement-blesses-2919088"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-caraibes-frappe-us-4-morts",
+    "titre": "Caraïbes : une frappe américaine contre un bateau fait quatre morts",
+    "portee": "international",
+    "detectee_le": "2026-12-20T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (dépêche AFP)",
+    "sources": [
+      "https://fr.news.yahoo.com/sport/cartels-trois-survivants-rep%C3%AAch%C3%A9s-apr%C3%A8s-012110086.html"
+    ],
+    "plannerUrls": []
   }
 ]
