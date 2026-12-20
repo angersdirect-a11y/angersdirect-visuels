@@ -11228,5 +11228,41 @@
       "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/lille/c-est-un-vrai-drame-un-jeune-homme-tue-par-balles-dans-une-deuxieme-fusillade-au-sein-de-la-metropole-lilloise-en-24-heures-3469253.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-2018-1",
+    "titre": "Starship : 16e vol d'essai de SpaceX",
+    "portee": "international",
+    "detectee_le": "2026-12-20T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : essai spatial sans victime ; issue non confirmée par deux sources",
+    "sources": [
+      "https://www.universetoday.com/articles/spacex-catches-booster-but-loses-ship-in-starship-test-flight"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-2018-2",
+    "titre": "États-Unis : le Sénat interdit les relations entre élus et collaborateurs",
+    "portee": "international",
+    "detectee_le": "2026-12-20T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; titre seul",
+    "sources": [
+      "https://squawknews.com/news/1111416-aap-rolling-news-bulletin-december-20-2330"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-2018-3",
+    "titre": "Israël : frappe et manifestations",
+    "portee": "international",
+    "detectee_le": "2026-12-20T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-midday"
+    ],
+    "plannerUrls": []
   }
 ]
