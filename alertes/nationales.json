@@ -11107,5 +11107,42 @@
       "https://fr.news.yahoo.com/sport/cartels-trois-survivants-rep%C3%AAch%C3%A9s-apr%C3%A8s-012110086.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-teheran-explosion-vehicule",
+    "titre": "Iran : deux morts dans l'explosion d'un véhicule près de Téhéran",
+    "portee": "international",
+    "detectee_le": "2026-12-20T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : bilan limité, suite d'un conflit en cours",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-20/two-killed-in-vehicle-explosion-near-irans-capital",
+      "https://www.arabnews.pk/middle-east/two-killed-in-vehicle-explosion-near-irans-capital-3010561"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-inde-surat-incendie-usine",
+    "titre": "Inde : incendie d'usine à Surat, au moins neuf morts",
+    "portee": "international",
+    "detectee_le": "2026-12-20T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur, une seule source",
+    "sources": [
+      "https://www.titrespresse.com/33577782603/inde-surat-incendie"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-20-france-nettoyage-apres-heurts",
+    "titre": "France : nettoyage des villes après les heurts des manifestations, plus de 660 interpellations",
+    "portee": "france",
+    "detectee_le": "2026-12-20T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite de la mobilisation du 19/12 déjà écartée",
+    "sources": [
+      "https://www.thestandard.com.hk/news/article/351895/French-cities-stage-new-cleanup-after-protest-clashes"
+    ],
+    "plannerUrls": []
   }
 ]
