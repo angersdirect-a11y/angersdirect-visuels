@@ -10986,5 +10986,41 @@
       "https://la1ere.franceinfo.fr/guyane/ariane-6-nouvelle-tentative-de-decollage-samedi-soir-a-kourou-1768919.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "albanie-tirana-manifestants-siege-parti",
+    "titre": "Albanie : des manifestants s'en prennent au siège du parti au pouvoir à Tirana",
+    "portee": "international",
+    "detectee_le": "2026-12-20T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; titre seul (bulletin vidéo)",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/19/violence-erupts-in-tirana-as-anti-government-protesters-target-ruling-party-headquarters"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "guterres-quitte-onu",
+    "titre": "António Guterres quitte la tête de l'ONU",
+    "portee": "international",
+    "detectee_le": "2026-12-20T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : départ prévu, pas un événement de dernière minute ; titre seul",
+    "sources": [
+      "https://www.euronews.com/2026/12/20/antonio-guterres-is-leaving-the-un-is-the-planet-any-better-off-than-it-was-10-years-ago"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "normandie-incendie-longere-un-mort",
+    "titre": "Normandie : un homme meurt dans l'incendie de sa maison",
+    "portee": "france",
+    "detectee_le": "2026-12-20T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur (fait divers régional)",
+    "sources": [
+      "https://ouest-france.fr/faits-divers/incendie/la-longere-de-150-m2-a-ete-entierement-detruite-un-homme-de-61-ans-decede-dans-lincendie-de-sa-maison-en-normandie-5a79e236-f9f3-11f1-bc35-f5b0b2963f67"
+    ],
+    "plannerUrls": []
   }
 ]
