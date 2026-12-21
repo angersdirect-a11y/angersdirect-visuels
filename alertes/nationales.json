@@ -11765,5 +11765,29 @@
    "https://www.tameteo.com/actualites/previsions/meteo-retour-en-force-de-la-neige-mardi-en-france-une-vigilance-orange-pas-exclue-selon-meteo-france-tempete-de-neige.html"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-2018-1",
+  "titre": "Tempête Diane : un disparu et un blessé en Espagne, légers dégâts en France",
+  "portee": "international",
+  "detectee_le": "2026-12-21T20:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : aucun mort confirmé, faible impact en France ; titres seuls",
+  "sources": [
+   "https://ouest-france.fr/meteo/tempete/depression-diane-un-disparu-et-un-blesse-en-espagne-legers-degats-en-france-malgre-des-rafales-a-plus-de-120-km-h-f0b6f456-fc90-11f1-ac39-07ca3283b1bc"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-2018-2",
+  "titre": "Liban : Emmanuel Macron appelle à une nouvelle mission multinationale après la Finul",
+  "portee": "international",
+  "detectee_le": "2026-12-21T20:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : déclaration diplomatique, aucune décision ; titre seul",
+  "sources": [
+   "https://www.france24.com/fr/moyen-orient/20261221-moyen-orient-en-direct-emmanuel-macron-attendu-liban-noel-finul-ormuz-iran"
+  ],
+  "plannerUrls": []
  }
 ]
