@@ -11571,5 +11571,41 @@
    "https://atlasinfo.fr/le-president-francais-emmanuel-macron-est-arrive-au-liban-pour-son-dernier-noel-avec-les-troupes"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1518-1",
+  "titre": "Projet d'attentat déjoué : le procureur antiterroriste veut un protocole pour prévenir les partis visés",
+  "portee": "france",
+  "detectee_le": "2026-12-21T15:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : suite du projet déjoué écarté le 20/12, aucun fait nouveau majeur ; une seule source lue",
+  "sources": [
+   "https://afreeque.com/fr/news/attentat-dejoue-en-france-les-suspects-allaient-passer-a-l-acte"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1518-2",
+  "titre": "Métropole lilloise : trois jeunes tués par balles en deux jours",
+  "portee": "france",
+  "detectee_le": "2026-12-21T15:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : faits divers des 18 et 19/12, déjà écartés le 20/12, hors fenêtre de 3 heures",
+  "sources": [
+   "https://www.zinfos974.com/trois-jeunes-tues-par-balles-en-deux-jours-dans-la-metropole-lilloise/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1518-3",
+  "titre": "États-Unis : le Congrès n'adopte pas le budget annuel de la défense",
+  "portee": "international",
+  "detectee_le": "2026-12-21T15:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour une alerte grand public en France ; une seule source",
+  "sources": [
+   "https://www.10things.news/p/10-things-global-news-21st-december"
+  ],
+  "plannerUrls": []
  }
 ]
