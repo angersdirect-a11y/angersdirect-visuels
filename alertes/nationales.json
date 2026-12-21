@@ -11498,5 +11498,30 @@
    "https://www.ptcnews.tv/nation/delhi-dtc-bus-route-440-crash-jamia-hamdard-4433040"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1218-1",
+  "titre": "Chine : trois cas de coronavirus MERS, dont un mortel, selon l'OMS",
+  "portee": "international",
+  "detectee_le": "2026-12-21T12:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur à ce stade : trois cas, info du 20/12, pas d'alerte sanitaire en France repérée (titres seuls consultés)",
+  "sources": [
+   "https://www.cnews.fr/sante/2026-12-20/chine-trois-cas-de-coronavirus-mers-detectes-dont-un-mortel-1976124",
+   "https://www.rtbf.be/article/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-l-oms-11833131"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1218-2",
+  "titre": "Serbie : l'ancien Premier ministre Milos Vucevic arrêté pour corruption présumée",
+  "portee": "international",
+  "detectee_le": "2026-12-21T12:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour une alerte grand public en France ; une seule source, titre seul",
+  "sources": [
+   "https://www.euronews.com/2026/12/21/serbias-former-pm-milos-vucevic-arrested-for-alleged-corruption-officials-say"
+  ],
+  "plannerUrls": []
  }
 ]
