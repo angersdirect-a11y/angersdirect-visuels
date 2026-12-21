@@ -11644,5 +11644,53 @@
    "https://www.ici.fr/auvergne-rhone-alpes/puy-de-dome-63/pontaumur/sortie-de-route-a-pontaumur-le-conducteur-de-la-voiture-tue-dans-le-choc-9917528"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1718-1",
+  "titre": "Cyberattaque contre Fnac Darty : noms, e-mails et adresses postales de clients susceptibles d'être compromis",
+  "portee": "france",
+  "detectee_le": "2026-12-21T17:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur à ce stade : nombre de clients non précisé, ni données bancaires ni mots de passe selon le groupe ; une seule source (AFP). À revoir si un bilan massif est annoncé",
+  "sources": [
+   "https://www.europe1.fr/societe/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-detre-compromises-1262438"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1718-2",
+  "titre": "RER B interrompu entre Antony et Orsay-Ville après un incendie à Massy-Palaiseau",
+  "portee": "france",
+  "detectee_le": "2026-12-21T17:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : perturbation limitée à l'Île-de-France, incendie du samedi 19/12",
+  "sources": [
+   "https://www.lejournaltoulousain.fr/ile-de-france/essonne/rer-b-incendie-massy-palaiseau-paralyse-partie-ligne-lundi-407871/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1718-3",
+  "titre": "Soudan : au moins 43 morts dans une frappe de drone",
+  "portee": "international",
+  "detectee_le": "2026-12-21T17:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "hors fenêtre de 3 heures (week-end) ; suite d'une guerre en cours ; une seule source lue",
+  "sources": [
+   "https://havanatimes.org/news/international-news-briefs-for-monday-december-21-2026/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1718-4",
+  "titre": "ONU : Catherine Pollard pressentie comme secrétaire générale par intérim, vote de l'Assemblée générale attendu lundi",
+  "portee": "international",
+  "detectee_le": "2026-12-21T17:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : intérim de deux mois, nomination non confirmée à 17h30",
+  "sources": [
+   "https://www.sunugal24.net/onu-catherine-pollard-interim-secretaire-generale-guterres/"
+  ],
+  "plannerUrls": []
  }
 ]
