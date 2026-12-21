@@ -11729,5 +11729,41 @@
    "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/crimee/la-circulation-ferroviaire-sur-le-pont-de-crimee-a-ete-retablie-au-lendemain-d-une-attaque-ukrainienne_8338395.html"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1918-1",
+  "titre": "Ukraine : Zelensky juge la situation de Zaporijjia « extrêmement difficile »",
+  "portee": "international",
+  "detectee_le": "2026-12-21T19:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "suite d'une guerre en cours : six blessés lundi selon le gouverneur, pas de bascule militaire confirmée. À revoir en cas d'assaut terrestre ou de chute de la ville",
+  "sources": [
+   "https://www.boursorama.com/actualite-economique/actualites/ukraine-pillonee-par-la-russie-la-ville-de-zaporijjia-et-ses-ponts-strategiques-dans-une-situation-extremement-difficile-bc55247e7f8ab9d39a2081ad2c31d09a"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1918-2",
+  "titre": "Budget 2027 : plusieurs recours déposés devant le Conseil constitutionnel",
+  "portee": "france",
+  "detectee_le": "2026-12-21T19:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : étape de procédure, aucune décision. À revoir en cas de censure importante",
+  "sources": [
+   "https://boursorama.com/actualite-economique/actualites/budget-2027-de-la-gauche-a-la-droite-les-recours-se-multiplient-devant-le-conseil-constitutionnel-0a1adb9fbf71b2036aba96c35dae8e3d"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1918-3",
+  "titre": "Météo : neige attendue mardi 22 décembre, vigilance orange « pas exclue »",
+  "portee": "france",
+  "detectee_le": "2026-12-21T19:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : prévision, pas de vigilance rouge ; titres seuls",
+  "sources": [
+   "https://www.tameteo.com/actualites/previsions/meteo-retour-en-force-de-la-neige-mardi-en-france-une-vigilance-orange-pas-exclue-selon-meteo-france-tempete-de-neige.html"
+  ],
+  "plannerUrls": []
  }
 ]
