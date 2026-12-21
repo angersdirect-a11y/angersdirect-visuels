@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/cle-ancienne-bois-story.jpg",
+ "credit": "",
+ "rubrique": "ÉCONOMIE",
+ "titre": "Un escape game à offrir dans les Mauges",
+ "points": [
+  {
+   "chiffre": "15,20 €",
+   "texte": "Le bon cadeau, à acheter sur boutique.osezmauges.fr"
+  },
+  {
+   "chiffre": "1h30-2h",
+   "texte": "De jeu sans chronomètre, pour les ados et les adultes"
+  },
+  {
+   "chiffre": "Avril",
+   "texte": "Le jeu se fait d'avril à octobre, pas en hiver"
+  }
+ ],
+ "encart": {
+  "label": "OÙ",
+  "texte": "Site de Cap Loire, à Mauges-sur-Loire"
+ },
+ "logo": "haut"
+}
