@@ -14,7 +14,7 @@ def corps(f):
     rub = f['rubrique'].upper()
     couleur = COULEURS.get(rub, COULEURS['ACTU'])
     accent = ACCENTS.get(rub, ACCENTS['ACTU'])
-    photo = pathlib.Path(f['photo']).resolve()
+    photo = __import__('photo_reelle').verifier(f['photo'])
     titre = re.sub(r'\[(.+?)\]', rf'<span style="color:{accent}">\1</span>', e(f['titre']))
     date = f'<div style="font-weight:500;font-size:26px;color:#C9D2DE;margin-top:22px">{e(f["date"])}</div>' if f.get('date') else ''
     return f'''<div style="width:1200px;height:675px;position:relative;overflow:hidden;background:#0F1B2D;font-family:Barlow;color:#FFFFFF">

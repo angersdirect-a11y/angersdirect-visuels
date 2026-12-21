@@ -39,7 +39,7 @@ def page(f, W, H):
     label_c = ROUGE_CLAIR if info else JAUNE
     fond = ''
     if f.get('photo'):
-        ph = pathlib.Path(f['photo'])
+        ph = __import__('photo_reelle').verifier(f['photo'])
         ph = ph if ph.is_absolute() else (pathlib.Path.cwd() / ph).resolve()
         fond = (f'''<img src="file://{ph}" style="position:absolute;inset:0;width:{W}px;height:{H}px;object-fit:cover;object-position:{f.get('cadrage', '50% 50%')};filter:blur(3px) saturate(.85);transform:scale(1.03)">'''
                 f'''<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,27,45,.82) 0%,rgba(15,27,45,.72) 45%,rgba(15,27,45,.80) 75%,rgba(15,27,45,.95) 100%)"></div>''')

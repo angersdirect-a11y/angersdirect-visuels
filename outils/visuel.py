@@ -107,7 +107,7 @@ def meteo(f, H=1350):
 
 def article(f):
     couleur = COULEURS.get(f['rubrique'].upper(), COULEURS['ACTU'])
-    photo = pathlib.Path(f['photo']).resolve()
+    photo = __import__('photo_reelle').verifier(f['photo'])
     credit = ''  # règle de la rédaction : jamais de source ni de crédit sur une photo (champ credit ignoré)
     return f'''<div style="width:1080px;height:1350px;position:relative;overflow:hidden;background:#FFFFFF;font-family:Barlow;color:#0F1B2D">
 <img src="file://{photo}" style="position:absolute;left:0;top:0;width:1080px;height:640px;object-fit:cover">
@@ -138,7 +138,7 @@ def carte(f):
 def sombre(f):
     import re
     couleur = COULEURS.get(f['rubrique'].upper(), COULEURS['ACTU'])
-    photo = pathlib.Path(f['photo']).resolve()
+    photo = __import__('photo_reelle').verifier(f['photo'])
     titre = re.sub(r'\[(.+?)\]', r'<span style="color:#4FA8FF">\1</span>', e(f['titre']))
     credit = ''  # règle de la rédaction : jamais de source ni de crédit sur une photo (champ credit ignoré)
     sous = f'<div style="font-weight:500;font-size:34px;line-height:1.4;color:#E3E8EF;margin-top:22px">{e(f["sous_titre"])}</div>' if f.get('sous_titre') else ''

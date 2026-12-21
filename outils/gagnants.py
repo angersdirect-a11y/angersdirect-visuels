@@ -22,7 +22,7 @@ def lignes(f, fond, bord, couleur_nom, rond, pad=14):
 
 def post(f):
     couleur = COULEURS.get(f['rubrique'].upper(), COULEURS['ACTU'])
-    photo = pathlib.Path(f['photo']).resolve()
+    photo = __import__('photo_reelle').verifier(f['photo'])
     noms = lignes(f, '#F4F7FB', '#E1E7EF', '#0F1B2D', BLOC, 18)
     return f'''<div style="width:1080px;height:1350px;position:relative;overflow:hidden;background:#FFFFFF;font-family:Barlow;color:#0F1B2D">
 <img src="file://{photo}" style="position:absolute;left:0;top:0;width:1080px;height:540px;object-fit:cover;object-position:{f.get('cadrage', '50% 40%')}">
@@ -39,7 +39,7 @@ def post(f):
 def story(f):
     couleur = COULEURS.get(f['rubrique'].upper(), COULEURS['ACTU'])
     accent = ACCENTS.get(f['rubrique'].upper(), ACCENTS['ACTU'])
-    photo = pathlib.Path(f['photo']).resolve()
+    photo = __import__('photo_reelle').verifier(f['photo'])
     noms = lignes(f, 'rgba(255,255,255,0.08)', 'rgba(255,255,255,0.16)', '#FFFFFF', BLOC)
     return f'''<div style="width:1080px;height:1920px;position:relative;overflow:hidden;background:#0F1B2D;font-family:Barlow;color:#FFFFFF">
 <img src="file://{photo}" style="position:absolute;left:0;top:0;width:1080px;height:900px;object-fit:cover;object-position:{f.get('cadrage', '50% 40%')}">

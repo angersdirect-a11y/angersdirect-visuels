@@ -60,7 +60,7 @@ def anim(nom, debut, duree, courbe='cubic-bezier(.2,.8,.2,1)'):
 
 def scene_photo(s, t0, d):
     couleur = COULEURS.get(s.get('rubrique', 'ACTU').upper(), COULEURS['ACTU'])
-    photo = pathlib.Path(s['photo']).resolve()
+    photo = __import__('photo_reelle').verifier(s['photo'])
     if s.get('mode') == 'haut':
         img = (f'<img src="file://{photo}" style="position:absolute;left:0;top:0;width:1080px;'
                f'transform-origin:50% 0;{anim("zoom", t0, d + FONDU, "linear")}'

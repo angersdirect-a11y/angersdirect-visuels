@@ -3,41 +3,22 @@
 ## Plus jamais de dessin ni d'illustration vectorielle (règle de Valentin, 8 décembre 2026, rappelée le 21 décembre)
 
 **Cette règle prime sur tout le reste de cette notice.** Aucun visuel (post, story, tous réseaux) n'utilise un dessin, une illustration vectorielle ou une image générée par un script. Une vraie photo est obligatoire : photo de la rédaction, ou photo libre du lieu, d'un objet ou de l'ambiance du sujet (Unsplash, Pexels, Pixabay, domaine public).
-- Les fichiers `photos/*-illustration.jpg` et les autres « illustrations originales » listées plus bas sont **interdits** pour toute nouvelle publication, et on n'en crée plus de nouveaux.
+- Les anciens dessins et leurs scripts sont rangés dans `outils/dessins-interdits/` : ne jamais les utiliser, ne pas en créer de nouveaux. Les outils refusent maintenant tout visuel qui en contient un (`photo_reelle.py`).
 - **Ordre de choix (consigne de Valentin, 21 décembre 2026)** : 1. la photo que Valentin a déposée ou envoyée ; 2. le visuel transmis pour le sujet (organisateur, association, communiqué), dont l'usage est autorisé ; 3. une très belle photo libre. L'identité d'Angers Direct, c'est toujours de beaux visuels.
 - Beau veut dire : photo nette, lumineuse, bien cadrée, en haute définition, en rapport évident avec le sujet. Regarder le rendu final avant de programmer ; s'il n'est pas beau, changer de photo.
 - Exemple : Aladin, une vraie photo de lampe merveilleuse (`photos/lampe-merveilleuse.jpg`), pas un palais dessiné.
-- Sans photo adaptée : ne pas publier le visuel et demander une photo à la rédaction.
+- Sans photo du sujet : chercher une belle photo d'ambiance (objet, lieu, matière). En dernier recours seulement, le bandeau de couleur sans image (type `fiche`), à signaler dans le résumé.
 
 - `visuel.py` : génère un visuel PNG 1080x1350 à partir d'une fiche JSON : `meteo`, `article` (carte blanche avec photo, style principal), `fiche` (carte de carrousel avec gros chiffre, pour la rubrique pratique), `sombre` (infos urgentes). Voir l'en-tête du fichier.
 - `chercher_photo.py` et `telecharger_photo.py` : recherche de photos sur Wikimedia Commons et Unsplash, avec auteur et licence.
 - `photos/stade-tribunes.jpg` (football), `photos/patinoire.jpg` (hockey, vidéo de la rédaction) et `photos/basket.jpg` (Unsplash) : fonds dégradés des visuels sport, choisis avec le champ `sport` de la fiche.
 - `photos/` : photos déjà validées, réutilisables sans crédit sur le visuel (laisser `credit` vide) :
-  - `colis-alimentaire-illustration.jpg` : illustration originale générée par `outils/colis.py`, libre de droits (pauvreté, aide alimentaire)
   - `stade-nuit.jpg` : Alex Simpson / Unsplash
   - `lampe-merveilleuse.jpg` (et `lampe-merveilleuse-story.jpg`, cadrée pour les stories) : Katerina Niuman / Unsplash, pour les contes orientaux
   - `stade-raymond-kopa.jpg` : M. Mouchoir / Wikimedia Commons, domaine public
   - `patinage.jpg` : Kelli McClintock / Unsplash
-  - `cinema-fantastique.jpg` : illustration originale générée par `outils/cinema.py` (salle de cinéma, film fantastique), libre de droits
-  - `autoroute-nuit-chantier-illustration.jpg` : illustration originale générée par `outils/autoroute_nuit.py` (autoroute la nuit, balisage de chantier), libre de droits
-  - `numerique-recup-illustration.jpg` : illustration originale générée par `outils/numerique_recup.py` (vieux ordinateurs, écran, téléphones), libre de droits, pour les collectes et le réemploi du numérique
-  - `concert-scene-illustration.jpg` : illustration originale générée par `outils/concert_scene.py` (scène de concert vide, projecteurs, micro), libre de droits, pour les concerts reportés ou sans photo
-  - `retrogaming-manettes-illustration.jpg` : illustration originale générée par `outils/manettes.py` (deux manettes rétro, confettis pixel), libre de droits, pour le rétrogaming et le jeu vidéo
-  - `stationnement-zone-verte-illustration.jpg` : illustration originale (rue en tuffeau, voitures garées, panneau P et horodateur vert), libre de droits, pour le stationnement
-  - `tennis-court-dur-illustration.jpg` : illustration originale (court de tennis bleu en salle, balle, projecteurs), libre de droits, pour le tennis en salle
-  - `ballon-basket.jpg` : illustration originale générée par `outils/ballon.py` (aucun droit tiers), pour le basket quand aucune photo libre n'est disponible
 
-  - `echange-logements-illustration.jpg` : illustration originale générée par `outils/illus_2026_11_30.py` (immeubles, clé, flèches d'échange), libre de droits, pour le logement social et les échanges de logements
-  - `bande-dessinee-planches-illustration.jpg` : illustration originale générée par `outils/illus_2026_11_30.py` (planche de BD, bulles vides, livres, crayon), libre de droits, pour la bande dessinée
-  - `course-peres-noel-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_02.py` (rue la nuit, coureurs en Père Noël, arche d'arrivée), libre de droits, pour les courses déguisées de Noël
-  - `casse-noisette-scene-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_06.py` (scène, rideaux rouges, figurine de casse-noisette en bois), libre de droits, pour les ballets et spectacles de Noël
-  - `chalets-noel-nuit-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_06.py` (chalets de Noël la nuit, sapin, guirlandes), libre de droits, pour les marchés et villages de Noël
   - `marche-noel-bougies-stand.jpg` : stand de bougies d'un marché de Noël, U.S. Air Force / Wikimedia Commons, domaine public
-  - `friperie-portant-vetements-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_07.py` (portant de friperie, vêtements colorés, bobine de fil), libre de droits, pour la mode durable et la seconde main
-  - `theatre-seul-en-scene-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_07.py` (scène nue, projecteur, chaise, livre ouvert), libre de droits, pour le théâtre et les seuls-en-scène
-  - `village-bougies-nuit-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_08.py` (ruelle de village la nuit, église, bougies au sol), libre de droits, pour les illuminations à la bougie et les fêtes de village
-  - `scene-conte-orient-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_21.py` (scène de théâtre, rideaux rouges, décor de désert la nuit), libre de droits, pour les contes et spectacles musicaux
-  - `chateau-marche-noel-illustration.jpg` : illustration originale générée par `outils/illus_2026_12_08.py` (remparts de château fort la nuit, guirlandes, étals de créateurs), libre de droits, pour les marchés de Noël dans un monument
 
 ## Stories avec lien vers un article : publication manuelle + alerte mail (règle de Valentin, 30 novembre 2026)
 
