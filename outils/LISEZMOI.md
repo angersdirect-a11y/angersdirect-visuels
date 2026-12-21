@@ -38,6 +38,8 @@ Toute story Instagram ou Facebook qui accompagne un article d'angersdirect.fr se
 - l'alerte mail est envoyée à redaction@angersdirect.fr par la tâche « Stories à lien : alerte mail » (toutes les heures, de 6h50 à 22h50), avec le visuel de la story, l'heure et le lien à copier. Elle repasse aussi en manuel toute story liée à un article restée en publication automatique.
 Les stories sans article (météo, alertes, scores, carrousel du week-end sans article) restent en publication automatique.
 
+**Textes dans chaque mail (règle de Valentin, 21 décembre 2026)** : le mail d'une story contient aussi les textes à copier (Facebook, Instagram, X, et LinkedIn quand le sujet s'y prête) et le visuel du post. Les écrire dans `reseaux/mails/AAAA-MM-JJ/<slug>.md` du dépôt angersdirect-auto, pousser, puis lancer `story-mail.yml` avec les champs `textes` (ce chemin) et `post` (lien raw du visuel du post). Commencer le fichier par « À SAVOIR : » en disant quels réseaux sont déjà programmés ou publiés, pour éviter un doublon.
+
 **Filet de sécurité (règle de Valentin, 10 décembre 2026)** : une story en publication manuelle que Valentin n'a pas publiée dans l'heure qui suit son heure prévue est publiée automatiquement (tâche planifiée « Stories en publication manuelle oubliées », toutes les heures à H:43). Une story pour un événement du jour même (« c'est aujourd'hui ») n'a pas besoin du sticker « Lien » : elle part directement en publication automatique, sans « Lien : » dans son mediaAltText.
 
 ## Une des matchs importants : modèle « UNE CHOC » (règle de Valentin, 27 novembre 2026)
