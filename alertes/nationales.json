@@ -11346,9 +11346,11 @@
   "portee": "international",
   "detectee_le": "2026-12-21T07:18:00+01:00",
   "statut": "ignoree",
-  "raison": "trop mineur : hausse progressive du bilan, titre seul",
+  "raison": "hors fenêtre de 3 heures : catastrophe du vendredi 18/12 à San Vicente (Manabí), bilan de 19 morts annoncé dimanche 20/12 au soir ; 9h18 : 19 morts et un disparu selon les autorités, autres totaux contradictoires, pas de nouvelle proposition",
   "sources": [
-   "https://www.yahoo.com/news/world/articles/death-toll-rises-19-ecuador-052053445.html"
+   "https://www.yahoo.com/news/world/articles/death-toll-rises-19-ecuador-052053445.html",
+   "https://abcnews.com/Business/wireStory/death-toll-coastal-town-ecuador-battered-el-nio-139078520",
+   "https://www.ouest-france.fr/monde/equateur/el-nino-en-equateur-le-bilan-des-inondations-monte-a-19-morts-d63937ec-fce0-11f1-a606-fb5dc38b9a4b"
   ],
   "plannerUrls": []
  },
@@ -11434,6 +11436,18 @@
   "raison": "trop mineur : procédure en cours, une seule source",
   "sources": [
    "https://en.mercopress.com/2026/12/21/un-security-council-fails-again-to-pick-interim-leader-tries-again-monday"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-0918-1",
+  "titre": "Île-de-France : grève sur la ligne L et le RER A lundi",
+  "portee": "france",
+  "detectee_le": "2026-12-21T09:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : perturbation limitée à l'Île-de-France, pas de paralysie nationale",
+  "sources": [
+   "https://www.itransports.fr/greve-ligne-l-rer-a-21-decembre-2026"
   ],
   "plannerUrls": []
  }
