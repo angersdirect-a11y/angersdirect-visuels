@@ -1,0 +1,25 @@
+{
+ "photo": "outils/sel/lion-d-angers-chateau-isle-briand-travaux.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Le château de l'Isle-Briand va rouvrir en 2027",
+ "points": [
+  {
+   "chiffre": "300 000",
+   "texte": "euros de travaux engagés par le Département, au Lion-d'Angers."
+  },
+  {
+   "chiffre": "JUIN",
+   "texte": "2027 : la fin du chantier (accès, sols, sanitaires, électricité)."
+  },
+  {
+   "chiffre": "XVIIIe",
+   "texte": "siècle : l'époque du château, dans un parc de 185 hectares."
+  }
+ ],
+ "encart": {
+  "label": "PREMIÈRE EXPOSITION",
+  "texte": "À la fin du printemps 2027"
+ },
+ "logo": "bas"
+}
