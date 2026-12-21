@@ -1,0 +1,25 @@
+{
+ "photo": "outils/sel/villages-d-avenir-maine-et-loire-candidatures.jpg",
+ "credit": "",
+ "rubrique": "ACTU",
+ "titre": "L'État cherche de nouveaux Villages d'avenir",
+ "points": [
+  {
+   "chiffre": "3 500",
+   "texte": "habitants : une commune doit en compter moins pour candidater."
+  },
+  {
+   "chiffre": "18",
+   "texte": "communes de Maine-et-Loire déjà accompagnées."
+  },
+  {
+   "chiffre": "58",
+   "texte": "projets suivis dans le département."
+  }
+ ],
+ "encart": {
+  "label": "DATE LIMITE",
+  "texte": "Lundi 8 février 2027 à 23h59, en ligne."
+ },
+ "logo": "bas"
+}
