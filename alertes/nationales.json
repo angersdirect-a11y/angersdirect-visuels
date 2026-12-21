@@ -11313,5 +11313,79 @@
    "https://www.usnews.com/news/world/articles/2026-12-20/pakistan-says-four-nationals-killed-in-iran"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-0718-1",
+  "titre": "États-Unis : mort du chanteur Frankie Valli (The Four Seasons) à 92 ans",
+  "portee": "international",
+  "detectee_le": "2026-12-21T07:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : décès confirmé par la famille, mais personnalité pas de tout premier plan pour le public français (même choix que pour Mike Love et Don McLean)",
+  "sources": [
+   "https://www.nbcnews.com/news/obituaries/frankie-valli-lead-singer-four-seasons-dies-rcna590577",
+   "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/frankie-valli-lead-singer-four-035514829.html"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-0718-2",
+  "titre": "Ormuz : deux pétroliers en feu après des mines selon l'Iran, un vraquier touché par un projectile",
+  "portee": "international",
+  "detectee_le": "2026-12-21T07:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : suite d'une guerre en cours, revendication iranienne non confirmée, aucune victime signalée",
+  "sources": [
+   "https://fr.madar.mr/actualites/international/hormuz-bulk-carrier-hit-unknown-projectile-fire-ukmto-20261221",
+   "https://libnanews.com/ormuz-douze-navires-touches/"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-0718-3",
+  "titre": "Équateur : le bilan des inondations liées à El Niño porté à 19 morts",
+  "portee": "international",
+  "detectee_le": "2026-12-21T07:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : hausse progressive du bilan, titre seul",
+  "sources": [
+   "https://www.yahoo.com/news/world/articles/death-toll-rises-19-ecuador-052053445.html"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-0718-4",
+  "titre": "Emmanuel Macron attendu au Liban lundi",
+  "portee": "international",
+  "detectee_le": "2026-12-21T07:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : visite diplomatique prévue, titre seul",
+  "sources": [
+   "https://www.trtfrancais.com/audio/bc0f92958697"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-0718-5",
+  "titre": "Météo : vigilance jaune dans quelques départements lundi",
+  "portee": "france",
+  "detectee_le": "2026-12-21T07:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : vigilance jaune seulement",
+  "sources": [
+   "https://www.cnews.fr/france/2026-12-21/neige-verglas-voici-les-5-departements-places-en-vigilance-jaune-ce-lundi-1975815"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-0718-6",
+  "titre": "Gaza",
+  "portee": "international",
+  "detectee_le": "2026-12-21T07:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "conflit israélo-palestinien",
+  "sources": [
+   "https://www.trtfrancais.com/audio/bc0f92958697"
+  ],
+  "plannerUrls": []
  }
 ]
