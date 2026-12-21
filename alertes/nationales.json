@@ -11486,5 +11486,17 @@
    "https://www.interfax.ru/world/1137849"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1118-1",
+  "titre": "Inde : accident de bus à Delhi (Sangam Vihar), six morts et plus de 30 blessés",
+  "portee": "international",
+  "detectee_le": "2026-12-21T11:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour une alerte grand public ; une seule source, titre seul, heure non vérifiée",
+  "sources": [
+   "https://www.ptcnews.tv/nation/delhi-dtc-bus-route-440-crash-jamia-hamdard-4433040"
+  ],
+  "plannerUrls": []
  }
 ]
