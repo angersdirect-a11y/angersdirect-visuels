@@ -326,5 +326,20 @@
  "2026-12-19/veille-matin": {
   "fichiers": "outils/photos/angers-rive-droite-maine.jpg (Wikimedia, CC0, Fab5669) ; outils/sel/concert-mains-levees-violet.jpg (Pexels) ; outils/sel/enfants-atelier-bricolage-noel.jpg (Pexels)",
   "usage": "2026-12-19/angers-162845-habitants-insee, festival-trelaze-2027-collectif-ensemble, vacances-noel-angers-ateliers-enfants (posts et stories)"
+ },
+ "huitres-bol-citron": {
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/shallow-focus-photography-of-oysters-on-bowl-j3YNmqukHgc",
+  "author": "Sargent Seal",
+  "licence": "Unsplash License",
+  "usage": "2026-12-21/ecouflant-collecte-coquilles-huitres-sapins"
+ },
+ "scene-conte-orient-illustration": {
+  "source": "illustration originale outils/illus_2026_12_21.py",
+  "usage": "2026-12-21/aladin-spectacle-musical-folies-angevines-22-29-decembre"
+ },
+ "2026-12-21/veille-matin": {
+  "fichiers": "outils/photos/classe-maternelle-jaune-pixabay.jpg (Pixabay, Katrina_S)",
+  "usage": "2026-12-21/periscolaire-angers-horaires-normaux-janvier-2027"
  }
 }

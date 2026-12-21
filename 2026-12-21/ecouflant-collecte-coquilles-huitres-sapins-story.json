@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/huitres-bol-citron.jpg",
+ "credit": "",
+ "rubrique": "ENVIRONNEMENT",
+ "titre": "Écouflant collecte coquilles et sapins",
+ "points": [
+  {
+   "chiffre": "24 déc.",
+   "texte": "début de la collecte des coquilles d'huîtres, jusqu'au 4 janvier."
+  },
+  {
+   "chiffre": "28 déc.",
+   "texte": "début du dépôt des sapins naturels, jusqu'au 15 janvier."
+  },
+  {
+   "chiffre": "16 janv.",
+   "texte": "broyage : 8h30-10h au Bourg, 10h30-12h à Éventard."
+  }
+ ],
+ "encart": {
+  "label": "OÙ DÉPOSER",
+  "texte": "Parking de la Veillère (Bourg) et place d'Éventard. Coquilles vides, sans autre déchet."
+ }
+}
