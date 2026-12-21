@@ -11692,5 +11692,42 @@
    "https://www.sunugal24.net/onu-catherine-pollard-interim-secretaire-generale-guterres/"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1818-1",
+  "titre": "RDC : au moins 20 morts, dont huit enfants, dans des glissements de terrain à Kinshasa",
+  "portee": "international",
+  "detectee_le": "2026-12-21T18:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : faible impact pour le public français (même choix que pour l'Équateur). Bilan de 20 morts donné par l'adjoint au maire de Mont-Ngafula (dépêche AP) ; 18 morts selon la commune plus tôt. À revoir si le bilan officiel augmente fortement",
+  "sources": [
+   "https://everythinggp.com/2026/12/21/about-20-people-die-in-landslides-caused-by-torrential-rain-in-congos-capital/",
+   "https://actualite.cd/2026/12/21/drame-de-matadi-kibala-18-morts-et-15-maisons-emportees-par-des-glissements-de-terrain"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1818-2",
+  "titre": "Lille : deux morts dans une fusillade à Lille-Sud samedi soir, réactions lundi",
+  "portee": "france",
+  "detectee_le": "2026-12-21T18:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "hors fenêtre de 3 heures (samedi 19/12) ; réactions seulement, événement déjà écarté",
+  "sources": [
+   "https://www.titrespresse.com/33676812603/lille-arnaud-deslandes"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1818-3",
+  "titre": "Pont de Crimée : circulation ferroviaire rétablie",
+  "portee": "international",
+  "detectee_le": "2026-12-21T18:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : suite d'un événement déjà écarté ; titre seul",
+  "sources": [
+   "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/crimee/la-circulation-ferroviaire-sur-le-pont-de-crimee-a-ete-retablie-au-lendemain-d-une-attaque-ukrainienne_8338395.html"
+  ],
+  "plannerUrls": []
  }
 ]
