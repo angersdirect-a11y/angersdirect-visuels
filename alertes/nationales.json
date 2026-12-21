@@ -11607,5 +11607,42 @@
    "https://www.10things.news/p/10-things-global-news-21st-december"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1618-1",
+  "titre": "ONU : réunion du Conseil de sécurité lundi pour désigner un secrétaire général par intérim",
+  "portee": "international",
+  "detectee_le": "2026-12-21T16:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : aucune décision trouvée à 16h30, procédure en cours",
+  "sources": [
+   "https://particle.news/story/un-security-council-moves-to-recommend-interim-secretary-general",
+   "https://www.radio.gov.pk/21-12-2026/unsc-meets-today-for-appointment-of-interim-secretary-general"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1618-2",
+  "titre": "Irak : attaque de drone contre un pétrolier près de Khor Al Zubair, 21 marins indiens indemnes",
+  "portee": "international",
+  "detectee_le": "2026-12-21T16:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : aucune victime, attaque du 20/12, une seule source",
+  "sources": [
+   "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-21-2026"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1618-3",
+  "titre": "Puy-de-Dôme : sortie de route à Pontaumur, un mort et un blessé grave",
+  "portee": "france",
+  "detectee_le": "2026-12-21T16:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur (fait divers régional)",
+  "sources": [
+   "https://www.ici.fr/auvergne-rhone-alpes/puy-de-dome-63/pontaumur/sortie-de-route-a-pontaumur-le-conducteur-de-la-voiture-tue-dans-le-choc-9917528"
+  ],
+  "plannerUrls": []
  }
 ]
