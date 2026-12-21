@@ -11523,5 +11523,17 @@
    "https://www.euronews.com/2026/12/21/serbias-former-pm-milos-vucevic-arrested-for-alleged-corruption-officials-say"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1318-1",
+  "titre": "Liban : l'ancien chef de l'armée arrêté dans l'enquête sur l'explosion du port de Beyrouth",
+  "portee": "international",
+  "detectee_le": "2026-12-21T13:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour une alerte grand public en France ; une seule source, titre seul",
+  "sources": [
+   "https://lalibre.be/dernieres-depeches/2026/12/21/explosions-a-beyrouth-lex-chef-de-larmee-libanaise-arrete-BB7GWZU6Q5GRLMLFUS6HDNTYYM"
+  ],
+  "plannerUrls": []
  }
 ]
