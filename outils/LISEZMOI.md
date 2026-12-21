@@ -1,11 +1,19 @@
 # Outils de production des visuels
 
+## Plus jamais de dessin ni d'illustration vectorielle (règle de Valentin, 8 décembre 2026, rappelée le 21 décembre)
+
+**Cette règle prime sur tout le reste de cette notice.** Aucun visuel (post, story, tous réseaux) n'utilise un dessin, une illustration vectorielle ou une image générée par un script. Une vraie photo est obligatoire : photo de la rédaction, ou photo libre du lieu, d'un objet ou de l'ambiance du sujet (Unsplash, Pexels, Pixabay, domaine public).
+- Les fichiers `photos/*-illustration.jpg` et les autres « illustrations originales » listées plus bas sont **interdits** pour toute nouvelle publication, et on n'en crée plus de nouveaux.
+- Exemple : Aladin, une vraie photo de lampe merveilleuse (`photos/lampe-merveilleuse.jpg`), pas un palais dessiné.
+- Sans photo adaptée : ne pas publier le visuel et demander une photo à la rédaction.
+
 - `visuel.py` : génère un visuel PNG 1080x1350 à partir d'une fiche JSON : `meteo`, `article` (carte blanche avec photo, style principal), `fiche` (carte de carrousel avec gros chiffre, pour la rubrique pratique), `sombre` (infos urgentes). Voir l'en-tête du fichier.
 - `chercher_photo.py` et `telecharger_photo.py` : recherche de photos sur Wikimedia Commons et Unsplash, avec auteur et licence.
 - `photos/stade-tribunes.jpg` (football), `photos/patinoire.jpg` (hockey, vidéo de la rédaction) et `photos/basket.jpg` (Unsplash) : fonds dégradés des visuels sport, choisis avec le champ `sport` de la fiche.
 - `photos/` : photos déjà validées, réutilisables sans crédit sur le visuel (laisser `credit` vide) :
   - `colis-alimentaire-illustration.jpg` : illustration originale générée par `outils/colis.py`, libre de droits (pauvreté, aide alimentaire)
   - `stade-nuit.jpg` : Alex Simpson / Unsplash
+  - `lampe-merveilleuse.jpg` (et `lampe-merveilleuse-story.jpg`, cadrée pour les stories) : Katerina Niuman / Unsplash, pour les contes orientaux
   - `stade-raymond-kopa.jpg` : M. Mouchoir / Wikimedia Commons, domaine public
   - `patinage.jpg` : Kelli McClintock / Unsplash
   - `cinema-fantastique.jpg` : illustration originale générée par `outils/cinema.py` (salle de cinéma, film fantastique), libre de droits

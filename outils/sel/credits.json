@@ -341,5 +341,11 @@
  "2026-12-21/veille-matin": {
   "fichiers": "outils/photos/classe-maternelle-jaune-pixabay.jpg (Pixabay, Katrina_S)",
   "usage": "2026-12-21/periscolaire-angers-horaires-normaux-janvier-2027"
+ },
+ "lampe-merveilleuse": {
+  "source": "unsplash",
+  "author": "Katerina Niuman",
+  "license": "Unsplash License",
+  "page": "https://unsplash.com/photos/p06UHBH9_fs"
  }
 }
