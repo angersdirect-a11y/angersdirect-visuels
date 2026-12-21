@@ -11387,5 +11387,54 @@
    "https://www.trtfrancais.com/audio/bc0f92958697"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-0818-1",
+  "titre": "Arabie saoudite : attaques houthies contre les ports de Djeddah et Jazan et un oléoduc",
+  "portee": "international",
+  "detectee_le": "2026-12-21T08:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : suite d'une guerre en cours, aucune victime signalée, une partie seulement revendiquée par les Houthis",
+  "sources": [
+   "https://brecorder.com/news/40454584/saudi-led-coalition-says-houthis-attack-pier-at-jazan-city-industrial-port",
+   "https://www.connaissancedesenergies.org/afp/arabie-saoudite-attaque-houthie-sur-un-site-gazier-a-jeddah-coalition-261220"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-0818-2",
+  "titre": "Russie : première attaque balistique ukrainienne contre Moscou, selon l'armée russe",
+  "portee": "international",
+  "detectee_le": "2026-12-21T08:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "une seule source : affirmation russe, récit contesté, missile annoncé intercepté",
+  "sources": [
+   "https://unn.ua/en/news/russia-said-that-ukraine-struck-moscow-with-ballistic-missiles-for-the-first-time-but-this-account-contains-inconsistencies"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-0818-3",
+  "titre": "Pont de Crimée : trafic toujours suspendu lundi matin après l'attaque de dimanche",
+  "portee": "international",
+  "detectee_le": "2026-12-21T08:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : suite d'un événement déjà écarté, dégâts non vérifiés, aucun bilan humain",
+  "sources": [
+   "https://www.boursorama.com/actualite-economique/actualites/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-avant-la-treve-de-noel-92aa654753c8900b17ef7f513fd3c585"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-0818-4",
+  "titre": "ONU : pas d'accord sur un intérimaire pour succéder à António Guterres, nouvelle réunion lundi",
+  "portee": "international",
+  "detectee_le": "2026-12-21T08:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : procédure en cours, une seule source",
+  "sources": [
+   "https://en.mercopress.com/2026/12/21/un-security-council-fails-again-to-pick-interim-leader-tries-again-monday"
+  ],
+  "plannerUrls": []
  }
 ]
