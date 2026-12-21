@@ -4,6 +4,8 @@
 
 **Cette règle prime sur tout le reste de cette notice.** Aucun visuel (post, story, tous réseaux) n'utilise un dessin, une illustration vectorielle ou une image générée par un script. Une vraie photo est obligatoire : photo de la rédaction, ou photo libre du lieu, d'un objet ou de l'ambiance du sujet (Unsplash, Pexels, Pixabay, domaine public).
 - Les fichiers `photos/*-illustration.jpg` et les autres « illustrations originales » listées plus bas sont **interdits** pour toute nouvelle publication, et on n'en crée plus de nouveaux.
+- **Ordre de choix (consigne de Valentin, 21 décembre 2026)** : 1. la photo que Valentin a déposée ou envoyée ; 2. le visuel transmis pour le sujet (organisateur, association, communiqué), dont l'usage est autorisé ; 3. une très belle photo libre. L'identité d'Angers Direct, c'est toujours de beaux visuels.
+- Beau veut dire : photo nette, lumineuse, bien cadrée, en haute définition, en rapport évident avec le sujet. Regarder le rendu final avant de programmer ; s'il n'est pas beau, changer de photo.
 - Exemple : Aladin, une vraie photo de lampe merveilleuse (`photos/lampe-merveilleuse.jpg`), pas un palais dessiné.
 - Sans photo adaptée : ne pas publier le visuel et demander une photo à la rédaction.
 
