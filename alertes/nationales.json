@@ -11789,5 +11789,53 @@
    "https://www.france24.com/fr/moyen-orient/20261221-moyen-orient-en-direct-emmanuel-macron-attendu-liban-noel-finul-ormuz-iran"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-2118-1",
+  "titre": "Soldes d'hiver prolongés d'une semaine, annonce le Premier ministre",
+  "portee": "france",
+  "detectee_le": "2026-12-21T21:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour une alerte : mesure commerciale, arrêté pas encore signé. Peut intéresser la rubrique Économie",
+  "sources": [
+   "https://www.europe1.fr/economie/soldes-dhiver-2027-le-premier-ministre-sebastien-lecornu-annonce-une-prolongation-dune-semaine-1262546"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-2118-2",
+  "titre": "Projet d'attentat déjoué : LFI accuse le ministre de l'Intérieur de minimiser",
+  "portee": "france",
+  "detectee_le": "2026-12-21T21:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "campagne politique ; suite d'un événement déjà écarté",
+  "sources": [
+   "https://www.boursorama.com/actualite-economique/actualites/projet-d-attentat-nunez-accuse-par-lfi-de-minimiser-des-personnalites-rn-ont-aussi-ete-menacees-2c15cbc6885768c0a7f3488918bc2315"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-2118-3",
+  "titre": "Morbihan : l'enfant placé de la communauté des gens du voyage doit être confié à des proches",
+  "portee": "france",
+  "detectee_le": "2026-12-21T21:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur ; concerne un mineur ; titre seul",
+  "sources": [
+   "https://www.boursorama.com/actualite-economique/actualites/l-enfant-place-de-la-communaute-des-gens-du-voyage-doit-etre-confie-a-des-membres-de-sa-famille-c9ba5cba35c430ce9fa4f731cb583253"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-2118-4",
+  "titre": "Sondage sur la présidentielle",
+  "portee": "france",
+  "detectee_le": "2026-12-21T21:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "campagne politique",
+  "sources": [
+   "https://www.boursorama.com/actualite-economique/actualites/lisnard-talonne-toujours-melenchon-pour-une-qualification-au-second-tour-selon-un-sondage-e7a68f440eb0ae04dc95d1eb0f1e94fa"
+  ],
+  "plannerUrls": []
  }
 ]
