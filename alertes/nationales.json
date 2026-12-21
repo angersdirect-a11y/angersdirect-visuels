@@ -11535,5 +11535,41 @@
    "https://lalibre.be/dernieres-depeches/2026/12/21/explosions-a-beyrouth-lex-chef-de-larmee-libanaise-arrete-BB7GWZU6Q5GRLMLFUS6HDNTYYM"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1418-1",
+  "titre": "Pologne : quatre Polonais arrêtés pour des sabotages présumés au profit de la Russie",
+  "portee": "international",
+  "detectee_le": "2026-12-21T14:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur pour une alerte grand public en France ; arrestations du 19/11, annoncées le 21/12 ; une seule source lue",
+  "sources": [
+   "https://www.euronews.com/2026/12/21/four-polish-nationals-arrested-for-alleged-sabotage-on-behalf-of-russia-officials-say"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1418-2",
+  "titre": "Mort du chanteur égyptien Mohamed Mounir à 72 ans",
+  "portee": "international",
+  "detectee_le": "2026-12-21T14:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : personnalité pas de tout premier plan pour le public français ; titres seuls",
+  "sources": [
+   "https://tekiano.com/2026/12/21/mohamed-mounir-the-king-de-la-chanson-egyptienne-est-mort-a-72-ans"
+  ],
+  "plannerUrls": []
+ },
+ {
+  "id": "2026-12-21-1418-3",
+  "titre": "Emmanuel Macron arrivé au Liban auprès des troupes françaises",
+  "portee": "france",
+  "detectee_le": "2026-12-21T14:18:00+01:00",
+  "statut": "ignoree",
+  "raison": "trop mineur : visite prévue, déjà écartée le matin ; titre seul",
+  "sources": [
+   "https://atlasinfo.fr/le-president-francais-emmanuel-macron-est-arrive-au-liban-pour-son-dernier-noel-avec-les-troupes"
+  ],
+  "plannerUrls": []
  }
 ]
