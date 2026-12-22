@@ -11911,5 +11911,42 @@
       "https://heyday.news/fr/articles/kroonstad-n1-bus-crash-death-toll-five-46eece78"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-0818-1",
+    "titre": "Neige et verglas : 12 départements en vigilance jaune mardi 22 décembre",
+    "portee": "france",
+    "detectee_le": "2026-12-22T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : vigilance jaune seulement, pas de vigilance rouge nationale",
+    "sources": [
+      "https://www.cnews.fr/france/2026-12-22/neige-verglas-voici-les-12-departements-places-en-vigilance-jaune-ce-mardi",
+      "https://lautomobiliste.fr/22/12/2026/neige-verglas-vigilance-jaune-12-departements-22-decembre/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-0818-2",
+    "titre": "Ukraine : Zaporijjia sous les frappes russes, le pont de Crimée de nouveau visé",
+    "portee": "international",
+    "detectee_le": "2026-12-22T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite d'une guerre en cours, titre seul, pas de bascule militaire confirmée",
+    "sources": [
+      "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-liran-revendique-une-attaque-au-koweit-quatre-morts-dans-une-frappe-en-irak-les-dernieres-infos-e82b58fe-fdb7-11f1-83ca-55352d6cd7ec"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-0818-3",
+    "titre": "Liban : Emmanuel Macron attendu à Beyrouth pour préparer l'après-Finul",
+    "portee": "international",
+    "detectee_le": "2026-12-22T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déplacement diplomatique, aucune décision",
+    "sources": [
+      "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-liran-revendique-une-attaque-au-koweit-quatre-morts-dans-une-frappe-en-irak-les-dernieres-infos-e82b58fe-fdb7-11f1-83ca-55352d6cd7ec"
+    ],
+    "plannerUrls": []
   }
 ]
