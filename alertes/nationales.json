@@ -12082,5 +12082,53 @@
       "https://www.usnews.com/news/world/articles/2026-12-22/irans-security-chief-promises-revenge-for-hasty-assassinations"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-1318-1",
+    "titre": "Serbie : bilan des explosions de Prva Iskra porté à 20 morts selon le ministre de l'Intérieur",
+    "portee": "international",
+    "detectee_le": "2026-12-22T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "même événement déjà proposé le 12/12 ; hausse progressive du bilan, pas de fait nouveau majeur ; titre seul",
+    "sources": [
+      "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-1318-2",
+    "titre": "Azerbaïdjan : un journaliste détenu meurt en détention, enquête ouverte",
+    "portee": "international",
+    "detectee_le": "2026-12-22T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour une alerte grand public en France ; une seule source",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-1318-3",
+    "titre": "Irak : l'Iran accuse les États-Unis après une frappe qui a tué trois Iraniens et un Irakien",
+    "portee": "international",
+    "detectee_le": "2026-12-22T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite d'un événement déjà écarté à 7h18 ; suite d'une guerre en cours, pas de bascule militaire confirmée",
+    "sources": [
+      "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-1318-4",
+    "titre": "Vatican : des victimes demandent au pape de renoncer à créer cardinal l'archevêque de Paris",
+    "portee": "france",
+    "detectee_le": "2026-12-22T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : appel d'une association, aucune décision",
+    "sources": [
+      "https://www.euronews.com/2026/12/22/victims-group-urges-pope-leo-xiv-to-drop-appointment-of-paris-archbishop-as-cardinal"
+    ],
+    "plannerUrls": []
   }
 ]
