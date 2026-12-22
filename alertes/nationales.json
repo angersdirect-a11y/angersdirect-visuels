@@ -12142,5 +12142,29 @@
       "https://en.apa.az/asia/technology-company-head-and-driver-killed-in-explosion-in-iran-543315"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-melenchon-proposition-pass",
+    "titre": "Jean-Luc Mélenchon veut renforcer et étendre un pass (proposition pour la présidentielle)",
+    "portee": "france",
+    "detectee_le": "2026-12-22T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "campagne politique",
+    "sources": [
+      "https://www.titrespresse.com/33792592603/jean-luc-melenchon"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-rubio-candidature-2028",
+    "titre": "États-Unis : Marco Rubio évoque une candidature républicaine en 2028",
+    "portee": "international",
+    "detectee_le": "2026-12-22T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration politique étrangère, aucune décision",
+    "sources": [
+      "https://www.titrespresse.com/33735122603/paris-ile-actualites"
+    ],
+    "plannerUrls": []
   }
 ]
