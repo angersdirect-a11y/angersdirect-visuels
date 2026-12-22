@@ -12226,5 +12226,29 @@
       "https://www.democracynow.org/2026/12/22/headlines"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "turquie-konya-effondrement-immeuble-2026-12-22",
+    "titre": "Turquie : effondrement partiel d'un immeuble à Konya, deux morts",
+    "portee": "international",
+    "detectee_le": "2026-12-22T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (titre Euronews seul)",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/22/linfo-du-jour-22-decembre-2026-soir"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "usa-boebert-demission-2026-12-22",
+    "titre": "États-Unis : la représentante Lauren Boebert démissionne",
+    "portee": "international",
+    "detectee_le": "2026-12-22T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : politique étrangère ; une seule source (titre seul)",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-22nd-170026865.html"
+    ],
+    "plannerUrls": []
   }
 ]
