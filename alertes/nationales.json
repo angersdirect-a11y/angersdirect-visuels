@@ -12166,5 +12166,41 @@
       "https://www.titrespresse.com/33735122603/paris-ile-actualites"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-ormuz-quatre-petroliers-explosions-gardiens",
+    "titre": "Ormuz : les Gardiens de la révolution disent que quatre pétroliers ont explosé ou pris feu (mines, transbordements)",
+    "portee": "international",
+    "detectee_le": "2026-12-22T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source (déclarations iraniennes, aucune confirmation indépendante) ; aucun bilan humain ; suite d'une guerre en cours déjà écartée",
+    "sources": [
+      "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-reports-explosions-on-4-oil-tankers-near-strait-of-hormuz/4167537"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-bordeaux-femme-percutee-bus",
+    "titre": "Bordeaux : une femme de 25 ans mortellement percutée par un bus",
+    "portee": "france",
+    "detectee_le": "2026-12-22T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers local",
+    "sources": [
+      "https://www.franceinfo.fr/faits-divers/une-femme-de-25-ans-mortellement-percutee-par-un-bus-a-bordeaux-une-enquete-ouverte_8339852.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-haiti-fuite-bateau-gangs",
+    "titre": "Haïti : des habitants fuient en bateau les combats avec les gangs près de Port-au-Prince",
+    "portee": "international",
+    "detectee_le": "2026-12-22T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour une alerte grand public ; aucun bilan officiel ; une seule source lue",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/22/haitians-flee-by-boat-as-fighting-with-gangs-grips-port-au-prince-area"
+    ],
+    "plannerUrls": []
   }
 ]
