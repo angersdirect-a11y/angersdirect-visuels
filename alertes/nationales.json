@@ -11948,5 +11948,54 @@
       "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-liran-revendique-une-attaque-au-koweit-quatre-morts-dans-une-frappe-en-irak-les-dernieres-infos-e82b58fe-fdb7-11f1-83ca-55352d6cd7ec"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-0918-1",
+    "titre": "Arabie saoudite : missile houthi intercepté, vols suspendus à Riyad, Dammam et Djeddah",
+    "portee": "international",
+    "detectee_le": "2026-12-22T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source, épisode du conflit Golfe déjà suivi, trop mineur",
+    "sources": [
+      "https://stocknow.ai/en/breaking-news/yonx2sabzeg3xdz9nqfrotvw/newsquawk-daily-european-opening-news-22nd-december-2026"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-0918-2",
+    "titre": "Corée du Nord : Kim Jong-un annonce de nouvelles mesures pour renforcer la posture nucléaire",
+    "portee": "international",
+    "detectee_le": "2026-12-22T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration, aucune action concrète",
+    "sources": [
+      "https://stocknow.ai/en/breaking-news/yonx2sabzeg3xdz9nqfrotvw/newsquawk-daily-european-opening-news-22nd-december-2026"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-0918-3",
+    "titre": "Iran : un scientifique du programme d'armes chimiques assassiné à Téhéran (dimanche)",
+    "portee": "international",
+    "detectee_le": "2026-12-22T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source, hors fenêtre de 3 heures",
+    "sources": [
+      "https://stocknow.ai/en/breaking-news/yonx2sabzeg3xdz9nqfrotvw/newsquawk-daily-european-opening-news-22nd-december-2026"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-0918-4",
+    "titre": "Vigilance jaune orages et crues dans quelques départements mardi 22 décembre",
+    "portee": "france",
+    "detectee_le": "2026-12-22T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : vigilance jaune",
+    "sources": [
+      "https://www.franceinfo.fr/environnement/meteo/alertes-meteo-et-vigilances/vigilance-jaune-orages-developpement-orageux-possible-dans-4-departements-ce-22-decembre-2026_8339633.html",
+      "https://www.franceinfo.fr/environnement/meteo/alertes-meteo-et-vigilances/vigilance-jaune-crues-hausses-localisees-possibles-dans-4-departements-ce-22-decembre-2026_8339636.html"
+    ],
+    "plannerUrls": []
   }
 ]
