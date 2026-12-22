@@ -11861,5 +11861,55 @@
       "https://www.franceinfo.fr/monde/inde/plus-d-une-semaine-apres-l-explosion-d-une-mine-en-inde-ayant-fait-au-moins-42-morts-les-chances-de-retrouver-les-derniers-survivants-s-amenuisent_8338427.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-0718-1",
+    "titre": "Koweït : l'Iran dit avoir frappé un système Patriot américain sur la base d'Ali Al Salem",
+    "portee": "international",
+    "detectee_le": "2026-12-22T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, revendication iranienne seule, aucun bilan ni dégât confirmé par le Koweït ou Washington",
+    "sources": [
+      "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-say-they-struck-us-patriot-system-at-kuwait-airbase",
+      "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
+      "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-0718-2",
+    "titre": "Irak : quatre morts dans un véhicule à Dhi Qar, frappe américaine évoquée",
+    "portee": "international",
+    "detectee_le": "2026-12-22T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source ; frappe américaine non confirmée officiellement ; suite d'une guerre en cours",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-0718-3",
+    "titre": "Allemagne : trois blessés dans une attaque au couteau dans une école de Mühlhausen",
+    "portee": "international",
+    "detectee_le": "2026-12-22T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-0718-4",
+    "titre": "Afrique du Sud : accident de car sur la N1 à Kroonstad, cinq morts",
+    "portee": "international",
+    "detectee_le": "2026-12-22T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source",
+    "sources": [
+      "https://heyday.news/fr/articles/kroonstad-n1-bus-crash-death-toll-five-46eece78"
+    ],
+    "plannerUrls": []
   }
 ]
