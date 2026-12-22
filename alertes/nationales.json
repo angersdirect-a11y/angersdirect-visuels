@@ -12130,5 +12130,17 @@
       "https://www.euronews.com/2026/12/22/victims-group-urges-pope-leo-xiv-to-drop-appointment-of-paris-archbishop-as-cardinal"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-iran-explosion-dirigeant-entreprise-tech",
+    "titre": "Iran : un dirigeant d'entreprise technologique et son chauffeur tués dans une explosion",
+    "portee": "international",
+    "detectee_le": "2026-12-22T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (APA), titre seul",
+    "sources": [
+      "https://en.apa.az/asia/technology-company-head-and-driver-killed-in-explosion-in-iran-543315"
+    ],
+    "plannerUrls": []
   }
 ]
