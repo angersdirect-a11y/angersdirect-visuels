@@ -1,0 +1,22 @@
+{
+ "type": "meteo",
+ "jour": "Mercredi 23 décembre",
+ "creneaux": [
+  {
+   "label": "Matin",
+   "icone": "nuage",
+   "temp": 6
+  },
+  {
+   "label": "Après-midi",
+   "icone": "nuage",
+   "temp": 11
+  },
+  {
+   "label": "Soir",
+   "icone": "nuage",
+   "temp": 7
+  }
+ ],
+ "bas": "Min. 5° · Max. 11° · Vent 15 km/h · Pluie 30 %"
+}
