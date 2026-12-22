@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/bacs-tri-couleurs-mur-gris.jpg",
+ "credit": "",
+ "rubrique": "ENVIRONNEMENT",
+ "titre": "Déchèteries : du nouveau le 2 janvier",
+ "points": [
+  {
+   "chiffre": "16h30",
+   "texte": "fermeture du lundi au vendredi, ouverture à 9h, sans coupure le midi"
+  },
+  {
+   "chiffre": "17h30",
+   "texte": "fermeture le samedi, ouverture à 9h"
+  },
+  {
+   "chiffre": "Dim.",
+   "texte": "de 8h30 à 12h"
+  }
+ ],
+ "encart": {
+  "label": "PAS CONCERNÉES",
+  "texte": "Corné (Loire-Authion) et le Sauloup (Saint-Léger-de-Linières)."
+ }
+}

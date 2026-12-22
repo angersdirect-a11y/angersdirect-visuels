@@ -9,7 +9,7 @@
   "source": "pexels",
   "page": "https://www.pexels.com/photo/illuminated-stage-of-an-empty-theater-19658083/",
   "licence": "Licence Pexels (libre, sans crédit obligatoire)",
-  "usage": "2026-11-18/killer-joe-grand-theatre ; 2026-12-09/the-carmen-case-grand-theatre-angers-12-decembre ; 2026-12-18/la-nuit-de-noel-salons-curnonsky-angers-19-decembre"
+  "usage": "2026-11-18/killer-joe-grand-theatre ; 2026-12-09/the-carmen-case-grand-theatre-angers-12-decembre ; 2026-12-18/la-nuit-de-noel-salons-curnonsky-angers-19-decembre ; 2026-12-22/mariage-et-chatiment-centre-de-congres-angers-26-31-decembre"
  },
  "magasin-meubles-showroom": {
   "source": "pexels",
@@ -353,5 +353,12 @@
   "author": "Konstantin Evdokimov",
   "license": "Unsplash License",
   "page": "https://unsplash.com/s/photos/old-key"
+ },
+ "bacs-tri-couleurs-mur-gris": {
+  "source": "unsplash",
+  "author": "Pawel Czerwinski",
+  "license": "Unsplash License (libre, sans crédit obligatoire)",
+  "page": "https://unsplash.com/photos/four-assorted-color-trash-bins-beside-gray-wall-RkIsyD_AVvc",
+  "usage": "2026-12-22/decheteries-angers-loire-metropole-horaires-2-janvier-2027"
  }
 }

@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/theatre-scene-vide.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Mariage et Châtiment au Centre de congrès",
+ "points": [
+  {
+   "chiffre": "26 déc.",
+   "texte": "samedi, à 20h"
+  },
+  {
+   "chiffre": "31 déc.",
+   "texte": "jeudi, à 18h et à 21h"
+  },
+  {
+   "chiffre": "1h20",
+   "texte": "une comédie de David Pharao, cinq comédiens"
+  },
+  {
+   "chiffre": "25,20 €",
+   "texte": "le prix des premières places"
+  }
+ ],
+ "encart": {
+  "label": "BILLETS",
+  "texte": "Office de tourisme d'Angers, Fnac et France Billet."
+ }
+}
