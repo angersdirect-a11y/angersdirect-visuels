@@ -12250,5 +12250,29 @@
       "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-22nd-170026865.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-yemen-sanaa-attaque-17-morts",
+    "titre": "Yémen : une attaque à Sanaa fait 17 morts, Houthis et gouvernement s'accusent",
+    "portee": "international",
+    "detectee_le": "2026-12-22T22:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours ; une seule source (titre seul)",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-22/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-perou-glissement-terrain-23-morts",
+    "titre": "Pérou : un glissement de terrain fait au moins 23 morts dans le sud du pays",
+    "portee": "international",
+    "detectee_le": "2026-12-22T22:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français (même choix que pour Huancavelica, l'Équateur et la RDC) ; une seule source (titre seul)",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-22/landslide-in-southern-peru-kills-at-least-23-people"
+    ],
+    "plannerUrls": []
   }
 ]
