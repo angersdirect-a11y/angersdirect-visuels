@@ -12045,5 +12045,42 @@
       "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-morning"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-1118-1",
+    "titre": "Australie : feux de brousse hors de contrôle à Flinders Island (Tasmanie) et près de Ballarat (Victoria), évacuations",
+    "portee": "international",
+    "detectee_le": "2026-12-22T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas de bilan humain ; une seule source lue",
+    "sources": [
+      "https://dailydigest.com/story/breaking-bushfire-flares-up-again-on-flinders-island-as-residents-told-leave-now-1195368/",
+      "https://dailydigest.com/story/breaking-communities-urged-to-leave-immediately-as-fires-near-ballarat-close-in-1195313/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-1118-2",
+    "titre": "Hong Kong : Jimmy Lai hospitalisé",
+    "portee": "international",
+    "detectee_le": "2026-12-22T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source, motif non précisé",
+    "sources": [
+      "https://dailydigest.com/story/hong-kong-tycoon-jimmy-lai-hospitalised-local-media-1195486/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-1118-3",
+    "titre": "Iran : le chef de la sécurité promet de se venger des assassinats",
+    "portee": "international",
+    "detectee_le": "2026-12-22T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration ; page non lisible",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-22/irans-security-chief-promises-revenge-for-hasty-assassinations"
+    ],
+    "plannerUrls": []
   }
 ]
