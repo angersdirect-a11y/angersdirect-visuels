@@ -12274,5 +12274,29 @@
       "https://www.usnews.com/news/world/articles/2026-12-22/landslide-in-southern-peru-kills-at-least-23-people"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-nigeria-attaques-nord-ouest-24-morts",
+    "titre": "Nigeria : au moins 24 morts et plus de 40 personnes enlevées dans des attaques dans le nord-ouest",
+    "portee": "international",
+    "detectee_le": "2026-12-22T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour une alerte grand public en France ; hors fenêtre de 3 heures (dépêche de 15h11) ; une seule source (dépêche reprise)",
+    "sources": [
+      "https://boursorama.com/actualite-economique/actualites/nigeria-au-moins-24-morts-et-plus-de-40-personnes-enlevees-lors-d-attaques-dans-le-nord-ouest-du-pays-16e015bb28dee321ac84544643776411"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-22-ukraine-zaporijjia-six-morts",
+    "titre": "Ukraine : des frappes russes font six morts et neuf blessés à Zaporijjia",
+    "portee": "international",
+    "detectee_le": "2026-12-22T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, même choix que les 21 et 22/12",
+    "sources": [
+      "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html"
+    ],
+    "plannerUrls": []
   }
 ]
