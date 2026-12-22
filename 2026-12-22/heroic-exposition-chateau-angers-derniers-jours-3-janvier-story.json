@@ -1,0 +1,13 @@
+{
+ "photo": "outils/photos/chateau-angers-nuit-redaction.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "HeROIc : dernière ligne droite au château",
+ "points": [
+  {"chiffre": "3 janv.", "texte": "dernier jour de l'exposition, au logis royal"},
+  {"chiffre": "11 €", "texte": "le billet d'entrée du château, exposition comprise"},
+  {"chiffre": "Dès 10h", "texte": "ouvert pendant les vacances de Noël"},
+  {"chiffre": "25 déc.", "texte": "château fermé, comme le 1er janvier"}
+ ],
+ "encart": {"label": "À NE PAS MANQUER", "texte": "Respawn, l'installation de Floryan Varennes, en fin de parcours."}
+}

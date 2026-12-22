@@ -360,5 +360,11 @@
   "license": "Unsplash License (libre, sans crédit obligatoire)",
   "page": "https://unsplash.com/photos/four-assorted-color-trash-bins-beside-gray-wall-RkIsyD_AVvc",
   "usage": "2026-12-22/decheteries-angers-loire-metropole-horaires-2-janvier-2027"
+ },
+ "chateau-angers-nuit-redaction": {
+  "source": "rédaction Angers Direct",
+  "fichier": "outils/photos/chateau-angers-nuit-redaction.jpg",
+  "licence": "photo de la rédaction",
+  "usage": "2026-12-22/heroic-exposition-chateau-angers-derniers-jours-3-janvier"
  }
 }
