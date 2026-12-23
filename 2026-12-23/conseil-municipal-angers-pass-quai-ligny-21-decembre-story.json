@@ -1,0 +1,28 @@
+{
+ "photo": "outils/photos/hotel-de-ville-angers-redaction.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Ce qu'a voté le conseil municipal",
+ "points": [
+  {
+   "chiffre": "485 m²",
+   "texte": "pour le futur Pass, contre 358 m² aujourd'hui"
+  },
+  {
+   "chiffre": "2028",
+   "texte": "fin du chantier du Pass prévue en septembre"
+  },
+  {
+   "chiffre": "6 mois",
+   "texte": "de travaux quai Ligny, de mars à août 2027"
+  },
+  {
+   "chiffre": "2 mois",
+   "texte": "sortie vers le château fermée en juillet et août"
+  }
+ ],
+ "encart": {
+  "label": "CIRCULATION",
+  "texte": "Accès au boulevard de la Maine depuis le pont de Verdun fermé de mars à août."
+ }
+}
