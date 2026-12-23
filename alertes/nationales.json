@@ -12743,5 +12743,30 @@
       "https://www.titrespresse.com/33946942603/bordeaux-homme-femme"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-presidentielle-dates-11-25-avril",
+    "titre": "Présidentielle 2027 : l'Élysée fixe les dates du scrutin aux 11 et 25 avril",
+    "portee": "france",
+    "detectee_le": "2026-12-23T22:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "hors fenêtre de 3 heures (communiqué de l'Élysée du 23/12, articles vers 16h30) ; calendrier électoral, confirmé par info.gouv.fr et LCP",
+    "sources": [
+      "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles",
+      "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-chine-explosion-usine-chimique-2-morts",
+    "titre": "Chine : au moins deux morts dans l'explosion d'une usine chimique",
+    "portee": "international",
+    "detectee_le": "2026-12-23T22:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (titre seul)",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/least-two-killed-explosion-chemical-174538593.html"
+    ],
+    "plannerUrls": []
   }
 ]
