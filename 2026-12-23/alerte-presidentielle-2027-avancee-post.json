@@ -1,0 +1,20 @@
+{
+ "modele": "info",
+ "format": "post",
+ "tag": "PRÉSIDENTIELLE 2027",
+ "titre": "La présidentielle avancée d'une semaine",
+ "blocs": [
+  {
+   "label": "PREMIER TOUR",
+   "texte": "Dimanche 11 avril 2027, au lieu du 18 avril"
+  },
+  {
+   "label": "SECOND TOUR",
+   "texte": "Dimanche 25 avril 2027, au lieu du 2 mai"
+  },
+  {
+   "label": "POURQUOI",
+   "texte": "Éviter un second tour au lendemain du 1er-Mai, annonce l'Élysée"
+  }
+ ]
+}
