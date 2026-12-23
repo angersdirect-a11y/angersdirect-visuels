@@ -12428,5 +12428,17 @@
       "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-perou-coulee-boue-31-morts",
+    "titre": "Pérou : au moins 31 morts dans une coulée de boue dans les Andes",
+    "portee": "international",
+    "detectee_le": "2026-12-23T10:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français, même choix que le 22/12 ; une seule source lue",
+    "sources": [
+      "https://www.boursorama.com/actualite-economique/actualites/perou-au-moins-31-morts-dans-une-nouvelle-coulee-de-boue-dans-les-andes-b91bb19a2b8c500eab0843ab373cba7c"
+    ],
+    "plannerUrls": []
   }
 ]
