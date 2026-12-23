@@ -12585,5 +12585,66 @@
       "https://www.boursorama.com/actualite-economique/actualites/la-russie-frappe-kiev-a-quelques-heures-de-la-treve-de-noel-1fc6cc3532ff46fe30b0f51ded744f50"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-yvelines-explosion-famille",
+    "titre": "Yvelines : une explosion grièvement blesse une mère et ses trois enfants",
+    "portee": "france",
+    "detectee_le": "2026-12-23T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source (vidéo, page non lisible) ; fait divers sans bilan officiel lu",
+    "sources": [
+      "https://www.tiktok.com/@franceinfo/video/7587075461881007393"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-paris-16e-incendie-chambre-de-bonne",
+    "titre": "Paris 16e : deux morts dans l'incendie d'une chambre de bonne",
+    "portee": "france",
+    "detectee_le": "2026-12-23T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers, incendie de la nuit du 21 au 22/12, hors fenêtre de 3 heures",
+    "sources": [
+      "https://www.europe1.fr/faits-divers/paris-deux-morts-dans-lincendie-dune-chambre-de-bonne-dans-le-16e-arrondissement-1263191"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-brest-menaces-attentat-mairies",
+    "titre": "Brest : menaces d'attentat pour le réveillon envoyées à des mairies, enquête ouverte",
+    "portee": "france",
+    "detectee_le": "2026-12-23T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : menace, aucune attaque ; une seule source (titre seul)",
+    "sources": [
+      "https://www.titrespresse.com/33930842603/brest-finistere-terreur"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-lampedusa-bilan-21-morts",
+    "titre": "Italie : le bilan du naufrage près de Lampedusa porté à 21 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-23T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'un événement déjà écarté les 18 et 19/12, hors fenêtre de 3 heures",
+    "sources": [
+      "https://www.titrespresse.com/33927842603/lampedusa-naufrage-bateau"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-ukraine-barrage-17-19-morts-veille-treve",
+    "titre": "Ukraine : au moins 17 à 19 morts dans les frappes russes à la veille de la trêve de Noël",
+    "portee": "international",
+    "detectee_le": "2026-12-23T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, déjà écarté à 12h18 et 16h18 ; bilan qui diverge selon les sources",
+    "sources": [
+      "https://www.clintonherald.com/news/national_news/ap-news-summary-at-10-11-a-m-est/article_247e1b99-8410-5ecc-9442-b8990dbca915.html",
+      "https://www.titrespresse.com/33929922603/russie-ukraine-noel"
+    ],
+    "plannerUrls": []
   }
 ]
