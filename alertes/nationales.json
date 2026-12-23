@@ -12513,5 +12513,29 @@
       "https://fr.euronews.com/2026/12/23/suisse-face-au-risque-de-penurie-de-carburant-le-gouvernement-envisage-le-80-kmh-sur-autor"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-pyrenees-crash-helicoptere-espagne",
+    "titre": "Crash d'hélicoptère côté espagnol des Pyrénées, trois morts",
+    "portee": "international",
+    "detectee_le": "2026-12-23T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : accident ponctuel au bilan limité ; une seule source (titre seul), heure non vérifiée",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/occitanie/ariege/foix/crash-d-helicoptere-dans-les-pyrenees-trois-morts-en-mission-de-prevention-des-avalanches-du-cote-espagnol-3470624.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-nunez-menace-terroriste-fetes",
+    "titre": "Laurent Nuñez demande de renforcer la sécurité pour les fêtes, menace terroriste « particulièrement élevée »",
+    "portee": "france",
+    "detectee_le": "2026-12-23T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : consigne de vigilance, pas un événement ; une seule source lue (briefing Anadolu)",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
+    ],
+    "plannerUrls": []
   }
 ]
