@@ -12391,5 +12391,42 @@
       "https://www.titrespresse.com/33818922603/meteo-avalanches-departements"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-0918-1",
+    "titre": "Ukraine : frappes russes nocturnes sur Kiev et Zaporijjia, au moins 8 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-23T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade ; une seule source lue",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-0918-2",
+    "titre": "Afghanistan : 12 civils tués dans des frappes pakistanaises, selon les talibans",
+    "portee": "international",
+    "detectee_le": "2026-12-23T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'événements déjà écartés ; bilan non officiel côté pakistanais",
+    "sources": [
+      "https://www.business-standard.com/world-news/12-killed-20-injured-after-pakistan-strikes-civilian-homes-in-afghanistan-126122300277_1.html",
+      "https://srnnews.com/pakistani-airstrike-in-afghanistan-kills-12-taliban-government-says/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-0918-3",
+    "titre": "Argentine : le neurochirurgien de Maradona condamné à 10 ans de prison",
+    "portee": "international",
+    "detectee_le": "2026-12-23T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : décision judiciaire, pas une breaking news grand public ; une seule source lue",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
+    ],
+    "plannerUrls": []
   }
 ]
