@@ -12476,5 +12476,42 @@
       "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-ukraine-frappes-massives-avant-treve-noel",
+    "titre": "Ukraine : vaste attaque russe de missiles quelques heures avant la trêve de Noël",
+    "portee": "international",
+    "detectee_le": "2026-12-23T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, même choix que le 16/12 ; aucun bilan officiel lu (pages non lisibles), trêve déjà proposée le 15/12",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire",
+      "https://euromaidanpress.com/2026/12/23/russia-fired-at-kyiv-again-this-morning-ballistic-missiles-crossed-belarus-on-their-way-monitors-say/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-portugal-cabinet-crise-cyberattaques",
+    "titre": "Portugal : le gouvernement réunit un cabinet de crise face aux cyberattaques",
+    "portee": "international",
+    "detectee_le": "2026-12-23T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas d'impact grand public en France ; une seule source (titre seul)",
+    "sources": [
+      "https://fr.euronews.com/2026/12/23/face-a-lintensification-des-cyberattaques-le-gouvernement-portugais-reunit-un-cabinet-de-c"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-suisse-80-kmh-penurie-carburant",
+    "titre": "Suisse : le gouvernement envisage le 80 km/h sur autoroute face au risque de pénurie de carburant",
+    "portee": "international",
+    "detectee_le": "2026-12-23T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : mesure envisagée, non décidée ; une seule source (titre seul)",
+    "sources": [
+      "https://fr.euronews.com/2026/12/23/suisse-face-au-risque-de-penurie-de-carburant-le-gouvernement-envisage-le-80-kmh-sur-autor"
+    ],
+    "plannerUrls": []
   }
 ]
