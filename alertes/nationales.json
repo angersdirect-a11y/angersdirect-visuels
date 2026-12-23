@@ -12707,5 +12707,17 @@
       "https://www.devdiscourse.com/article/international/4025136-reuters-world-news-summary"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-usa-explosion-travailleur-tue",
+    "titre": "États-Unis : un ouvrier tué et deux blessés dans une explosion",
+    "portee": "international",
+    "detectee_le": "2026-12-23T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : accident du travail local aux États-Unis",
+    "sources": [
+      "https://www.weau.com/video/2026/12/23/worker-killed-2-others-hurt-explosion/"
+    ],
+    "plannerUrls": []
   }
 ]
