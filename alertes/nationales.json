@@ -12646,5 +12646,42 @@
       "https://www.titrespresse.com/33929922603/russie-ukraine-noel"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-1818-1",
+    "titre": "Caraïbes : une frappe américaine sur un bateau soupçonné de trafic tue quatre personnes",
+    "portee": "international",
+    "detectee_le": "2026-12-23T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une série de frappes déjà en cours ; une seule source (titre seul)",
+    "sources": [
+      "https://fr.qz.com/us-southern-command-caribbean-boat-strike-kills-four-122026"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-1818-2",
+    "titre": "Golfe d'Oman : les forces américaines immobilisent un navire marchand qui a forcé le blocus de l'Iran",
+    "portee": "international",
+    "detectee_le": "2026-12-23T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'un blocus en cours, pas de bascule militaire confirmée ; une seule source (titre seul)",
+    "sources": [
+      "https://www.vietnam.vn/fr/my-tan-cong-tau-thuong-mai-vuot-vong-vay-phong-toa-hai-quan",
+      "https://1001rss.com/article/4706092-us-forces-disable-commercial-vessel-in-gulf-of-oman"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-1818-3",
+    "titre": "Doubs : un automobiliste de 29 ans meurt contre le pylône d'un pont autoroutier",
+    "portee": "france",
+    "detectee_le": "2026-12-23T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/doubs/pays-de-montbeliard/une-perte-de-controle-du-vehicule-un-automobiliste-de-29-ans-meurt-apres-avoir-percute-le-pylone-d-un-pont-autoroutier-dans-le-doubs-3470507.html"
+    ],
+    "plannerUrls": []
   }
 ]
