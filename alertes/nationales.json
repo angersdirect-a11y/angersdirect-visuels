@@ -12719,5 +12719,29 @@
       "https://www.weau.com/video/2026/12/23/worker-killed-2-others-hurt-explosion/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-solaro-accident-cycliste",
+    "titre": "Corse-du-Sud : cycliste grièvement blessé à Solaro",
+    "portee": "france",
+    "detectee_le": "2026-12-23T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional ; une seule source",
+    "sources": [
+      "https://www.titrespresse.com/33947332603/rt10-solaro-homme"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-bordeaux-homicide-aveux",
+    "titre": "Bordeaux : une femme reconnaît avoir poignardé un homme",
+    "portee": "france",
+    "detectee_le": "2026-12-23T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional, faits de lundi, hors fenêtre de 3 heures",
+    "sources": [
+      "https://www.titrespresse.com/33946942603/bordeaux-homme-femme"
+    ],
+    "plannerUrls": []
   }
 ]
