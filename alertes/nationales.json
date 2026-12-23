@@ -12561,5 +12561,29 @@
       "https://fr.euronews.com/video/2026/12/23/trump-ecarte-de-nouvelles-frappes-contre-liran-apres-sa-rencontre-avec-le-premier-ministre"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-afrique-du-sud-neuf-corps",
+    "titre": "Afrique du Sud : neuf corps découverts, la police enquête sur une possible tuerie",
+    "portee": "international",
+    "detectee_le": "2026-12-23T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : enquête en cours, faible impact pour le public français ; une seule source (titre seul)",
+    "sources": [
+      "https://www.africaradio.com/actualite-117970-afrique-du-sud-neuf-corps-decouverts-la-police-enquete-sur-une-possible-tuerie-de-masse"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-kiev-frappe-avant-treve-5-morts",
+    "titre": "Ukraine : frappe russe sur Kiev avant la trêve de Noël, 5 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-23T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, déjà écarté à 12h18",
+    "sources": [
+      "https://www.boursorama.com/actualite-economique/actualites/la-russie-frappe-kiev-a-quelques-heures-de-la-treve-de-noel-1fc6cc3532ff46fe30b0f51ded744f50"
+    ],
+    "plannerUrls": []
   }
 ]
