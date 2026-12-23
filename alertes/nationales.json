@@ -12683,5 +12683,29 @@
       "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/doubs/pays-de-montbeliard/une-perte-de-controle-du-vehicule-un-automobiliste-de-29-ans-meurt-apres-avoir-percute-le-pylone-d-un-pont-autoroutier-dans-le-doubs-3470507.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-bresil-raids-complot-brasilia",
+    "titre": "Brésil : perquisitions dans huit États autour d'un projet d'attaque contre des bâtiments publics à Brasilia",
+    "portee": "international",
+    "detectee_le": "2026-12-23T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : enquête, aucune attaque ; une seule source (résumé Reuters)",
+    "sources": [
+      "https://www.devdiscourse.com/article/international/4025136-reuters-world-news-summary"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-bale-rougeole-quarantaine",
+    "titre": "Suisse : 73 personnes en quarantaine à Bâle après une épidémie de rougeole",
+    "portee": "international",
+    "detectee_le": "2026-12-23T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (résumé Reuters)",
+    "sources": [
+      "https://www.devdiscourse.com/article/international/4025136-reuters-world-news-summary"
+    ],
+    "plannerUrls": []
   }
 ]
