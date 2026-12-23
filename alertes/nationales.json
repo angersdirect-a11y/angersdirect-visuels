@@ -12440,5 +12440,41 @@
       "https://www.boursorama.com/actualite-economique/actualites/perou-au-moins-31-morts-dans-une-nouvelle-coulee-de-boue-dans-les-andes-b91bb19a2b8c500eab0843ab373cba7c"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "italie-incendie-maison-retraite-2026-12-23",
+    "titre": "Italie : incendie dans une maison de retraite du nord du pays, 3 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-23T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (titre Anadolu seul)",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "xbox-live-panne-2026-12-23",
+    "titre": "Panne majeure du service Xbox Live",
+    "portee": "international",
+    "detectee_le": "2026-12-23T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : panne d'un service de jeux ; une seule source",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "spacex-recuperation-fusee-orbitale-2026-12-23",
+    "titre": "SpaceX : première récupération complète d'une fusée orbitale",
+    "portee": "international",
+    "detectee_le": "2026-12-23T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas une breaking news grand public ; une seule source",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
+    ],
+    "plannerUrls": []
   }
 ]
