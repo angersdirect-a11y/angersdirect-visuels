@@ -12537,5 +12537,29 @@
       "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-marne-quatre-morts-routes",
+    "titre": "Marne : quatre morts sur les routes en moins de 24h",
+    "portee": "france",
+    "detectee_le": "2026-12-23T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faits divers régionaux ; une seule source",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/grand-est/marne/reims/quatre-morts-sur-les-routes-en-moins-de-24h-la-marne-frappee-par-une-terrible-serie-noire-3470498.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-23-trump-iran-frappes",
+    "titre": "Trump écarte de nouvelles frappes contre l'Iran après une rencontre diplomatique",
+    "portee": "international",
+    "detectee_le": "2026-12-23T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration, pas de décision ; titre seul consulté",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/23/trump-ecarte-de-nouvelles-frappes-contre-liran-apres-sa-rencontre-avec-le-premier-ministre"
+    ],
+    "plannerUrls": []
   }
 ]
