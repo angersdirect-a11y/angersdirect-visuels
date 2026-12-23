@@ -1,0 +1,10 @@
+{
+ "type": "meteo_story",
+ "jour": "Jeudi 24 décembre",
+ "creneaux": [
+  {"label": "Matin", "icone": "nuage", "temp": 9},
+  {"label": "Après-midi", "icone": "nuage", "temp": 11},
+  {"label": "Soir", "icone": "nuage", "temp": 9}
+ ],
+ "bas": "Min. 7° · Max. 12° · Vent 15 km/h · Pluie 0 %"
+}
