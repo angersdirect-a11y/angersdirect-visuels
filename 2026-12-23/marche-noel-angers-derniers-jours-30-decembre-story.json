@@ -1,0 +1,13 @@
+{
+ "photo": "outils/photos/village-noel-jardin-du-mail-redaction.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Marché de Noël : la dernière semaine",
+ "points": [
+  {"chiffre": "24 déc.", "texte": "Ouvert de 11h à 17h30, la veille de Noël"},
+  {"chiffre": "25 déc.", "texte": "Les chalets rouvrent de 15h à 20h"},
+  {"chiffre": "30 déc.", "texte": "Dernier jour au Ralliement, rue Lenepveu et place du Pilori"},
+  {"chiffre": "3 janv.", "texte": "Fin de la grande roue et du village du jardin du Mail"}
+ ],
+ "encart": {"label": "LES AUTRES JOURS", "texte": "De 11h à 20h, entrée libre dans les allées."}
+}
