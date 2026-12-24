@@ -25,7 +25,7 @@ def post(f):
     photo = __import__('photo_reelle').verifier(f['photo'])
     long = len(f['gagnants']) > 6  # liste longue : photo plus courte et lignes resserrées
     d = 100 if long else 0
-    noms = lignes(f, '#F4F7FB', '#E1E7EF', '#0F1B2D', BLOC, 10 if long else 18)
+    noms = lignes(f, '#F4F7FB', '#E1E7EF', '#0F1B2D', BLOC, 7 if long else 18)
     return f'''<div style="width:1080px;height:1350px;position:relative;overflow:hidden;background:#FFFFFF;font-family:Barlow;color:#0F1B2D">
 <img src="file://{photo}" style="position:absolute;left:0;top:0;width:1080px;height:{540 - d}px;object-fit:cover;object-position:{f.get('cadrage', '50% 40%')}">
 <div style="position:absolute;left:0;top:{475 - d}px;height:120px;box-sizing:border-box;padding:0 70px 0 72px;background:{BLOC};clip-path:polygon(0 0,100% 0,calc(100% - 30px) 100%,0 100%);display:flex;align-items:center;font-family:'Barlow Condensed';font-weight:700;font-size:76px;line-height:1;color:#FFFFFF">{e(f['bloc'])}</div>
