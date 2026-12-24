@@ -1,0 +1,13 @@
+{
+ "photo": "outils/sel/saxophone-jazz-scene.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Réveillon swing au Grand Théâtre",
+ "points": [
+  {"chiffre": "31 déc.", "texte": "Jeudi, deux concerts : à 16h et à 19h"},
+  {"chiffre": "14", "texte": "musiciens sur scène, l'Umlaut Big Band"},
+  {"chiffre": "1930", "texte": "Le swing des orchestres de danse des années 1930 et 1940"},
+  {"chiffre": "22 €", "texte": "la place, au minimum"}
+ ],
+ "encart": {"label": "PRATIQUE", "texte": "Grand Théâtre d'Angers, place du Ralliement. Réservation conseillée."}
+}
