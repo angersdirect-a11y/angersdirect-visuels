@@ -12829,5 +12829,54 @@
       "https://outremers360.com/bassin-pacifique-appli/polynesie-le-nord-ouest-des-tuamotu-et-la-societe-en-alerte-a-lapproche-de-la-depression-zita"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-0818-1",
+    "titre": "Bangladesh : incendie dans des camps de réfugiés rohingyas à Ukhiya",
+    "portee": "international",
+    "detectee_le": "2026-12-24T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : dégâts matériels, aucun bilan humain confirmé",
+    "sources": [
+      "https://www.anews.com.tr/world/2026/12/24/fire-breaks-out-in-bangladesh-rohingya-refugee-camps",
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-24-2026/4169327"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-0818-2",
+    "titre": "Russie : deux morts dans des frappes de drones ukrainiens à l'entrée en vigueur de la trêve de Noël",
+    "portee": "international",
+    "detectee_le": "2026-12-24T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, affirmation russe ; une seule source (titre seul)",
+    "sources": [
+      "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-ukrainian-drone-strikes-kill-2-as-christmas-ceasefire-takes-effect/4169378"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-0818-3",
+    "titre": "Pérou : le bilan du glissement de terrain dans le sud porté à 54 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-24T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'un événement déjà écarté les 22 et 23/12 ; une seule source",
+    "sources": [
+      "https://kiosknews.app/article/4c0f3761ca1a2851"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-0818-4",
+    "titre": "Paraguay : état de catastrophe climatique de 120 jours lié à El Niño",
+    "portee": "international",
+    "detectee_le": "2026-12-24T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (titre seul)",
+    "sources": [
+      "https://www.aa.com.tr/en/americas/paraguay-declares-120-day-climate-catastrophe-due-to-el-nino/4169382"
+    ],
+    "plannerUrls": []
   }
 ]
