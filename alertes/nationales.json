@@ -13112,5 +13112,53 @@
       "https://www.devdiscourse.com/article/international/4025687-reuters-world-news-summary"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-onu-chef-interimaire",
+    "titre": "ONU : un haut responsable interne nommé chef par intérim après un blocage",
+    "portee": "international",
+    "detectee_le": "2026-12-24T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : décision institutionnelle sans impact grand public immédiat",
+    "sources": [
+      "https://www.devdiscourse.com/article/international/4025687-reuters-world-news-summary"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-cuba-rumeurs-action-us",
+    "titre": "Cuba : rumeurs d'une possible action militaire américaine",
+    "portee": "international",
+    "detectee_le": "2026-12-24T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : rumeurs, aucun fait confirmé",
+    "sources": [
+      "https://www.devdiscourse.com/article/international/4025687-reuters-world-news-summary"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-inde-mine-charbon",
+    "titre": "Inde : catastrophe dans une mine de charbon, des dizaines de morts et de disparus",
+    "portee": "international",
+    "detectee_le": "2026-12-24T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : explosion survenue mi-décembre, recherches en cours, pas de fait nouveau majeur dans les 3 dernières heures",
+    "sources": [
+      "https://aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-14-chine-seisme-huining",
+    "titre": "Chine : séisme à Huining (Gansu), au moins 62 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-24T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : séisme du 14 décembre, hors fenêtre de 3 heures",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
+    ],
+    "plannerUrls": []
   }
 ]
