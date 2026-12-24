@@ -13000,5 +13000,43 @@
       "https://www.ouest-france.fr/faits-divers/incendie/un-batiment-dhivernage-de-camping-cars-detruit-dans-un-incendie-en-ille-et-vilaine-une-cinquantaine-de-pompiers-mobilises-8534b17c-ff7a-11f1-941a-fad2d65d6924"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1218-1",
+    "titre": "Pakistan : le bilan de l'attentat-suicide lors de funérailles à Khyber monte à au moins 27 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-24T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : même événement que 2026-12-24-1018-1, bilan revu mais même choix éditorial que les attaques précédentes au Pakistan",
+    "sources": [
+      "https://www.franceinfo.fr/monde/asie/un-attentat-suicide-dans-le-nord-ouest-du-pakistan-fait-au-moins-27-morts_8342588.html",
+      "https://www.noovo.info/nouvelles/international/article/attentat-suicide-au-pakistan-le-bilan-monte-a-27-morts/",
+      "https://tribune.com.pk/story/2647202/12-killed-several-injured-in-explosion-during-funeral-prayer-in-khyber-dpo"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1218-2",
+    "titre": "Chine : au moins cinq disparus après l'explosion d'une usine chimique",
+    "portee": "international",
+    "detectee_le": "2026-12-24T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; suite de l'événement du 23/12 déjà écarté",
+    "sources": [
+      "https://www.cnews.fr/monde/2026-12-24/chine-au-moins-cinq-disparus-apres-une-explosion-dans-une-usine-chimique-1978002"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1218-3",
+    "titre": "Pantin : un bébé de 3 mois défenestré est mort, un suspect en garde à vue",
+    "portee": "france",
+    "detectee_le": "2026-12-24T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur (fait divers régional impliquant des mineurs) ; une seule source, date non vérifiée",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-saint-denis/on-est-choquees-deux-bebes-de-3-mois-jetes-du-3e-etage-d-un-immeuble-a-pantin-le-suspect-place-en-garde-a-vue-3470960.html"
+    ],
+    "plannerUrls": []
   }
 ]
