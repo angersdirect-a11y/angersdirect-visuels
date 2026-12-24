@@ -13220,5 +13220,30 @@
       "https://www.devdiscourse.com/article/international/4025687-reuters-world-news-summary"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-tempete-noel-etats-unis",
+    "titre": "États-Unis : tempête de Noël, inondations et tornades, plusieurs morts",
+    "portee": "international",
+    "detectee_le": "2026-12-24T22:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : intempéries régionales à l'étranger ; bilans non officiels et contradictoires (2 à 5 morts selon les médias)",
+    "sources": [
+      "https://www.foxweather.com/weather-news/deadly-christmas-week-storm-targets-35-states-snow-severe-storms-tornado-flooding",
+      "https://weather.com/2026/12/24/storms/winter/liveblogs/winter-storm-updates-flooding-arabella"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-yahoo-mail-panne",
+    "titre": "Yahoo Mail en panne après une coupure de courant à Dublin",
+    "portee": "international",
+    "detectee_le": "2026-12-24T22:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : panne d'un service, pas de paralysie nationale ; une seule source",
+    "sources": [
+      "https://stephanelarue.com/yahoo-mail-en-panne-plus-de-7-000-alertes-s-accumulent-france-comprise"
+    ],
+    "plannerUrls": []
   }
 ]
