@@ -13184,5 +13184,17 @@
       "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-evening"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-greve-transdev-marseille-nice",
+    "titre": "Grève Transdev : trains perturbés sur Marseille-Nice les 24 et 25 décembre",
+    "portee": "france",
+    "detectee_le": "2026-12-24T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : grève régionale, pas de paralysie nationale",
+    "sources": [
+      "https://www.franceinfo.fr/economie/transports/sncf/greve-a-la-sncf/une-greve-a-la-sncf-perturbe-les-trains-de-la-ligne-marseille-nice-les-24-et-25-decembre_8342495.html"
+    ],
+    "plannerUrls": []
   }
 ]
