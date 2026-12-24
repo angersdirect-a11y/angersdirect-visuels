@@ -12878,5 +12878,54 @@
       "https://www.aa.com.tr/en/americas/paraguay-declares-120-day-climate-catastrophe-due-to-el-nino/4169382"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "malaisie-umno-demission-ministres-2026-12-23",
+    "titre": "Malaisie : les 12 ministres et vice-ministres de l'Umno quittent le gouvernement Anwar",
+    "portee": "international",
+    "detectee_le": "2026-12-24T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : crise politique étrangère, hors fenêtre de 3 heures (mercredi) ; une seule source (dépêche Reuters reprise)",
+    "sources": [
+      "https://www.thestandard.com.hk/news/article/352228/Morning-Recap-December-24-2026"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "usa-chine-prolongation-treve-commerciale-2026-12-23",
+    "titre": "États-Unis-Chine : la trêve commerciale prolongée de six mois, jusqu'au 10 juillet",
+    "portee": "international",
+    "detectee_le": "2026-12-24T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : décision économique sans impact direct, hors fenêtre de 3 heures (mercredi)",
+    "sources": [
+      "https://www.thestandard.com.hk/news/article/352228/Morning-Recap-December-24-2026",
+      "https://news.sbs.co.kr/english/article.do?news_id=N1008908408"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "new-jersey-etat-urgence-tempete-noel-2026-12-23",
+    "titre": "États-Unis : état d'urgence au New Jersey avant une tempête de Noël",
+    "portee": "international",
+    "detectee_le": "2026-12-24T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : alerte météo régionale à l'étranger, aucun bilan",
+    "sources": [
+      "https://www.thestandard.com.hk/news/article/352228/Morning-Recap-December-24-2026"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "kenya-fin-epidemie-ebola-2026-12-23",
+    "titre": "Kenya : fin de l'épidémie d'Ebola déclarée",
+    "portee": "international",
+    "detectee_le": "2026-12-24T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas une breaking news grand public en France ; hors fenêtre de 3 heures",
+    "sources": [
+      "https://www.thestandard.com.hk/news/article/352228/Morning-Recap-December-24-2026"
+    ],
+    "plannerUrls": []
   }
 ]
