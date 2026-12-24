@@ -1,0 +1,10 @@
+{
+ "type": "meteo",
+ "jour": "Vendredi 25 décembre",
+ "creneaux": [
+  {"label": "Matin", "icone": "nuage", "temp": 10},
+  {"label": "Après-midi", "icone": "pluie_faible", "temp": 12},
+  {"label": "Soir", "icone": "nuage", "temp": 11}
+ ],
+ "bas": "Min. 8° · Max. 13° · Vent 10 km/h · Pluie 45 %"
+}
