@@ -12780,5 +12780,54 @@
       "https://www.franceinfo.fr/environnement/meteo/alertes-meteo-et-vigilances/vigilance-jaune-avalanche-conditions-a-surveiller-en-altitude-dans-11-departements-ce-23-decembre-2026_8341073.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-0718-1",
+    "titre": "Ormuz : quatre pétroliers de plus en feu après des mines, onze en deux jours selon l'armée iranienne",
+    "portee": "international",
+    "detectee_le": "2026-12-24T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, affirmation iranienne non confirmée de façon indépendante, aucune victime ; même choix que les 16, 21 et 22/12",
+    "sources": [
+      "https://www.aninews.in/news/world/asia/four-more-violating-oil-tankers-hit-naval-mines-east-of-strait-of-hormuz-total-reaches-11-in-two-days-iranian-army20261224103640/",
+      "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-0718-2",
+    "titre": "Arabie saoudite : drones et missile houthis interceptés vers Riyad et l'Est du pays",
+    "portee": "international",
+    "detectee_le": "2026-12-24T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, aucune victime",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-24-2026/4169327"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-0718-3",
+    "titre": "Afghanistan : frappes de représailles contre un site du renseignement pakistanais",
+    "portee": "international",
+    "detectee_le": "2026-12-24T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'événements déjà écartés, annonce du 23/12, bilan non officiel ; une seule source",
+    "sources": [
+      "https://news24online.com/india/breaking-news-live-updates-december-24-2026-india-world-news-chinakuri-coal-mine-blast-rahul-gandhi-west-bengal-mine-tragedy-delhi-fog-indigo-flights-serbia-government-brazil-lula-pakistan-afghanistan/965662"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-0718-4",
+    "titre": "Polynésie : la dépression Zita approche de Tahiti, vigilance orange",
+    "portee": "france",
+    "detectee_le": "2026-12-24T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : vigilance orange régionale, dépression affaiblie, aucun dégât ni victime trouvés",
+    "sources": [
+      "https://outremers360.com/bassin-pacifique-appli/polynesie-le-nord-ouest-des-tuamotu-et-la-societe-en-alerte-a-lapproche-de-la-depression-zita"
+    ],
+    "plannerUrls": []
   }
 ]
