@@ -12964,5 +12964,41 @@
       "https://en.apa.az/asia/explosion-at-funeral-in-pakistan-kills-12-544149"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1118-1",
+    "titre": "Japon : séisme de magnitude 5,1 au large de Honshu",
+    "portee": "international",
+    "detectee_le": "2026-12-24T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun dégât ni victime signalé ; une seule source",
+    "sources": [
+      "https://volcanodiscovery.com/earthquakes/quake-info/23881198/mag4quake-Dec-24-2026-Off-East-Coast-of-Honshu-Japan.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1118-2",
+    "titre": "Kirghizistan : séisme",
+    "portee": "international",
+    "detectee_le": "2026-12-24T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (titre seul), aucun bilan",
+    "sources": [
+      "https://www.trend.az/casia/kyrgyzstan/4261085.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1118-3",
+    "titre": "Ille-et-Vilaine : un bâtiment d'hivernage de camping-cars détruit par un incendie",
+    "portee": "france",
+    "detectee_le": "2026-12-24T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime, fait régional",
+    "sources": [
+      "https://www.ouest-france.fr/faits-divers/incendie/un-batiment-dhivernage-de-camping-cars-detruit-dans-un-incendie-en-ille-et-vilaine-une-cinquantaine-de-pompiers-mobilises-8534b17c-ff7a-11f1-941a-fad2d65d6924"
+    ],
+    "plannerUrls": []
   }
 ]
