@@ -13196,5 +13196,29 @@
       "https://www.franceinfo.fr/economie/transports/sncf/greve-a-la-sncf/une-greve-a-la-sncf-perturbe-les-trains-de-la-ligne-marseille-nice-les-24-et-25-decembre_8342495.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-accident-mortel-n3-departs-noel",
+    "titre": "Départs de Noël : un accident mortel sur la N3 en Île-de-France",
+    "portee": "france",
+    "detectee_le": "2026-12-24T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : accident de la route régional",
+    "sources": [
+      "https://fr.headtopics.com/news/departs-de-noel-un-accident-mortel-sur-la-n3-a-quoi-91011203"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-houthis-missile-arabie-saoudite",
+    "titre": "Arabie saoudite : la coalition dit avoir intercepté un missile balistique tiré par les Houthis",
+    "portee": "international",
+    "detectee_le": "2026-12-24T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'un conflit en cours, aucune victime signalée ; une seule source (digest Reuters)",
+    "sources": [
+      "https://www.devdiscourse.com/article/international/4025687-reuters-world-news-summary"
+    ],
+    "plannerUrls": []
   }
 ]
