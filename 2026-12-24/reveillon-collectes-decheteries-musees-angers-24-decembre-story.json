@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/poubelle-route-brume.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Réveillon : ce qui ferme à 16h",
+ "points": [
+  {
+   "chiffre": "16h",
+   "texte": "Fermeture de toutes les déchèteries d'Angers Loire Métropole."
+  },
+  {
+   "chiffre": "16h",
+   "texte": "Fermeture des musées d'Angers, fermés le 25 décembre."
+  },
+  {
+   "chiffre": "16h",
+   "texte": "Collecte des ordures ménagères dans l'hyper-centre et à Gare-Blancheraie, au lieu de 20h."
+  },
+  {
+   "chiffre": "Sam. 26",
+   "texte": "Collectes du 25 reportées dès 18h dans la Doutre et à Gare-Blancheraie."
+  }
+ ],
+ "encart": {
+  "label": "ET LE 31 DÉCEMBRE",
+  "texte": "Mêmes horaires jeudi 31. Les collectes du 1er janvier passent au samedi 2, dès 18h."
+ }
+}

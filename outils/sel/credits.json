@@ -392,5 +392,19 @@
   "auteur": "Raffi Asdourian (à confirmer)",
   "licence": "CC BY 2.0, crédit obligatoire dans la légende",
   "usage": "2026-12-23/clint-eastwood-hommage"
+ },
+ "poubelle-route-brume": {
+  "source": "unsplash",
+  "author": "Shane Rounce",
+  "license": "Unsplash License (libre, sans crédit obligatoire)",
+  "page": "https://unsplash.com/photos/MwKhY91v2Dc",
+  "usage": "2026-12-24/reveillon-collectes-decheteries-musees-angers-24-decembre"
+ },
+ "micro-scene-violet": {
+  "source": "unsplash",
+  "author": "TheRegisti",
+  "license": "Unsplash License (libre, sans crédit obligatoire)",
+  "page": "https://unsplash.com/photos/a-microphone-on-a-stage-with-purple-lighting-VPHVg1X8QqE",
+  "usage": "2026-12-24/noel-du-palace-comedy-angers-26-29-decembre"
  }
 }

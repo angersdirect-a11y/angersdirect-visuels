@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/micro-scene-violet.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Noël au Palace Comedy",
+ "points": [
+  {
+   "chiffre": "Sam. 26",
+   "texte": "Quatre séances : 16h, 18h, 19h45 et 21h30."
+  },
+  {
+   "chiffre": "Dim. 27",
+   "texte": "Deux séances, à 17h30 et 19h30."
+  },
+  {
+   "chiffre": "28 et 29",
+   "texte": "Lundi et mardi, à 19h et 21h."
+  },
+  {
+   "chiffre": "15-20 €",
+   "texte": "La place, spectacle conseillé dès 16 ans."
+  }
+ ],
+ "encart": {
+  "label": "PRATIQUE",
+  "texte": "16 rue Louis-de-Romain, Angers. Réservation en ligne. Déjà complet : samedi 18h et lundi 19h."
+ }
+}
