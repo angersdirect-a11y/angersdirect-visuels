@@ -13038,5 +13038,30 @@
       "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-saint-denis/on-est-choquees-deux-bebes-de-3-mois-jetes-du-3e-etage-d-un-immeuble-a-pantin-le-suspect-place-en-garde-a-vue-3470960.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1318-1",
+    "titre": "Cyberattaque : un système d'information du ministère de l'Intérieur visé, téléphones pro coupés par précaution",
+    "portee": "france",
+    "detectee_le": "2026-12-24T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas d'impact pour le public, moyens opérationnels police et gendarmerie non concernés selon le ministère",
+    "sources": [
+      "https://www.ouest-france.fr/societe/cyberattaque/un-systeme-dinformation-du-ministere-de-linterieur-cible-par-des-activites-malveillantes-4ff3b604-ff7d-11f1-941a-fad2d65d6924",
+      "https://www.lavenir.net/actu/monde/2026/12/24/le-ministere-francais-de-linterieur-cible-dune-nouvelle-cyberattaque-lorigine-est-lampleur-sont-en-cours-danalyse-5LVE2BGZAVH3VIZ4KDQ43ID3OQ/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1318-2",
+    "titre": "Népal : bilan des inondations d'août porté à 4 568 morts après déclarations de décès de disparus",
+    "portee": "international",
+    "detectee_le": "2026-12-24T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : mise à jour administrative d'une catastrophe d'août, pas de dernière minute, une seule source (Reuters)",
+    "sources": [
+      "https://www.brecorder.com/news/40455141/nepal-flood-death-toll-reaches-4568-as-hundreds-missing-declared-dead"
+    ],
+    "plannerUrls": []
   }
 ]
