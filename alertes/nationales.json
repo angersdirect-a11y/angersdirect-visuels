@@ -12927,5 +12927,42 @@
       "https://www.thestandard.com.hk/news/article/352228/Morning-Recap-December-24-2026"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1018-1",
+    "titre": "Pakistan : explosion lors de funérailles dans le district de Khyber, 12 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-24T10:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français, même choix que les attaques précédentes au Pakistan (16/12, 3/12)",
+    "sources": [
+      "https://tribune.com.pk/story/2647202/12-killed-several-injured-in-explosion-during-funeral-prayer-in-khyber-dpo",
+      "https://english.news.cn/20261224/8d01b57ce43e45b19c9634614f9a3d06/c.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1018-2",
+    "titre": "République du Congo : crash d'hélicoptère, 3 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-24T10:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (titre seul)",
+    "sources": [
+      "https://en.apa.az/asia/explosion-at-funeral-in-pakistan-kills-12-544149"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1018-3",
+    "titre": "Détroit d'Ormuz : les Gardiens de la révolution affirment avoir détruit un drone naval et un MQ-9 américains",
+    "portee": "international",
+    "detectee_le": "2026-12-24T10:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, affirmations iraniennes non confirmées ; une seule source (titre seul)",
+    "sources": [
+      "https://en.apa.az/asia/explosion-at-funeral-in-pakistan-kills-12-544149"
+    ],
+    "plannerUrls": []
   }
 ]
