@@ -13063,5 +13063,54 @@
       "https://www.brecorder.com/news/40455141/nepal-flood-death-toll-reaches-4568-as-hundreds-missing-declared-dead"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1418-1",
+    "titre": "Afrique du Sud : incendie dans un quartier informel du Cap, des centaines de logements détruits",
+    "portee": "international",
+    "detectee_le": "2026-12-24T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun mort ni blessé signalé",
+    "sources": [
+      "https://www.devdiscourse.com/article/international/4025687-reuters-world-news-summary",
+      "https://fr.euronews.com/video/2026/12/24/linfo-du-jour-24-decembre-2026-mi-journee"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1418-2",
+    "titre": "Corée du Sud : peine de la dirigeante de l'Église de l'Unification alourdie en appel",
+    "portee": "international",
+    "detectee_le": "2026-12-24T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.devdiscourse.com/article/international/4025687-reuters-world-news-summary"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1418-3",
+    "titre": "Chine : exercices de garde-côtes à l'est de Taïwan",
+    "portee": "international",
+    "detectee_le": "2026-12-24T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas d'escalade militaire majeure, une seule source",
+    "sources": [
+      "https://www.devdiscourse.com/article/international/4025687-reuters-world-news-summary"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1418-4",
+    "titre": "Ukraine : la première trêve de Noël négociée par les États-Unis globalement respectée",
+    "portee": "international",
+    "detectee_le": "2026-12-24T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : trêve déjà en vigueur depuis le matin, pas de fait nouveau",
+    "sources": [
+      "https://www.devdiscourse.com/article/international/4025687-reuters-world-news-summary"
+    ],
+    "plannerUrls": []
   }
 ]
