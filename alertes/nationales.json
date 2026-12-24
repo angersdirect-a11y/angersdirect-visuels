@@ -13160,5 +13160,29 @@
       "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1818-1",
+    "titre": "Syrie : explosion d'un taxi à Damas, 3 morts et 7 blessés",
+    "portee": "international",
+    "detectee_le": "2026-12-24T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (titre Euronews)",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-evening"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-24-1818-2",
+    "titre": "Pérou : le bilan du glissement de terrain porté à 61 morts, 60 disparus",
+    "portee": "international",
+    "detectee_le": "2026-12-24T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite de 2026-12-24-0818-3 déjà écarté ; une seule source (titre Euronews)",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-evening"
+    ],
+    "plannerUrls": []
   }
 ]
