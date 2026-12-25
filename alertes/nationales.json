@@ -13330,5 +13330,41 @@
       "https://www.atlantanewsfirst.com/2026/12/25/family-26-year-old-shot-killed-by-police-her-way-home-christmas-seeks-answers/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-1218-1",
+    "titre": "Ukraine : une frappe russe fait 2 morts, accusations de violation de la trêve de Noël",
+    "portee": "international",
+    "detectee_le": "2026-12-25T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite de la trêve déjà traitée, pas d'escalade majeure ; une seule source (titre seul, page non lisible)",
+    "sources": [
+      "https://usnews.com/news/world/articles/2026-12-25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-1218-2",
+    "titre": "États-Unis : un homme meurt après un malaise sur un manège d'Universal Orlando",
+    "portee": "international",
+    "detectee_le": "2026-12-25T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers à l'étranger ; une seule source (titre seul)",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-25th-110015156.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-1218-3",
+    "titre": "Paris : grève à l'Opéra, représentations des 24 et 25 décembre annulées",
+    "portee": "france",
+    "detectee_le": "2026-12-25T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : grève locale, pas de paralysie nationale",
+    "sources": [
+      "https://www.franceinfo.fr/economie/greve/a-cause-d-une-greve-a-l-opera-de-paris-les-representations-des-24-et-25-decembre-annulees_8342819.html"
+    ],
+    "plannerUrls": []
   }
 ]
