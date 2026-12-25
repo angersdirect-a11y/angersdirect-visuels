@@ -13378,5 +13378,54 @@
       "https://www.ouest-france.fr/faits-divers/incendie/dans-le-centre-manche-un-pavillon-de-90-m2-sembrase-totalement-au-matin-de-noel-deux-personnes-hospitalisees-c878bdec-004d-11f2-a58a-82dd8596aa49"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-1618-1",
+    "titre": "Nigeria : bousculade mortelle lors d'une fausse distribution de nourriture de Noël, 19 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-25T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français (même choix que RDC 25/12) ; une seule source (dépêche Reuters reprise)",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-25/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout",
+      "https://tribune.com.pk/story/2647397/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-1618-2",
+    "titre": "Ministère de l'Intérieur : nouvelles cyberattaques",
+    "portee": "france",
+    "detectee_le": "2026-12-25T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite de l'événement du 24/12 déjà écarté, pas d'impact grand public ; une seule source (titre seul)",
+    "sources": [
+      "https://fr.euronews.com/2026/12/25/le-ministere-de-linterieur-francais-touche-par-de-nouvelles-cyberattaques"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-1618-3",
+    "titre": "États-Unis : tempête hivernale, des centaines de vols annulés à Noël",
+    "portee": "international",
+    "detectee_le": "2026-12-25T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : intempéries à l'étranger, suite de l'événement du 24/12",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/25/tempete-hivernale-aux-etats-unis-des-centaines-de-vols-annules-en-pleine-periode-de-noel"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-1618-4",
+    "titre": "Suisse : épidémie de rougeole, 73 personnes en quarantaine",
+    "portee": "international",
+    "detectee_le": "2026-12-25T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://fr.euronews.com/2026/12/25/epidemie-de-rougeole-en-suisse-73-personnes-en-quarantaine-dont-neuf-nourrissons"
+    ],
+    "plannerUrls": []
   }
 ]
