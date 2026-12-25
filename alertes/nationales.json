@@ -13525,5 +13525,53 @@
       "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "yemen-frappe-saoudienne-port-25-12",
+    "titre": "Yémen : deux morts dans une frappe saoudienne sur un navire dans un port, selon les Houthis",
+    "portee": "international",
+    "detectee_le": "2026-12-25T22:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source",
+    "sources": [
+      "https://www.timesofisrael.com/liveblog-december-25-2026/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "sete-incendie-commerce-25-12",
+    "titre": "Sète : un commerce en feu au pied d'un immeuble, 20 personnes évacuées",
+    "portee": "france",
+    "detectee_le": "2026-12-25T22:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/occitanie/herault/sete/video-il-y-avait-des-bruits-d-explosion-comme-des-tirs-un-commerce-au-pied-d-un-immeuble-prend-feu-20-personnes-evacuees-3471599.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "bordeaux-incendie-noel-25-12",
+    "titre": "Bordeaux : 18 personnes évacuées après un incendie le soir de Noël",
+    "portee": "france",
+    "detectee_le": "2026-12-25T22:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/18-personnes-evacuees-a-cause-d-un-incendie-le-soir-de-noel-a-bordeaux-3471434.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "belledonne-avalanche-25-12",
+    "titre": "Isère : un randonneur de 59 ans meurt dans une avalanche dans le massif de Belledonne",
+    "portee": "france",
+    "detectee_le": "2026-12-25T22:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/un-homme-de-59-ans-meurt-apres-avoir-ete-emporte-par-une-avalanche-dans-le-massif-de-belledonne-3471665.html"
+    ],
+    "plannerUrls": []
   }
 ]
