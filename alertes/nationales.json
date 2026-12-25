@@ -13440,5 +13440,17 @@
       "https://france3-regions.franceinfo.fr/paris-ile-de-france/val-de-marne/fusillade-violente-a-villejuif-une-personne-tuee-une-autre-blessee-plusieurs-personnes-en-fuite-3471548.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-strasbourg-incendie-esplanade",
+    "titre": "Strasbourg : incendie de toiture quartier de l'Esplanade, feu d'artifice en cause",
+    "portee": "france",
+    "detectee_le": "2026-12-25T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/grand-est/alsace/un-incendie-est-en-cours-dans-le-quartier-de-l-esplanade-a-strasbourg-un-tir-de-feu-d-artifice-aurait-embrase-la-toiture-3471581.html"
+    ],
+    "plannerUrls": []
   }
 ]
