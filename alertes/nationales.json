@@ -13427,5 +13427,18 @@
       "https://fr.euronews.com/2026/12/25/epidemie-de-rougeole-en-suisse-73-personnes-en-quarantaine-dont-neuf-nourrissons"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-villejuif-fusillade",
+    "titre": "Villejuif : fusillade le jour de Noël, un mort et un blessé",
+    "portee": "france",
+    "detectee_le": "2026-12-25T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.ouest-france.fr/societe/faits-divers/val-de-marne-une-fusillade-en-pleine-rue-fait-au-moins-un-mort-et-un-blesse-a-villejuif-4ff10664-0060-11f2-a58a-82dd8596aa49",
+      "https://france3-regions.franceinfo.fr/paris-ile-de-france/val-de-marne/fusillade-violente-a-villejuif-une-personne-tuee-une-autre-blessee-plusieurs-personnes-en-fuite-3471548.html"
+    ],
+    "plannerUrls": []
   }
 ]
