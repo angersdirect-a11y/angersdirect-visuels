@@ -13293,5 +13293,18 @@
       "https://altselection.ouest-france.fr/japon-un-seisme-de-magnitude-43-secoue-tokyo-le-matin-de-noel-plusieurs-quartiers-de-la-capitale-concernes/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-1018-1",
+    "titre": "Venezuela : veillée de Noël en hommage aux victimes du double séisme de juillet",
+    "portee": "international",
+    "detectee_le": "2026-12-25T10:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : commémoration d'une catastrophe de juillet, pas de fait nouveau",
+    "sources": [
+      "https://www.ouest-france.fr/monde/venezuela/au-venezuela-une-veillee-de-noel-sur-les-ruines-du-double-seisme-meurtrier-de-juillet-qui-a-fait-plus-de-6-500-morts-3c3349f6-0020-11f2-a58a-82dd8596aa49",
+      "https://www.blick.ch/fr/monde/noel-le-venezuela-rend-hommage-aux-victimes-du-seisme/y8myplq"
+    ],
+    "plannerUrls": []
   }
 ]
