@@ -1,0 +1,10 @@
+{
+ "type": "meteo_story",
+ "jour": "Samedi 26 décembre",
+ "creneaux": [
+  {"label": "Matin", "icone": "nuage", "temp": 9},
+  {"label": "Après-midi", "icone": "eclaircies", "temp": 11},
+  {"label": "Soir", "icone": "pluie_faible", "temp": 11}
+ ],
+ "bas": "Min. 8° · Max. 12° · Vent 15 km/h · Pluie 70 %"
+}
