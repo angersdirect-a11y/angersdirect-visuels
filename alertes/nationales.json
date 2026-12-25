@@ -13306,5 +13306,29 @@
       "https://www.blick.ch/fr/monde/noel-le-venezuela-rend-hommage-aux-victimes-du-seisme/y8myplq"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-1118-1",
+    "titre": "Ukraine : la Russie accuse Kiev d'avoir violé la trêve de Noël plus de 3 000 fois",
+    "portee": "international",
+    "detectee_le": "2026-12-25T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : accusations d'une partie sur une trêve déjà traitée, pas d'escalade confirmée ; une seule source (titre seul, page non lisible)",
+    "sources": [
+      "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-1118-2",
+    "titre": "États-Unis : une femme de 26 ans tuée par la police en rentrant pour Noël",
+    "portee": "international",
+    "detectee_le": "2026-12-25T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers local à l'étranger",
+    "sources": [
+      "https://www.atlantanewsfirst.com/2026/12/25/family-26-year-old-shot-killed-by-police-her-way-home-christmas-seeks-answers/"
+    ],
+    "plannerUrls": []
   }
 ]
