@@ -13366,5 +13366,17 @@
       "https://www.franceinfo.fr/economie/greve/a-cause-d-une-greve-a-l-opera-de-paris-les-representations-des-24-et-25-decembre-annulees_8342819.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-manche-pavillon-incendie-noel",
+    "titre": "Manche : un pavillon détruit par le feu au matin de Noël, deux hospitalisés",
+    "portee": "france",
+    "detectee_le": "2026-12-25T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.ouest-france.fr/faits-divers/incendie/dans-le-centre-manche-un-pavillon-de-90-m2-sembrase-totalement-au-matin-de-noel-deux-personnes-hospitalisees-c878bdec-004d-11f2-a58a-82dd8596aa49"
+    ],
+    "plannerUrls": []
   }
 ]
