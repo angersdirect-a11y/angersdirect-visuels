@@ -13489,5 +13489,41 @@
       "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-25th-170026818.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "ia-cyberattaque-iberia-bagages-2026-12-25",
+    "titre": "Espagne : cyberattaque contre le système de bagages d'Iberia, données personnelles exposées",
+    "portee": "international",
+    "detectee_le": "2026-12-25T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : incident d'entreprise à l'étranger, pas d'impact grand public majeur ; une seule source",
+    "sources": [
+      "https://fr.euronews.com/2026/12/25/une-cyberattaque-contre-le-systeme-de-bagages-diberia-expose-des-donnees-personnelles"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "ia-espagne-greve-livreurs-2026-12-25",
+    "titre": "Espagne : grève des livreurs Glovo, Uber Eats et Just Eat pendant les fêtes",
+    "portee": "international",
+    "detectee_le": "2026-12-25T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://fr.euronews.com/2026/12/25/en-espagne-la-greve-des-livreurs-de-glovo-uber-eats-et-just-eat-perturbe-noel-et-nouvel-an"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "ia-france-pression-russie-actions-hostiles-2026-12-25",
+    "titre": "Ukraine : la France « déterminée à accroître la pression sur la Russie » pour faire cesser ses « actions hostiles »",
+    "portee": "international",
+    "detectee_le": "2026-12-25T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration diplomatique, contexte non vérifiable (page non lisible) ; une seule source",
+    "sources": [
+      "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html"
+    ],
+    "plannerUrls": []
   }
 ]
