@@ -13245,5 +13245,53 @@
       "https://stephanelarue.com/yahoo-mail-en-panne-plus-de-7-000-alertes-s-accumulent-france-comprise"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-rdc-inondations-kinshasa",
+    "titre": "RDC : 115 morts dans des inondations cette semaine",
+    "portee": "international",
+    "detectee_le": "2026-12-25T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français (même choix que les glissements de terrain de Kinshasa du 21/12) ; une seule source (résumé Reuters)",
+    "sources": [
+      "https://www.devdiscourse.com/article/international/4025822-reuters-world-news-summary"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-libye-haftar-passation",
+    "titre": "Libye : Khalifa Haftar cède le commandement de ses forces à son fils Saddam",
+    "portee": "international",
+    "detectee_le": "2026-12-25T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : passation interne, pas de chef d'État renversé ; une seule source",
+    "sources": [
+      "https://www.devdiscourse.com/article/international/4025822-reuters-world-news-summary"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-irak-kataib-hezbollah-vehicules",
+    "titre": "Irak : au moins cinq morts dans des véhicules du Kataeb Hezbollah au sud de Bagdad",
+    "portee": "international",
+    "detectee_le": "2026-12-25T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; cause contestée, une seule source",
+    "sources": [
+      "https://www.devdiscourse.com/article/international/4025822-reuters-world-news-summary"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-25-tokyo-seisme-4-3",
+    "titre": "Japon : séisme de magnitude 4,3 à Tokyo le matin de Noël",
+    "portee": "international",
+    "detectee_le": "2026-12-25T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun dégât ni victime signalé ; une seule source (titre seul)",
+    "sources": [
+      "https://altselection.ouest-france.fr/japon-un-seisme-de-magnitude-43-secoue-tokyo-le-matin-de-noel-plusieurs-quartiers-de-la-capitale-concernes/"
+    ],
+    "plannerUrls": []
   }
 ]
