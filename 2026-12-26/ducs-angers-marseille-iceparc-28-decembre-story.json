@@ -1,0 +1,13 @@
+{
+ "photo": "outils/photos/ducs-briancon-2026-12-20-engagement.jpg",
+ "credit": "",
+ "rubrique": "SPORT",
+ "titre": "Ducs - Marseille, la place sur le podium en jeu",
+ "points": [
+  {"chiffre": "28 déc.", "texte": "Lundi, première mise au jeu à 20h30 à l'IceParc"},
+  {"chiffre": "3e", "texte": "Les Ducs, 44 points en 26 matchs"},
+  {"chiffre": "4e", "texte": "Marseille, 42 points avec un match en moins"},
+  {"chiffre": "4-1", "texte": "La dernière sortie des Ducs, gagnée à Amiens le 22 décembre"}
+ ],
+ "encart": {"label": "PRATIQUE", "texte": "IceParc, avenue de la Constitution à Angers. Billets sur le site des Ducs."}
+}
