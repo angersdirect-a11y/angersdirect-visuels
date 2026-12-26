@@ -13902,5 +13902,17 @@
       "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/saone-et-loire/cinq-blesses-et-trois-voitures-accidentees-dans-un-violent-carambolage-pres-de-chalon-sur-saone-3471707.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "sarthe-incendie-maison-20261226",
+    "titre": "Incendie d'une maison dans la Sarthe, une personne relogée",
+    "portee": "france",
+    "detectee_le": "2026-12-26T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional sans victime",
+    "sources": [
+      "https://www.ouest-france.fr/faits-divers/incendie/un-incendie-est-en-cours-dans-une-maison-de-la-sarthe-plus-dune-vingtaine-de-pompiers-sont-mobilises-et-une-personne-a-ete-relogee-0c4085a8-0104-11f2-8655-5e6c9321deed"
+    ],
+    "plannerUrls": []
   }
 ]
