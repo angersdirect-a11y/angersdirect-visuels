@@ -13829,5 +13829,41 @@
       "https://www.usnews.com/news/world/articles/2026-12-26/israeli-strikes-in-gaza-kill-eight-people-palestinian-officials-say"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "nigeria-bousculade-noel-bilan-20-morts",
+    "titre": "Nigeria : la bousculade de Noël fait au moins 20 morts, selon le gouverneur",
+    "portee": "international",
+    "detectee_le": "2026-12-26T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français, déjà écartée le 25/12",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-26/christmas-crowd-crush-kills-at-least-20-in-northern-nigeria-governor-says"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "rdc-ebola-7000-morts",
+    "titre": "RDC : l'épidémie d'Ebola dépasse 7 000 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-26T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : épidémie en cours, cap statistique (même choix que le 30/11)",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-26/congo-ebola-death-toll-surpasses-7-000-government-data-shows"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "toulouse-incendie-immeuble-50-evacues-2612",
+    "titre": "Toulouse : incendie d'immeuble, 50 personnes évacuées",
+    "portee": "france",
+    "detectee_le": "2026-12-26T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.titrespresse.com/34212882603/sdis31-toulouse-incendie"
+    ],
+    "plannerUrls": []
   }
 ]
