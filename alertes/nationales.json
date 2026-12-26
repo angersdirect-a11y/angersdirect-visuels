@@ -13757,5 +13757,29 @@
       "https://www.yahoo.com/news/articles/4-killed-ny-thruway-crash-115106780.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "irak-kataeb-hezbollah-menace-ambassade-us-26-12",
+    "titre": "Irak : la milice Kataeb Hezbollah menace l'ambassade américaine",
+    "portee": "international",
+    "detectee_le": "2026-12-26T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : menace verbale, aucune attaque ; une seule source",
+    "sources": [
+      "https://www.timesofisrael.com/liveblog-december-26-2026/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "usa-orlando-mort-montagnes-russes-26-12",
+    "titre": "États-Unis : un homme meurt après un malaise dans une attraction à Orlando",
+    "portee": "international",
+    "detectee_le": "2026-12-26T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-26th-060032060.html"
+    ],
+    "plannerUrls": []
   }
 ]
