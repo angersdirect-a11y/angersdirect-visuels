@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/table-de-fete-bougie.jpg",
+ "credit": "",
+ "rubrique": "VIE PRATIQUE",
+ "titre": "Excès des fêtes : oubliez la cure détox",
+ "points": [
+  {
+   "chiffre": "Manger",
+   "texte": "Des repas simples, aux heures habituelles, sans en sauter. Et de l'eau."
+  },
+  {
+   "chiffre": "Marcher",
+   "texte": "Lac de Maine, parc Balzac, étang Saint-Nicolas : à son rythme."
+  },
+  {
+   "chiffre": "Dormir",
+   "texte": "Des horaires réguliers après les soirées tardives."
+  }
+ ],
+ "encart": {
+  "label": "BON À SAVOIR",
+  "texte": "Pas de paracétamol pour soigner une gueule de bois."
+ },
+ "logo": "bas"
+}
