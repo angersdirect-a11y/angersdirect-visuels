@@ -13865,5 +13865,42 @@
       "https://www.titrespresse.com/34212882603/sdis31-toulouse-incendie"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "ukraine-frappes-post-treve-bilan-4-morts-20261226",
+    "titre": "Ukraine : les frappes russes après la trêve de Noël font 4 morts et 25 blessés",
+    "portee": "international",
+    "detectee_le": "2026-12-26T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite de l'événement déjà écarté à 08h18, bilan revu sans fait nouveau majeur",
+    "sources": [
+      "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391",
+      "https://kyivindependent.com/russian-attacks-across-ukraine-kill-4-injure-25-as-moscow-targets-energy-infrastructure-in-kyiv/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "inde-jammu-srinagar-chute-pierres-20261226",
+    "titre": "Inde : chute de pierres sur l'autoroute Jammu-Srinagar, 4 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-26T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source",
+    "sources": [
+      "https://news24online.com/india/breaking-news-live-updates-december-26-pm-modi-rahul-gandhi-meghalaya-coal-mine-blast-up-polls-2027-yogi-adityanath-akhilesh-yadav-sheikh-hasina-delhi-weather/966160"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "chalon-carambolage-20261226",
+    "titre": "Chalon-sur-Saône : carambolage, cinq blessés",
+    "portee": "france",
+    "detectee_le": "2026-12-26T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/saone-et-loire/cinq-blesses-et-trois-voitures-accidentees-dans-un-violent-carambolage-pres-de-chalon-sur-saone-3471707.html"
+    ],
+    "plannerUrls": []
   }
 ]
