@@ -13914,5 +13914,17 @@
       "https://www.ouest-france.fr/faits-divers/incendie/un-incendie-est-en-cours-dans-une-maison-de-la-sarthe-plus-dune-vingtaine-de-pompiers-sont-mobilises-et-une-personne-a-ete-relogee-0c4085a8-0104-11f2-8655-5e6c9321deed"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-somme-accident-chasse",
+    "titre": "Somme : un jeune homme mort lors d'une partie de chasse",
+    "portee": "france",
+    "detectee_le": "2026-12-26T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html"
+    ],
+    "plannerUrls": []
   }
 ]
