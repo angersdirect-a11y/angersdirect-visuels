@@ -13661,5 +13661,53 @@
       "https://www.ici.fr/occitanie/gard-30/ales/un-quadragenaire-retrouve-mort-dans-l-incendie-de-son-appartement-a-ales-7008578"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-allemagne-bad-saarow-tirs-spa",
+    "titre": "Allemagne : tirs dans un spa de Bad Saarow, un blessé",
+    "portee": "international",
+    "detectee_le": "2026-12-26T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers à l'étranger, un blessé, aucun mort ; une seule source",
+    "sources": [
+      "https://www.euronews.com/2026/12/26/shots-fired-at-german-luxury-spa-man-seriously-injured-suspects-on-the-run"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-italie-champs-phlegreens-essaim-sismique",
+    "titre": "Italie : essaim de 127 séismes aux Champs Phlégréens près de Naples",
+    "portee": "international",
+    "detectee_le": "2026-12-26T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun dégât ni victime signalé ; une seule source (titre seul)",
+    "sources": [
+      "https://www.euronews.com/2026/12/26/phlegraean-fields-swarm-127-earthquakes-in-under-17-hours-near-naples"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-chypre-nord-nouveau-gouvernement",
+    "titre": "Chypre du Nord : accord pour former un nouveau gouvernement",
+    "portee": "international",
+    "detectee_le": "2026-12-26T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.euronews.com/2026/12/26/pro-reunification-parties-agree-to-form-new-government-in-northern-cyprus"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-finlande-missile-russe-abattu",
+    "titre": "Finlande : l'objet abattu était très probablement un missile de croisière russe",
+    "portee": "international",
+    "detectee_le": "2026-12-26T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : annonce du 25/12 hors fenêtre de 3 heures, pas d'escalade confirmée ; une seule source (résumé Reuters)",
+    "sources": [
+      "https://www.devdiscourse.com/article/international/4025928-reuters-world-news-summary"
+    ],
+    "plannerUrls": []
   }
 ]
