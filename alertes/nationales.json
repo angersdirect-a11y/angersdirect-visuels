@@ -13938,5 +13938,18 @@
       "https://rezonodwes.com/2026/12/le-frere-du-pm-alix-didier-fils-aime-alerte-haiti-serait-au-bord-dune-nouvelle-tragedie/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-floride-saint-petersburg-drame-familial",
+    "titre": "Floride : quatre morts dont trois enfants dans un drame familial à St. Petersburg",
+    "portee": "international",
+    "detectee_le": "2026-12-26T22:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : drame familial à l'étranger, sans portée nationale",
+    "sources": [
+      "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315",
+      "https://www.fox13news.com/news/st-petersburg-stabbing-children-woman-dead-hospital-police"
+    ],
+    "plannerUrls": []
   }
 ]
