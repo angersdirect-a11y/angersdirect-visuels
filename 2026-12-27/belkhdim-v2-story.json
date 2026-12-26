@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/belkhdim-angers-sco-story.jpg",
+ "credit": "",
+ "rubrique": "SPORT",
+ "titre": "SCO : Belkhdim sur le podium des plus gros coureurs",
+ "points": [
+  {
+   "chiffre": "3e",
+   "texte": "de Ligue 1 à la distance parcourue après 14 journées."
+  },
+  {
+   "chiffre": "165 km",
+   "texte": "Au total, soit presque 11,8 km par match."
+  },
+  {
+   "chiffre": "8e",
+   "texte": "Branco van den Boomen, l'autre Angevin du top 10."
+  }
+ ],
+ "encart": {
+  "label": "PROCHAIN MATCH",
+  "texte": "Toulouse - Angers SCO, samedi 2 janvier à 21h."
+ },
+ "logo": "bas"
+}
