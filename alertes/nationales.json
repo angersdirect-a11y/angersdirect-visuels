@@ -13623,5 +13623,43 @@
       "https://business-standard.com/amp/world-news/5-5-magnitude-quake-hits-indonesia-s-sulawesi-island-no-losses-reported-126122600043_1.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-tchad-boko-haram-56-soldats",
+    "titre": "Tchad : 56 soldats tués dans une attaque de Boko Haram dans la région du lac Tchad",
+    "portee": "international",
+    "detectee_le": "2026-12-26T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : bilan officiel annoncé vendredi soir 25/12, attaque des 24-25/12, hors fenêtre de 3 heures ; faible impact grand public (même choix que Nigeria 03-04/12)",
+    "sources": [
+      "https://www.europe1.fr/international/tchad-56-soldats-tues-et-145-blesses-apres-une-attaque-du-groupe-jihadiste-boko-haram-1263976",
+      "https://www.usnews.com/news/world/articles/2026-12-26/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
+      "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-vigilances-jaunes-vent-crues-avalanche",
+    "titre": "Vigilances jaunes vent, crues et avalanche ce samedi",
+    "portee": "france",
+    "detectee_le": "2026-12-26T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : vigilance jaune seulement",
+    "sources": [
+      "https://www.cnews.fr/france/2026-12-26/vents-violents-voici-les-5-departements-places-en-vigilance-jaune-ce-samedi"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-ales-incendie-appartement",
+    "titre": "Alès : un homme retrouvé mort dans l'incendie de son appartement",
+    "portee": "france",
+    "detectee_le": "2026-12-26T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers local",
+    "sources": [
+      "https://www.ici.fr/occitanie/gard-30/ales/un-quadragenaire-retrouve-mort-dans-l-incendie-de-son-appartement-a-ales-7008578"
+    ],
+    "plannerUrls": []
   }
 ]
