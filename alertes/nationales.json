@@ -13573,5 +13573,55 @@
       "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/un-homme-de-59-ans-meurt-apres-avoir-ete-emporte-par-une-avalanche-dans-le-massif-de-belledonne-3471665.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-kiev-frappes-fin-treve-noel",
+    "titre": "Ukraine : missiles sur Kiev une heure après la fin de la trêve de Noël, 11 blessés",
+    "portee": "international",
+    "detectee_le": "2026-12-26T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade majeure (11 blessés selon l'administration militaire de Kiev, coupures d'eau selon le maire) ; trêve déjà proposée le 15/12, même choix que les frappes des 16 et 23/12",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+      "https://www.rte.ie/news/2026/1226/1604044-missiles-kyiv-truce/",
+      "https://www.presse-evasion.fr/article/revue-presse-26-12-2026"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-bresil-incendie-maison-retraite-porto-belo",
+    "titre": "Brésil : incendie dans une maison de retraite à Porto Belo, 13 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-26T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français (même choix que RDC et Nigeria 25/12) ; une seule source (dépêche AFP reprise)",
+    "sources": [
+      "https://dailydigest.com/archive/2026/12/26"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-coree-sud-incendie-jangheung",
+    "titre": "Corée du Sud : trois enfants meurent dans l'incendie d'une maison à Jangheung",
+    "portee": "international",
+    "detectee_le": "2026-12-26T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers à l'étranger ; une seule source",
+    "sources": [
+      "https://news.sbs.co.kr/english/article.do?news_id=N1008910145"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-indonesie-seisme-sulawesi-5-5",
+    "titre": "Indonésie : séisme de magnitude 5,5 à Sulawesi, aucun dégât signalé",
+    "portee": "international",
+    "detectee_le": "2026-12-26T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime ni dégât signalé ; une seule source (titre seul)",
+    "sources": [
+      "https://business-standard.com/amp/world-news/5-5-magnitude-quake-hits-indonesia-s-sulawesi-island-no-losses-reported-126122600043_1.html"
+    ],
+    "plannerUrls": []
   }
 ]
