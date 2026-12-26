@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/cadeaux-paquets-rouges.jpg",
+ "credit": "",
+ "rubrique": "VIE PRATIQUE",
+ "titre": "Cadeau de Noël à échanger : vos droits",
+ "points": [
+  {
+   "chiffre": "Magasin",
+   "texte": "Pas d'obligation de reprendre un cadeau sans défaut : chaque enseigne fixe ses règles."
+  },
+  {
+   "chiffre": "14 jours",
+   "texte": "Achat en ligne : délai pour se rétracter, à partir du lendemain de la livraison."
+  },
+  {
+   "chiffre": "2 ans",
+   "texte": "Cadeau en panne : garantie légale gratuite, en boutique comme sur internet."
+  }
+ ],
+ "encart": {
+  "label": "À ANGERS",
+  "texte": "Où donner un cadeau en double ? Les adresses sont dans l'article."
+ },
+ "logo": "bas"
+}
