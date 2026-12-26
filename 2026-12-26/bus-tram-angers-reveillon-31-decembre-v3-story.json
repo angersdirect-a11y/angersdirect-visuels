@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/tram-pont-fin-de-journee-story.jpg",
+ "credit": "",
+ "rubrique": "ACTU",
+ "titre": "Réveillon : à quelle heure passe le dernier tram ?",
+ "points": [
+  {
+   "chiffre": "19h30",
+   "texte": "Derniers bus et trams vers cette heure en centre-ville, jeudi 31 décembre."
+  },
+  {
+   "chiffre": "12h30",
+   "texte": "Premiers trams A, B et C dans le centre, vendredi 1er janvier."
+  },
+  {
+   "chiffre": "13h",
+   "texte": "Premiers bus des lignes 1, 2, 3 et 4, le 1er janvier."
+  }
+ ],
+ "encart": {
+  "label": "LE 1ER JANVIER AU SOIR",
+  "texte": "Derniers passages vers 19h en centre-ville."
+ },
+ "logo": "bas"
+}
