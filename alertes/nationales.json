@@ -13709,5 +13709,53 @@
       "https://www.devdiscourse.com/article/international/4025928-reuters-world-news-summary"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "soudan-du-sud-crash-helicoptere-militaire-25-12",
+    "titre": "Soudan du Sud : crash d'un hélicoptère militaire le jour de Noël, 15 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-26T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur (et plus de 3 heures, une seule source lisible)",
+    "sources": [
+      "https://wtop.com/national/2026/12/a-south-sudan-military-helicopter-crashes-on-christmas-day-killing-all-15-aboard"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "japon-budget-defense-record-26-12",
+    "titre": "Japon : budget de défense record de 77,3 milliards d'euros",
+    "portee": "international",
+    "detectee_le": "2026-12-26T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/26/linfo-du-jour-26-decembre-2026-mi-journee"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "cuba-navire-guerre-americain-croisieristes-26-12",
+    "titre": "Cuba : un navire de guerre américain croisé par des croisiéristes",
+    "portee": "international",
+    "detectee_le": "2026-12-26T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/26/linfo-du-jour-26-decembre-2026-mi-journee"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "etats-unis-accident-ny-thruway-26-12",
+    "titre": "États-Unis : 4 morts dans un accident sur l'autoroute NY Thruway",
+    "portee": "international",
+    "detectee_le": "2026-12-26T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.yahoo.com/news/articles/4-killed-ny-thruway-crash-115106780.html"
+    ],
+    "plannerUrls": []
   }
 ]
