@@ -13951,5 +13951,65 @@
       "https://www.fox13news.com/news/st-petersburg-stabbing-children-woman-dead-hospital-police"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-liban-frappe-sud-beyrouth-hezbollah",
+    "titre": "Liban : frappe israélienne au sud de Beyrouth visant un chef du Hezbollah",
+    "portee": "international",
+    "detectee_le": "2026-12-26T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://www.titrespresse.com/34257582603/liban-israel-beyrouth"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-liban-aeroport-beyrouth-vols-suspendus",
+    "titre": "Liban : vols suspendus dimanche matin à l'aéroport de Beyrouth",
+    "portee": "international",
+    "detectee_le": "2026-12-26T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://www.titrespresse.com/34259522603/liban-hezbollah-beyrouth"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-cuba-trump-intervention-militaire",
+    "titre": "Cuba : Donald Trump dit envisager une intervention militaire",
+    "portee": "international",
+    "detectee_le": "2026-12-26T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration, aucun fait militaire confirmé ; une seule source",
+    "sources": [
+      "https://www.titrespresse.com/34257602603/cuba-floride-navire"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-isere-avalanche-ski-randonnee",
+    "titre": "Isère : un skieur de randonnée tué par une avalanche",
+    "portee": "france",
+    "detectee_le": "2026-12-26T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.titrespresse.com/34257732603/isere-ski-risque"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-finistere-landeda-kitesurf",
+    "titre": "Finistère : un kitesurfeur meurt à Landéda",
+    "portee": "france",
+    "detectee_le": "2026-12-26T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.titrespresse.com/34255742603/finisterien-landeda-sainte"
+    ],
+    "plannerUrls": []
   }
 ]
