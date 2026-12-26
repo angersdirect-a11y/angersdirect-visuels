@@ -13926,5 +13926,17 @@
       "https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-26-haiti-alerte-frere-pm",
+    "titre": "Haïti : le frère du Premier ministre alerte sur le risque d'une nouvelle tragédie",
+    "portee": "international",
+    "detectee_le": "2026-12-26T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration, aucun événement ; une seule source",
+    "sources": [
+      "https://rezonodwes.com/2026/12/le-frere-du-pm-alix-didier-fils-aime-alerte-haiti-serait-au-bord-dune-nouvelle-tragedie/"
+    ],
+    "plannerUrls": []
   }
 ]
