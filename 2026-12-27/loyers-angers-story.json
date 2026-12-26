@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/angers-rive-droite-maine.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Loyers à Angers : +19 % entre 2021 et 2024",
+ "points": [
+  {
+   "chiffre": "+15 %",
+   "texte": "À Nice, sur la même période. À Toulouse : +11 %."
+  },
+  {
+   "chiffre": "+95 €",
+   "texte": "Par mois, pour un appartement loué 500 € en 2021."
+  },
+  {
+   "chiffre": "14 €",
+   "texte": "Le m² pour un appartement à Angers, en juillet 2026."
+  }
+ ],
+ "encart": {
+  "label": "BON À SAVOIR",
+  "texte": "Un doute sur une hausse ? L'Adil 49 vérifie gratuitement."
+ },
+ "logo": "bas"
+}

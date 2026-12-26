@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/cle-ancienne-bois.jpg",
+ "credit": "",
+ "rubrique": "VIE PRATIQUE",
+ "titre": "APL et loyers impayés : du nouveau au 1er janvier",
+ "points": [
+  {
+   "chiffre": "450 €",
+   "texte": "de dette : l'impayé est reconnu, charges comprises."
+  },
+  {
+   "chiffre": "3 mois",
+   "texte": "après le premier défaut, quel que soit le montant."
+  },
+  {
+   "chiffre": "2 mois",
+   "texte": "pour que le propriétaire prévienne la Caf ou la MSA."
+  }
+ ],
+ "encart": {
+  "label": "À RETENIR",
+  "texte": "L'aide au logement est maintenue dans la plupart des cas."
+ },
+ "logo": "bas"
+}
