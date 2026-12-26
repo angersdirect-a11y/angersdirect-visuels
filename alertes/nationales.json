@@ -13781,5 +13781,53 @@
       "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-26th-060032060.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "arabie-saoudite-missile-houthi-riyad-2-mortes-26-12",
+    "titre": "Arabie saoudite : deux femmes tuées par des débris d'un missile houthi intercepté près de Riyad, selon les autorités",
+    "portee": "international",
+    "detectee_le": "2026-12-26T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'un conflit en cours (même choix que les 24 et 25/12) ; une seule source, page non lisible",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-26/two-women-killed-by-shrapnel-from-intercepted-houthi-missile-in-riyadh-region-saudi-authorities-say"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "yemen-taiz-frappe-ecole-7-morts-26-12",
+    "titre": "Yémen : sept morts dans une frappe sur une école à Taïz, selon des sources médicales",
+    "portee": "international",
+    "detectee_le": "2026-12-26T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source ; bilan non officiel",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-26/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "inde-explosion-mine-illegale-8-morts-26-12",
+    "titre": "Inde : une explosion fait au moins 8 morts dans une mine illégale",
+    "portee": "international",
+    "detectee_le": "2026-12-26T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (dépêche reprise)",
+    "sources": [
+      "https://lalibre.be/dernieres-depeches/2026/12/26/inde-une-explosion-fait-au-moins-8-morts-dans-une-mine-illegale-OSHVVNNU4RG2ZLDMXMEVNJGSKA"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "gaza-frappes-8-morts-26-12",
+    "titre": "Gaza : frappes du 26/12",
+    "portee": "international",
+    "detectee_le": "2026-12-26T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-26/israeli-strikes-in-gaza-kill-eight-people-palestinian-officials-say"
+    ],
+    "plannerUrls": []
   }
 ]
