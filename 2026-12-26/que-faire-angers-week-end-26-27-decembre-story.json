@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/place-ralliement-sapin-chalets-vertical.jpg",
+ "credit": "©AngersDirect / CH",
+ "rubrique": "CULTURE",
+ "titre": "Que faire à Angers et autour ce week-end ?",
+ "points": [
+  {
+   "chiffre": "Dinosaures",
+   "texte": "Prehistoria à Sainte-Gemmes-sur-Loire, de 10h à 17h, dès 9,90 €."
+  },
+  {
+   "chiffre": "Chalets",
+   "texte": "Dernier week-end place du Ralliement, de 11h à 20h, entrée libre."
+  },
+  {
+   "chiffre": "Château",
+   "texte": "Le Bisclavret, conte médiéval : dimanche, 14h30, 11 €."
+  }
+ ],
+ "encart": {
+  "label": "SAMEDI 26 ET DIMANCHE 27",
+  "texte": "Trois autres idées, avec horaires et prix, dans l'article."
+ },
+ "logo": "bas"
+}
