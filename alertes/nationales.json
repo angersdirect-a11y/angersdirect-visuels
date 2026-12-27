@@ -14301,5 +14301,29 @@
       "https://www.ici.fr/grand-est/alsace-cea/hoenheim/hoenheim-un-accident-de-personne-sur-la-ligne-ter-strasbourg-lauterbourg-un-homme-de-60-ans-decede-8151122"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-1518-1",
+    "titre": "Décès du rappeur américain Tragedy Khadafi",
+    "portee": "international",
+    "detectee_le": "2026-12-27T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : personnalité pas de tout premier plan en France ; une seule source (titre seul)",
+    "sources": [
+      "https://generations.fr/news/musique/82413/mort-tragedy-khadafi-pionnier-rap-queensbridge-age-55-ans"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-1518-2",
+    "titre": "Côtes-d'Armor : décès de Cédric Gouagout, lanceur d'alerte de la mine de Glomel",
+    "portee": "france",
+    "detectee_le": "2026-12-27T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : sujet régional ; une seule source",
+    "sources": [
+      "https://www.ici.fr/bretagne/cotes-d-armor-22/glomel/il-souffrait-terriblement-cedric-gouagout-lanceur-d-alerte-et-ancien-interimaire-de-la-mine-de-glomel-est-mort-3707648"
+    ],
+    "plannerUrls": []
   }
 ]
