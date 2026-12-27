@@ -14545,5 +14545,29 @@
       "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/troisieme-fusillade-en-quatre-jours-autour-d-un-point-de-deal-dans-ce-meme-quartier-de-toulouse-une-passante-blessee-par-ricochet-3472160.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-2318-guam-seisme-m51",
+    "titre": "Séisme de magnitude 5,1 dans la région de Guam",
+    "portee": "international",
+    "detectee_le": "2026-12-27T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun dégât ni victime signalés",
+    "sources": [
+      "https://quakemap24.com/en/event/0678a3df1c0900c4eee7e41979ea44c9adba1212/earthquake-m5-1-guam-region-2026-12-27"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-2318-herault-fillette-manege",
+    "titre": "Hérault : une fillette meurt après une chute d'un manège sur un marché de Noël",
+    "portee": "france",
+    "detectee_le": "2026-12-27T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional ; une seule source",
+    "sources": [
+      "https://actu.orange.fr/societe/fait-divers/herault-une-fillette-de-6-ans-meurt-apres-avoir-chute-d-un-manege-dans-un-marche-de-noel-6medias-CNT000002ujl9P.html"
+    ],
+    "plannerUrls": []
   }
 ]
