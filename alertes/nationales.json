@@ -14011,5 +14011,53 @@
       "https://www.titrespresse.com/34255742603/finisterien-landeda-sainte"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-inde-ladakh-avalanches",
+    "titre": "Inde : avalanches au Ladakh, au moins 5 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-27T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français ; une seule source",
+    "sources": [
+      "https://news24online.com/india/breaking-news-live-updates-december-27-2026-india-news-delhi-fog-chandigarh-election-results-sheikh-hasina-return-parliament-winter-session-rahul-gandhi-yogi-adityanath-manipur-violence-world-news-rus/966377"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-irouleguy-incendie-batiment",
+    "titre": "Pyrénées-Atlantiques : bâtiment de 2 000 m² détruit par le feu à Irouléguy",
+    "portee": "france",
+    "detectee_le": "2026-12-27T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional",
+    "sources": [
+      "https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/irouleguy-un-batiment-de-2-000-m2-ravage-par-les-flammes-7572689"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-serbie-presidentielle-vote",
+    "titre": "Serbie : élection présidentielle ce 27 décembre",
+    "portee": "international",
+    "detectee_le": "2026-12-27T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "campagne politique : scrutin en cours, pas de résultat officiel",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-morning"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-japon-neige-vols-annules",
+    "titre": "Japon : fortes chutes de neige, plus de 200 vols annulés",
+    "portee": "international",
+    "detectee_le": "2026-12-27T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-27-2026/4172144"
+    ],
+    "plannerUrls": []
   }
 ]
