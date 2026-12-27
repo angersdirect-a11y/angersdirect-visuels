@@ -14460,5 +14460,41 @@
       "https://www.bluewin.ch/fr/people/d-c-s-de-frankie-valli-le-chanteur-des-four-seasons-li.3721987"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-2018-1",
+    "titre": "Bolivie : une vague de chaleur liée à El Niño fait 13 morts selon le président",
+    "portee": "international",
+    "detectee_le": "2026-12-27T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : catastrophe climatique à l'étranger sans impact majeur en France ; non recoupé",
+    "sources": [
+      "https://newscura.com/global/timeline/2026-12-27"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-2018-2",
+    "titre": "Ukraine : les frappes russes de la journée font au moins 12 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-27T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, bilan revu des frappes déjà écartées à 09h18",
+    "sources": [
+      "https://newscura.com/global/timeline/2026-12-27"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-2018-3",
+    "titre": "Bangladesh : Sheikh Hasina menacée d'arrestation si elle rentre d'exil",
+    "portee": "international",
+    "detectee_le": "2026-12-27T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://newscura.com/global/timeline/2026-12-27"
+    ],
+    "plannerUrls": []
   }
 ]
