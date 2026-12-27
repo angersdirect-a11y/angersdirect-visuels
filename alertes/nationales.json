@@ -14216,5 +14216,54 @@
       "https://www.franceinfo.fr/environnement/meteo/alertes-meteo-et-vigilances/vigilance-jaune-vent-rafales-soutenues-attendues-dans-5-departements-ce-27-decembre-2026_8345759.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "international-soudan-gallabat-27-12",
+    "titre": "Soudan : des milliers de civils fuient les combats à Gallabat, près de l'Éthiopie",
+    "portee": "international",
+    "detectee_le": "2026-12-27T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : combats en cours depuis le 25 décembre, pas de bilan officiel",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+      "https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "international-cuba-avions-us-27-12",
+    "titre": "Cuba : afflux d'avions militaires américains près de l'île",
+    "portee": "international",
+    "detectee_le": "2026-12-27T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : montée de tension sans action militaire confirmée",
+    "sources": [
+      "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "international-chine-cyberattaque-paiement-27-12",
+    "titre": "Chine : une cyberattaque touche plus de 50 sociétés de paiement",
+    "portee": "international",
+    "detectee_le": "2026-12-27T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : une seule source, impact grand public non établi",
+    "sources": [
+      "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "france-rouen-cyclistes-27-12",
+    "titre": "Rouen : un cycliste tué dans une collision avec une voiture",
+    "portee": "france",
+    "detectee_le": "2026-12-27T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/normandie/seine-maritime/rouen/a-rouen-une-collision-entre-une-voiture-et-deux-cyclistes-fait-un-mort-et-un-blesse-leger-3471965.html"
+    ],
+    "plannerUrls": []
   }
 ]
