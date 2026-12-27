@@ -14412,5 +14412,29 @@
       "https://www.sudradio.fr/societe/somme-un-adolescent-de-17-ans-meurt-lors-dune-partie-de-chasse"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-1818-iss-sortie-spatiale",
+    "titre": "ISS : deux astronautes en sortie spatiale pour réparer le refroidissement",
+    "portee": "international",
+    "detectee_le": "2026-12-27T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://fr.euronews.com/2026/12/27/deux-astronautes-effectuent-une-2e-sortie-spatiale-pour-reparer-le-refroidissement-de-liss"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-1818-espagne-vapes-cbd-logrono",
+    "titre": "Espagne : vapoteuses au CBD retirées à Logroño après cinq suspicions d'intoxication",
+    "portee": "international",
+    "detectee_le": "2026-12-27T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source",
+    "sources": [
+      "https://fr.euronews.com/2026/12/27/la-direction-generale-de-la-sante-publique-retire-des-vapes-a-logrono-apres-cinq-intoxicat"
+    ],
+    "plannerUrls": []
   }
 ]
