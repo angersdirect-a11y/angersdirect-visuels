@@ -475,5 +475,12 @@
  "angers-chateau-vue-aerienne": {
   "source": "angersdirect-auto/donnees/telechargements",
   "usage": "2026-12-28/assurances"
+ },
+ "pieces-plante-pot-verre": {
+  "source": "unsplash",
+  "author": "Micheile Henderson",
+  "license": "Unsplash License (libre, sans crédit obligatoire)",
+  "page": "https://unsplash.com/photos/SoT4-mZhyhE",
+  "usage": "2026-12-28/assurances-v2, photo envoyée par la rédaction"
  }
 }
