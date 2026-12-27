@@ -14388,5 +14388,29 @@
       "https://newscura.com/global/timeline/2026-12-27"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-1718-kenya-soldat-nanyuki",
+    "titre": "Kenya : un soldat abat deux collègues dans un camp militaire à Nanyuki",
+    "portee": "international",
+    "detectee_le": "2026-12-27T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source",
+    "sources": [
+      "https://afreeque.com/fr/news/au-kenya-un-soldat-abat-deux-collegues-dans-un-camp-militaire-a-nanyuki"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-1718-somme-chasse-adolescent",
+    "titre": "Somme : un adolescent meurt lors d'une partie de chasse",
+    "portee": "france",
+    "detectee_le": "2026-12-27T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional",
+    "sources": [
+      "https://www.sudradio.fr/societe/somme-un-adolescent-de-17-ans-meurt-lors-dune-partie-de-chasse"
+    ],
+    "plannerUrls": []
   }
 ]
