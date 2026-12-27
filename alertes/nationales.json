@@ -14107,5 +14107,54 @@
       "https://www.yahoo.com/news/weather-news/article/a-nasty-noreaster-may-become-a-bomb-cyclone-as-it-batters-holiday-travelers-on-the-i-95-223548639.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "ukraine-frappes-kiev-nuit-26-27-12",
+    "titre": "Ukraine : frappes russes nocturnes sur Kiev, au moins 6 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-27T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade (même choix que les 23 et 26/12) ; une seule source lue (résumé)",
+    "sources": [
+      "https://sydneytimes.net.au/city-of-sydney-news/major-australian-national-and-global-headlines-as-of-sunday-december-27-2026"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "pologne-drone-russe-ecrase-26-12",
+    "titre": "Pologne : un drone très probablement russe s'écrase dans le sud-est du pays",
+    "portee": "international",
+    "detectee_le": "2026-12-27T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime, pas d'escalade confirmée",
+    "sources": [
+      "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "nepal-crash-helicoptere-27-12",
+    "titre": "Népal : quatre morts dans le crash d'un hélicoptère",
+    "portee": "international",
+    "detectee_le": "2026-12-27T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français",
+    "sources": [
+      "https://www.tbsnews.net/world/south-asia/four-killed-nepal-helicopter-crash-1644156",
+      "https://www.deccanherald.com/world/asia/helicopter-crashes-in-nepal-at-least-three-dead-4268929"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "australie-vague-cyberattaques-cabinet-27-12",
+    "titre": "Australie : réunion d'urgence du cabinet national face à une vague de cyberattaques",
+    "portee": "international",
+    "detectee_le": "2026-12-27T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas d'impact pour le public français ; une seule source",
+    "sources": [
+      "https://sydneytimes.net.au/city-of-sydney-news/major-australian-national-and-global-headlines-as-of-sunday-december-27-2026"
+    ],
+    "plannerUrls": []
   }
 ]
