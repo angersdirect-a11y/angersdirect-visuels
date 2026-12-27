@@ -14265,5 +14265,41 @@
       "https://france3-regions.franceinfo.fr/normandie/seine-maritime/rouen/a-rouen-une-collision-entre-une-voiture-et-deux-cyclistes-fait-un-mort-et-un-blesse-leger-3471965.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "international-yemen-raids-houthis-27-12",
+    "titre": "Yémen : raids aériens des forces gouvernementales sur des cibles houthies",
+    "portee": "international",
+    "detectee_le": "2026-12-27T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'un conflit en cours, aucun bilan officiel ; une seule source",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "international-zelensky-alerte-attaque-massive-27-12",
+    "titre": "Zelensky met en garde contre une possible attaque russe massive avant le Nouvel An",
+    "portee": "international",
+    "detectee_le": "2026-12-27T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration, aucun événement",
+    "sources": [
+      "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "france-hoenheim-accident-ter-27-12",
+    "titre": "Hœnheim : accident de personne sur la ligne TER Strasbourg-Lauterbourg",
+    "portee": "france",
+    "detectee_le": "2026-12-27T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional",
+    "sources": [
+      "https://www.ici.fr/grand-est/alsace-cea/hoenheim/hoenheim-un-accident-de-personne-sur-la-ligne-ter-strasbourg-lauterbourg-un-homme-de-60-ans-decede-8151122"
+    ],
+    "plannerUrls": []
   }
 ]
