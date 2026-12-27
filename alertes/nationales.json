@@ -14436,5 +14436,29 @@
       "https://fr.euronews.com/2026/12/27/la-direction-generale-de-la-sante-publique-retire-des-vapes-a-logrono-apres-cinq-intoxicat"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-1918-yemen-frappe-saoudienne-11-morts",
+    "titre": "Yémen : 11 morts dans une frappe saoudienne selon la télévision houthie",
+    "portee": "international",
+    "detectee_le": "2026-12-27T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'un conflit en cours ; bilan non officiel, une seule source",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/eleven-killed-saudi-strike-yemen-150957837.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-1918-deces-frankie-valli",
+    "titre": "Décès de Frankie Valli (Four Seasons)",
+    "portee": "international",
+    "detectee_le": "2026-12-27T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : personnalité pas de tout premier plan en France ; une seule source",
+    "sources": [
+      "https://www.bluewin.ch/fr/people/d-c-s-de-frankie-valli-le-chanteur-des-four-seasons-li.3721987"
+    ],
+    "plannerUrls": []
   }
 ]
