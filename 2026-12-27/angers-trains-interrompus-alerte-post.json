@@ -1,0 +1,20 @@
+{
+ "modele": "trafic",
+ "tag": "INFO TRAFIC",
+ "titre": "Trains interrompus autour d'Angers après un accident",
+ "blocs": [
+  {
+   "label": "QUOI",
+   "texte": "Une personne heurtée par un train à Angers, dimanche 27 décembre après-midi"
+  },
+  {
+   "label": "LIGNES",
+   "texte": "Nantes - Angers - Le Mans et Angers - Saumur, dans les deux sens"
+  },
+  {
+   "label": "JUSQU'À",
+   "texte": "Reprise prévue vers 16h, retards importants à prévoir"
+  }
+ ],
+ "format": "post"
+}
