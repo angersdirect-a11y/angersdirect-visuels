@@ -14180,5 +14180,41 @@
       "https://www.khaama.com/yemen-fighting-houthi-saudi-attacks/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "cuba-deces-pedro-chavez-27-12",
+    "titre": "Décès de Pedro Chávez, ancienne star du baseball cubain",
+    "portee": "international",
+    "detectee_le": "2026-12-27T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : personnalité sans notoriété en France ; une seule source",
+    "sources": [
+      "https://antigua.news/2026/12/27/cuba-pedro-chavez-industriales-baseball-obituary"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "royaume-uni-deces-mitch-murray-27-12",
+    "titre": "Décès du parolier britannique Mitch Murray",
+    "portee": "international",
+    "detectee_le": "2026-12-27T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : personnalité pas de tout premier plan ; une seule source",
+    "sources": [
+      "https://antigua.news/2026/12/27/mitch-murray-songwriter-dies-at-86"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "france-vigilance-jaune-vent-27-12",
+    "titre": "Vigilance jaune vent dans 5 départements",
+    "portee": "france",
+    "detectee_le": "2026-12-27T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : vigilance jaune, pas rouge",
+    "sources": [
+      "https://www.franceinfo.fr/environnement/meteo/alertes-meteo-et-vigilances/vigilance-jaune-vent-rafales-soutenues-attendues-dans-5-departements-ce-27-decembre-2026_8345759.html"
+    ],
+    "plannerUrls": []
   }
 ]
