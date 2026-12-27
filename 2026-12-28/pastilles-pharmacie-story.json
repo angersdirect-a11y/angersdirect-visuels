@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/bonbons-acidules-colores.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Pharmacies : bonbons et pastilles en sursis",
+ "points": [
+  {
+   "chiffre": "16 mai",
+   "texte": "2027 : dernier jour de vente en pharmacie."
+  },
+  {
+   "chiffre": "Restent",
+   "texte": "les pastilles qui ont le statut de médicament."
+  },
+  {
+   "chiffre": "Ailleurs",
+   "texte": "Toujours en vente en grande surface."
+  }
+ ],
+ "encart": {
+  "label": "À SAVOIR",
+  "texte": "Ces bonbons ne présentent pas de danger, rappelle l'Ordre des pharmaciens."
+ },
+ "logo": "bas"
+}

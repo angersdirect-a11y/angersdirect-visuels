@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/lampadaire-globes-crepuscule.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Sèvremoine : l'éclairage public vu par les élus",
+ "points": [
+  {
+   "chiffre": "-66 %",
+   "texte": "de consommation entre 2018 et 2024, selon la majorité."
+  },
+  {
+   "chiffre": "22h30",
+   "texte": "Allumage prolongé dans un secteur par commune déléguée."
+  },
+  {
+   "chiffre": "Coûts",
+   "texte": "La minorité pose la question de leur arbitrage."
+  }
+ ],
+ "encart": {
+  "label": "ET APRÈS",
+  "texte": "La majorité vise une extinction à 21h là où la lumière n'est pas utile."
+ },
+ "logo": "bas"
+}

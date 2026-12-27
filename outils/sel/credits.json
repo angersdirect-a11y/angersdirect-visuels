@@ -443,5 +443,37 @@
   "page": "https://www.pexels.com/photo/new-years-eve-celebration-5847900/",
   "licence": "Licence Pexels (libre, sans crédit obligatoire)",
   "usage": "2026-12-27/reveillon-amitie-amphitea-verrieres-31-decembre"
+ },
+ "chat-tigre-rue-paves": {
+  "source": "unsplash",
+  "license": "Unsplash License (libre, sans crédit obligatoire)",
+  "page": "https://images.unsplash.com/photo-1557408938-0f220f49bca1",
+  "usage": "2026-12-28/chats-libres"
+ },
+ "smartphone-mains-chemise-blanche": {
+  "source": "unsplash",
+  "license": "Unsplash License (libre, sans crédit obligatoire)",
+  "page": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42",
+  "usage": "2026-12-28/sfr-red"
+ },
+ "lampadaire-globes-crepuscule": {
+  "source": "unsplash",
+  "license": "Unsplash License (libre, sans crédit obligatoire)",
+  "page": "https://images.unsplash.com/photo-1565199975350-a723a63c053f",
+  "usage": "2026-12-28/sevremoine-eclairage"
+ },
+ "bonbons-acidules-colores": {
+  "source": "unsplash",
+  "license": "Unsplash License (libre, sans crédit obligatoire)",
+  "page": "https://images.unsplash.com/photo-1588755821761-a4d1eafe2b19",
+  "usage": "2026-12-28/pastilles-pharmacie"
+ },
+ "lettre-manuscrite-plume": {
+  "source": "photo de couverture de l'article angersdirect.fr",
+  "usage": "2026-12-28/testament"
+ },
+ "angers-chateau-vue-aerienne": {
+  "source": "angersdirect-auto/donnees/telechargements",
+  "usage": "2026-12-28/assurances"
  }
 }

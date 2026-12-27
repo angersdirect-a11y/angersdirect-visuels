@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/chat-tigre-rue-paves.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Angers : qui sont les chats tatoués « VA » ?",
+ "points": [
+  {
+   "chiffre": "VA",
+   "texte": "pour Ville d'Angers : un chat libre, sans maître."
+  },
+  {
+   "chiffre": "2013",
+   "texte": "Premières captures du CASCLAA, l'association qui les suit."
+  },
+  {
+   "chiffre": "4",
+   "texte": "associations dans la convention votée en avril 2026."
+  }
+ ],
+ "encart": {
+  "label": "ADOPTER, AIDER",
+  "texte": "CASCLAA : 07 61 54 17 59"
+ },
+ "logo": "bas"
+}

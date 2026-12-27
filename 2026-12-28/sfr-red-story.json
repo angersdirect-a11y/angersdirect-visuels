@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/smartphone-mains-chemise-blanche.jpg",
+ "credit": "",
+ "rubrique": "ÉCONOMIE",
+ "titre": "Vente de SFR : ce qui attend les clients",
+ "points": [
+  {
+   "chiffre": "RED",
+   "texte": "Tous les clients doivent passer chez Free."
+  },
+  {
+   "chiffre": "SFR",
+   "texte": "Répartis entre Bouygues Telecom, Free et Orange."
+  },
+  {
+   "chiffre": "2027",
+   "texte": "Fin d'année au plus tôt : décision de l'Autorité de la concurrence."
+  }
+ ],
+ "encart": {
+  "label": "POUR L'INSTANT",
+  "texte": "Aucune démarche à faire, et votre numéro sera conservé."
+ },
+ "logo": "bas"
+}

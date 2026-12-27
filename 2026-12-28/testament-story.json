@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/lettre-manuscrite-plume.jpg",
+ "credit": "",
+ "rubrique": "VIE PRATIQUE",
+ "titre": "Testament : les règles pour qu'il soit valable",
+ "points": [
+  {
+   "chiffre": "Seul",
+   "texte": "Tout à la main, sans ordinateur, daté et signé."
+  },
+  {
+   "chiffre": "Notaire",
+   "texte": "Dicté devant deux témoins ou un second notaire."
+  },
+  {
+   "chiffre": "Enfants",
+   "texte": "Une part de l'héritage leur revient toujours."
+  }
+ ],
+ "encart": {
+  "label": "À RETENIR",
+  "texte": "On peut le modifier ou l'annuler à tout moment."
+ },
+ "logo": "bas"
+}

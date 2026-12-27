@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/angers-chateau-vue-aerienne.jpg",
+ "credit": "",
+ "rubrique": "ÉCONOMIE",
+ "titre": "Assurances : les hausses prévues en 2027",
+ "points": [
+  {
+   "chiffre": "+5 %",
+   "texte": "au minimum, et jusqu'à 7,5 % pour l'assurance habitation."
+  },
+  {
+   "chiffre": "+3 %",
+   "texte": "au minimum, et jusqu'à 4,5 % pour l'assurance auto."
+  },
+  {
+   "chiffre": "+7 %",
+   "texte": "environ, en moyenne, pour la mutuelle santé."
+  }
+ ],
+ "encart": {
+  "label": "À ANGERS",
+  "texte": "Contrat habitation de la Ville dès 10,02 € par mois, sous conditions de revenus."
+ },
+ "logo": "bas"
+}
