@@ -14496,5 +14496,54 @@
       "https://newscura.com/global/timeline/2026-12-27"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-ormuz-l-iran-dit-que-deux-petroliers-de-plus-ont-heurte-des-",
+    "titre": "Ormuz : l'Iran dit que deux pétroliers de plus ont heurté des mines, Washington dément",
+    "portee": "international",
+    "detectee_le": "2026-12-27T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite d'un événement déjà examiné, revendication iranienne contestée",
+    "sources": [
+      "https://easternherald.com/2026/12/27/irgc-two-tankers-mines-hormuz-ghanam-southern-route-warning/",
+      "https://report.az/en/region/irgc-reports-explosions-aboard-two-more-tankers-in-strait-of-hormuz"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-cachemire-au-moins-9-morts-dans-des-avalanches-apres-de-fort",
+    "titre": "Cachemire : au moins 9 morts dans des avalanches après de fortes chutes de neige",
+    "portee": "international",
+    "detectee_le": "2026-12-27T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur (suite des avalanches déjà examinées)",
+    "sources": [
+      "https://www.yahoo.com/news/weather-news/articles/least-9-dead-heaviest-snow-143000154.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-nice-un-detenu-meurt-dans-l-incendie-de-sa-cellule",
+    "titre": "Nice : un détenu meurt dans l'incendie de sa cellule",
+    "portee": "france",
+    "detectee_le": "2026-12-27T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.cnews.fr/faits-divers/2026-12-27/nice-un-detenu-de-58-ans-meurt-dans-lincendie-de-sa-cellule-1979620"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-toulouse-nouvelle-fusillade-dans-le-quartier-d-empalot",
+    "titre": "Toulouse : nouvelle fusillade dans le quartier d'Empalot",
+    "portee": "france",
+    "detectee_le": "2026-12-27T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/troisieme-fusillade-en-quatre-jours-autour-d-un-point-de-deal-dans-ce-meme-quartier-de-toulouse-une-passante-blessee-par-ricochet-3472160.html"
+    ],
+    "plannerUrls": []
   }
 ]
