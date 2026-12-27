@@ -14156,5 +14156,29 @@
       "https://sydneytimes.net.au/city-of-sydney-news/major-australian-national-and-global-headlines-as-of-sunday-december-27-2026"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "belgique-automobiliste-tue-facade-27-12",
+    "titre": "Belgique : un automobiliste tué après s'être encastré dans une habitation",
+    "portee": "international",
+    "detectee_le": "2026-12-27T10:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers à l'étranger",
+    "sources": [
+      "https://www.lavenir.net/actu/societe/faitsdivers/2026/12/27/triste-lendemain-de-noel-un-automobiliste-belge-perd-la-vie-apres-setre-encastre-dans-la-facade-dune-habitation-CKF5DN6ECNHKJJAGCKJ5GDGXCA/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "yemen-arabie-saoudite-bilan-9-morts-27-12",
+    "titre": "Yémen / Arabie saoudite : 9 morts dans des attaques houthies et frappes",
+    "portee": "international",
+    "detectee_le": "2026-12-27T10:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : reprise des événements déjà écartés le 26/12 (Riyad, Taiz), aucun fait nouveau majeur ; bilans partiellement non officiels",
+    "sources": [
+      "https://www.khaama.com/yemen-fighting-houthi-saudi-attacks/"
+    ],
+    "plannerUrls": []
   }
 ]
