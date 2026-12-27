@@ -1,0 +1,12 @@
+{
+ "photo": "outils/sel/theatre-silhouettes-rideau-rouge.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Une comédie avant le réveillon aux Ponts-de-Cé",
+ "points": [
+  {"chiffre": "31 déc.", "texte": "« Le tiroir de Woody Allen », par la compagnie Jugaad."},
+  {"chiffre": "18h30", "texte": "Une seule séance, 1h30 de spectacle."},
+  {"chiffre": "15 €", "texte": "Tarif unique, réservation conseillée."}
+ ],
+ "encart": {"label": "PRATIQUE", "texte": "Théâtre des Dames, 4 rue des Dames, Les Ponts-de-Cé. Billets sur HelloAsso ou au 07 68 74 10 04."}
+}
