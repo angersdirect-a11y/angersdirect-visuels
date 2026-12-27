@@ -14325,5 +14325,68 @@
       "https://www.ici.fr/bretagne/cotes-d-armor-22/glomel/il-souffrait-terriblement-cedric-gouagout-lanceur-d-alerte-et-ancien-interimaire-de-la-mine-de-glomel-est-mort-3707648"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-cameroun-yaounde-bousculade-bilan-21",
+    "titre": "Cameroun : au moins 21 morts dans une bousculade à Yaoundé",
+    "portee": "international",
+    "detectee_le": "2026-12-27T16:18:00+01:00",
+    "statut": "proposee",
+    "raison": "fait nouveau majeur : bilan officiel (21 morts, 31 blessés, provisoire) annoncé par les autorités camerounaises, recoupé par plusieurs grands médias ; l'entrée du matin avait été écartée faute de recoupement",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/least-21-killed-cameroon-stadium-144311236.html",
+      "https://www.ouest-france.fr/monde/cameroun/bousculade-avant-un-concert-de-tiakola-au-cameroun-le-bilan-salourdit-a-21-morts-et-31-blesses-a2cb5086-0206-11f2-a58a-82dd8596aa49",
+      "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html",
+      "https://www.boursorama.com/actualite-economique/actualites/cameroun-au-moins-21-morts-apres-une-bousculade-en-marge-du-concert-du-rappeur-francais-tiakola-c6285388f598e86bcf3e4c173af78f22"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-1618-usa-american-dream-mall-tirs",
+    "titre": "États-Unis : tirs et évacuation au centre commercial American Dream (New Jersey)",
+    "portee": "international",
+    "detectee_le": "2026-12-27T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun blessé, faits de la veille",
+    "sources": [
+      "https://abc13.com/story/american-dream-mall-shooting-gunfire-jd-sports-east-rutherford-new-jersey-leads-evacuation-police-say-shooter-not-custody/20199318/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-1618-nepal-crash-helicoptere",
+    "titre": "Népal : quatre morts dans le crash d'un hélicoptère",
+    "portee": "international",
+    "detectee_le": "2026-12-27T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source (article non lisible) ; trop mineur",
+    "sources": [
+      "https://theprint.in/world/four-killed-in-nepal-helicopter-crash/3137431/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-1618-serbie-presidentielle",
+    "titre": "Serbie : élection présidentielle",
+    "portee": "international",
+    "detectee_le": "2026-12-27T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "campagne politique : vote en cours, aucun résultat officiel",
+    "sources": [
+      "https://newscura.com/global/timeline/2026-12-27"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-1618-chine-enquetes-commerce-usa",
+    "titre": "Chine : fin des enquêtes sur les barrières commerciales américaines",
+    "portee": "international",
+    "detectee_le": "2026-12-27T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://newscura.com/global/timeline/2026-12-27"
+    ],
+    "plannerUrls": []
   }
 ]
