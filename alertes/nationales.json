@@ -14059,5 +14059,53 @@
       "https://www.aa.com.tr/en/world/morning-briefing-dec-27-2026/4172144"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-cameroun-yaounde-bousculade-concert",
+    "titre": "Cameroun : bousculade mortelle avant un concert à Yaoundé",
+    "portee": "international",
+    "detectee_le": "2026-12-27T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source : non recoupé par deux grands médias ni par une source officielle",
+    "sources": [
+      "https://1001rss.com/article/4811998-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-le-concert-de-tiakola-a-yaounde"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-liban-chef-militaire-hezbollah-tue",
+    "titre": "Liban : le Hezbollah confirme la mort de son chef militaire",
+    "portee": "international",
+    "detectee_le": "2026-12-27T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://en.protothema.gr/2026/12/27/hezbollah-confirms-its-top-military-commander-was-killed-in-an-israeli-strike-south-of-beirut/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-baltique-il20-intercepte-pologne",
+    "titre": "Baltique : un Il-20 russe intercepté par des chasseurs polonais",
+    "portee": "international",
+    "detectee_le": "2026-12-27T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.euronews.com/2026/12/27/russian-il-20-intercepted-over-baltic-by-polish-jets-from-malbork"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-27-etats-unis-noreaster-tempete",
+    "titre": "États-Unis : tempête nor'easter sur la côte Est pendant les fêtes",
+    "portee": "international",
+    "detectee_le": "2026-12-27T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : intempéries à l'étranger, aucun bilan confirmé",
+    "sources": [
+      "https://www.yahoo.com/news/weather-news/article/a-nasty-noreaster-may-become-a-bomb-cyclone-as-it-batters-holiday-travelers-on-the-i-95-223548639.html"
+    ],
+    "plannerUrls": []
   }
 ]
