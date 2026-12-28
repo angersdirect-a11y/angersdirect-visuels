@@ -14974,5 +14974,41 @@
       "https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/hendaye/un-personne-decede-dans-un-violent-incendie-a-hendaye-3479950"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "meurthe-et-moselle-corps-adolescente-disparue-2026-12-28",
+    "titre": "Meurthe-et-Moselle : un corps retrouvé dans un canal, sans doute celui de l'adolescente disparue",
+    "portee": "france",
+    "detectee_le": "2026-12-28T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional, mineure concernée",
+    "sources": [
+      "https://titrespresse.com/34436292603/soir-europe-info"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "texas-tempetes-un-mort-2026-12-28",
+    "titre": "Texas : des tempêtes font au moins un mort avant les départs en vacances",
+    "portee": "international",
+    "detectee_le": "2026-12-28T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; titre seul consulté",
+    "sources": [
+      "https://www.joplinglobe.com/region/ap-news-summary-at-11-25-a-m-est/article_8bfeb213-556f-58cf-863c-24347f13aea4.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "gaza-bilan-ministere-2026-12-28",
+    "titre": "Gaza : nouveau bilan cumulé du ministère de la Santé",
+    "portee": "international",
+    "detectee_le": "2026-12-28T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "conflit israélo-palestinien",
+    "sources": [
+      "https://titrespresse.com/34440352603/orient-gaza-nombre"
+    ],
+    "plannerUrls": []
   }
 ]
