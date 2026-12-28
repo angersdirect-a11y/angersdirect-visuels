@@ -14815,5 +14815,29 @@
       "https://www.franceinfo.fr/monde/cuba/jamais-l-ingerence-militaire-ne-produit-le-changement-emmanuel-macron-deplore-une-violation-du-droit-international-apres-les-frappes-americaines-a-cuba_8347058.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-bangladesh-retour-hasina-violences-7-morts",
+    "titre": "Bangladesh : au moins 7 morts dans des violences au retour bloqué de Sheikh Hasina",
+    "portee": "international",
+    "detectee_le": "2026-12-28T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite de troubles en cours depuis une semaine ; une seule source, bilan non officiel",
+    "sources": [
+      "https://www.starbeacon.com/region/ap-news-summary-at-7-22-a-m-est/article_9287b7ab-665a-5fd1-88f3-ff926451361e.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-ukraine-kiev-frappes-4-morts",
+    "titre": "Ukraine : quatre morts et des coupures d'électricité à Kiev après des frappes russes",
+    "portee": "international",
+    "detectee_le": "2026-12-28T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade",
+    "sources": [
+      "https://www.starbeacon.com/region/ap-news-summary-at-7-22-a-m-est/article_9287b7ab-665a-5fd1-88f3-ff926451361e.html"
+    ],
+    "plannerUrls": []
   }
 ]
