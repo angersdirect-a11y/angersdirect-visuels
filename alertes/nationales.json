@@ -14924,5 +14924,55 @@
       "https://havanatimes.org/news/international-news-briefs-for-monday-december-28-2026/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1818-cuba-rupture-relations",
+    "titre": "Cuba : La Havane rompt ses relations diplomatiques avec Washington",
+    "portee": "international",
+    "detectee_le": "2026-12-28T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite de l'alerte Cuba déjà proposée à 09h18 (en attente de Valentin) ; décision diplomatique, ni bilan fortement revu ni issue de l'événement",
+    "sources": [
+      "https://fr.apanews.net/diplomacy/la-havane-rompt-ses-relations-diplomatiques-avec-washington-apres-les-frappes-americaines/",
+      "https://fr.qz.com/cuba-severs-diplomatic-ties-us-airstrikes-havana-shipyard-122826",
+      "https://axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1818-moscou-menace-pologne-roumanie",
+    "titre": "Russie : Moscou menace de frapper la Pologne et la Roumanie à cause de leurs radars",
+    "portee": "international",
+    "detectee_le": "2026-12-28T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : menace verbale, aucun fait militaire",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/28/linfo-du-jour-28-decembre-2026-soir"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1818-serbie-saicic-elu",
+    "titre": "Serbie : Radomir Saičić élu président",
+    "portee": "international",
+    "detectee_le": "2026-12-28T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : élection étrangère à faible impact en France, résultat officiel non consulté (déjà écarté à 08h18)",
+    "sources": [
+      "https://fr.euronews.com/video/2026/12/28/linfo-du-jour-28-decembre-2026-soir"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1818-hendaye-incendie",
+    "titre": "Hendaye : un mort dans un incendie",
+    "portee": "france",
+    "detectee_le": "2026-12-28T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional",
+    "sources": [
+      "https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/hendaye/un-personne-decede-dans-un-violent-incendie-a-hendaye-3479950"
+    ],
+    "plannerUrls": []
   }
 ]
