@@ -15046,5 +15046,41 @@
       "https://www.usnews.com/news/world/articles/2026-12-28/gunmen-kill-at-least-18-in-nigeria-village-lawmaker-and-residents-say"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-2318-doyenne-francais-dellamonica",
+    "titre": "France : mort de la doyenne des Français à 114 ans au Vésinet",
+    "portee": "france",
+    "detectee_le": "2026-12-28T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas une personnalité de tout premier plan ; une seule source lue",
+    "sources": [
+      "https://www.titrespresse.com/34450072603/tf1-jt-semaine"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-2318-cyberattaque-cadastre",
+    "titre": "Cyberattaque contre le service en ligne du plan cadastral, annonce Bercy",
+    "portee": "france",
+    "detectee_le": "2026-12-28T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : intrusion des 23-24 décembre, faible impact grand public ; une seule source lue",
+    "sources": [
+      "https://www.titrespresse.com/34450072603/tf1-jt-semaine"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-2318-cuba-trump-pas-termine",
+    "titre": "Cuba : Trump affirme « Nous n'en avons pas terminé »",
+    "portee": "international",
+    "detectee_le": "2026-12-28T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite de l'alerte Cuba déjà proposée à 09h18, déclaration sans fait nouveau majeur",
+    "sources": [
+      "https://www.titrespresse.com/34450072603/tf1-jt-semaine"
+    ],
+    "plannerUrls": []
   }
 ]
