@@ -14569,5 +14569,41 @@
       "https://actu.orange.fr/societe/fait-divers/herault-une-fillette-de-6-ans-meurt-apres-avoir-chute-d-un-manege-dans-un-marche-de-noel-6medias-CNT000002ujl9P.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-0718-ukraine-zaporijia-frappe-3-morts",
+    "titre": "Ukraine : trois morts dans une frappe russe à Zaporijia",
+    "portee": "international",
+    "detectee_le": "2026-12-28T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade (même choix que les jours précédents)",
+    "sources": [
+      "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-trois-personnes-tuees-dans-une-frappe-russe-a-zaporijia-au-cours-de-la-nuit_6825724_3210.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-0718-usa-lathrop-temple-sikh-fusillade",
+    "titre": "Californie : fusillade dans un temple sikh à Lathrop, au moins six hospitalisés",
+    "portee": "international",
+    "detectee_le": "2026-12-28T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun mort annoncé, fait divers à l'étranger ; une seule source",
+    "sources": [
+      "https://www.yahoo.com/news/us/articles/multiple-hospitalized-shooting-california-sikh-034531309.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-0718-cuba-renforcement-militaire-us",
+    "titre": "Cuba : renforcement militaire américain, crainte d'une frappe",
+    "portee": "international",
+    "detectee_le": "2026-12-28T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : montée de tension sans action militaire confirmée (déjà écarté le 27/12)",
+    "sources": [
+      "https://www.yahoo.com/news/politics/articles/u-military-buildup-near-cuba-133842037.html"
+    ],
+    "plannerUrls": []
   }
 ]
