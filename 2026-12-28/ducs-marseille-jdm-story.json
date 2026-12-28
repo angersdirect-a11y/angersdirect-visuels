@@ -1,0 +1,18 @@
+{
+ "sport": "hockey",
+ "competition": "Ligue Magnus",
+ "journee": "25e journée",
+ "dom": {
+  "nom": "Ducs d'Angers",
+  "logo": ""
+ },
+ "ext": {
+  "nom": "Spartiates de Marseille",
+  "logo": ""
+ },
+ "date": "LUNDI 28 DÉCEMBRE",
+ "heure": "20 H 30",
+ "stade": "Angers IceParc",
+ "diffusion": "",
+ "type": "jdm_story"
+}
