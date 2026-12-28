@@ -1,0 +1,30 @@
+{
+ "sport": "hockey",
+ "competition": "Ligue Magnus",
+ "journee": "25e journée",
+ "dom": {
+  "nom": "Ducs d'Angers",
+  "logo": ""
+ },
+ "ext": {
+  "nom": "Spartiates de Marseille",
+  "logo": ""
+ },
+ "score": [
+  6,
+  3
+ ],
+ "buteurs_dom": [
+  "J. Charbonneau (2)",
+  "S. Tavernier (2)",
+  "V. Llorca",
+  "R. Duke"
+ ],
+ "buteurs_ext": [
+  "B. MacIntyre",
+  "A. Gradin",
+  "A. Nilsson"
+ ],
+ "pied": "Toute l'actu angevine sur angersdirect.fr",
+ "type": "score_story"
+}
