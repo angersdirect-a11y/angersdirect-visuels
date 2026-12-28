@@ -14912,5 +14912,17 @@
       "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1718-bangladesh-hasina-entree-refusee",
+    "titre": "Bangladesh : Sheikh Hasina dit s'être vu refuser l'entrée dans le pays",
+    "portee": "international",
+    "detectee_le": "2026-12-28T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite de troubles déjà écartés, déclaration de l'intéressée ; une seule source",
+    "sources": [
+      "https://havanatimes.org/news/international-news-briefs-for-monday-december-28-2026/"
+    ],
+    "plannerUrls": []
   }
 ]
