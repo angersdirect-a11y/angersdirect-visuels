@@ -15010,5 +15010,29 @@
       "https://titrespresse.com/34440352603/orient-gaza-nombre"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-2018-ukraine-kharkiv-frappe-4-morts",
+    "titre": "Ukraine : une frappe russe fait quatre morts dans la région de Kharkiv",
+    "portee": "international",
+    "detectee_le": "2026-12-28T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade",
+    "sources": [
+      "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-une-frappe-russe-fait-quatre-morts-dans-la-region-de-kharkiv_8347544.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-2018-ouzbekistan-second-seisme",
+    "titre": "Ouzbékistan : un deuxième séisme ressenti en une journée",
+    "portee": "international",
+    "detectee_le": "2026-12-28T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun bilan ; une seule source",
+    "sources": [
+      "https://zamin.uz/fr/ouzbekistan/231107-un-deuxieme-seisme-ressenti-en-une-journee-en-ouzbekistan.html"
+    ],
+    "plannerUrls": []
   }
 ]
