@@ -14875,5 +14875,42 @@
       "https://www.news4jax.com/news/world/2026/12/28/gunmen-kill-at-least-8-in-christmas-day-attack-on-mozambique-market-police-say/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1618-leverkusen-deux-morts",
+    "titre": "Leverkusen : le bilan de l'effondrement passe à deux morts",
+    "portee": "international",
+    "detectee_le": "2026-12-28T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite de l'alerte Leverkusen déjà proposée à 08h18, bilan pas fortement revu (2 morts)",
+    "sources": [
+      "https://www.europe1.fr/international/allemagne-effondrement-dun-immeuble-deux-morts-et-des-personnes-portees-disparues-1264477",
+      "https://www.lapresse.ca/international/europe/2026-12-28/allemagne/deux-morts-apres-l-effondrement-d-un-immeuble.php"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1618-dijon-pretres-accident",
+    "titre": "Côte-d'Or : deux prêtres meurent dans un accident de voiture",
+    "portee": "france",
+    "detectee_le": "2026-12-28T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional ; une seule source",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/cote-d-or/dijon/deux-pretres-dont-le-cure-de-la-cathedrale-de-dijon-decedent-dans-un-accident-de-voiture-c-est-un-coup-tres-dur-3472427.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1618-cuba-suites",
+    "titre": "Frappe américaine sur Cuba : suites",
+    "portee": "international",
+    "detectee_le": "2026-12-28T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite de l'alerte Cuba déjà proposée à 09h18, aucun fait nouveau majeur ni bilan officiel",
+    "sources": [
+      "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+    ],
+    "plannerUrls": []
   }
 ]
