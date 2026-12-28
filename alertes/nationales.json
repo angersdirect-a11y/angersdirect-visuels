@@ -14679,5 +14679,20 @@
    "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
   ],
   "plannerUrls": []
+ },
+ {
+  "id": "2026-12-28-cuba-frappe-americaine-la-havane",
+  "titre": "Cuba : les États-Unis frappent un site militaire du port de La Havane",
+  "portee": "international",
+  "detectee_le": "2026-12-28T09:18:00+01:00",
+  "statut": "proposee",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+   "https://ouest-france.fr/monde/cuba/direct-cuba-donald-trump-annonce-que-les-etats-unis-ont-frappe-une-installation-militaire-a-la-havane-4f47cd63-bd03-408e-85f4-d30fe2173a68",
+   "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+   "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "https://www.france24.com/fr/am%C3%A9riques/20261228-en-direct-trump-annonce-avoir-lanc%C3%A9-frappe-pr%C3%A9cision-la-havane-cuba"
+  ],
+  "plannerUrls": []
  }
 ]

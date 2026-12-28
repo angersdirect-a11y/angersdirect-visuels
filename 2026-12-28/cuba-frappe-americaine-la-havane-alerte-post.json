@@ -1,0 +1,20 @@
+{
+ "modele": "info",
+ "tag": "INTERNATIONAL",
+ "titre": "Cuba : les États-Unis frappent un site militaire du port de La Havane",
+ "format": "post",
+ "blocs": [
+  {
+   "label": "QUOI",
+   "texte": "Une frappe américaine vise une installation militaire et un chantier naval"
+  },
+  {
+   "label": "OÙ ET QUAND",
+   "texte": "Port de La Havane, frappe annoncée lundi matin par Donald Trump"
+  },
+  {
+   "label": "ET APRÈS",
+   "texte": "Washington menace d’une attaque plus puissante si Cuba riposte"
+  }
+ ]
+}
