@@ -15034,5 +15034,17 @@
       "https://zamin.uz/fr/ouzbekistan/231107-un-deuxieme-seisme-ressenti-en-une-journee-en-ouzbekistan.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-2118-nigeria-village-18-morts",
+    "titre": "Nigeria : au moins 18 morts dans l'attaque d'un village",
+    "portee": "international",
+    "detectee_le": "2026-12-28T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source (article non lisible)",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-28/gunmen-kill-at-least-18-in-nigeria-village-lawmaker-and-residents-say"
+    ],
+    "plannerUrls": []
   }
 ]
