@@ -14791,5 +14791,29 @@
       "https://www.rozanaspokesman.com/news/haryana/281226/four-killed-in-early-morning-crash-near-ambalas-barara.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1318-nigeria-bauchi-bousculade-12-morts",
+    "titre": "Nigeria : une troisième bousculade de Noël fait 12 morts à Bauchi",
+    "portee": "international",
+    "detectee_le": "2026-12-28T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faits publiés avant 05h, hors fenêtre de 3 heures ; une seule source lue",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1318-cuba-macron-reaction",
+    "titre": "Cuba : Emmanuel Macron dénonce une violation du droit international",
+    "portee": "international",
+    "detectee_le": "2026-12-28T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite de l'alerte Cuba déjà proposée à 09h18, réaction sans fait nouveau majeur",
+    "sources": [
+      "https://www.franceinfo.fr/monde/cuba/jamais-l-ingerence-militaire-ne-produit-le-changement-emmanuel-macron-deplore-une-violation-du-droit-international-apres-les-frappes-americaines-a-cuba_8347058.html"
+    ],
+    "plannerUrls": []
   }
 ]
