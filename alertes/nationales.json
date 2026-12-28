@@ -14839,5 +14839,41 @@
       "https://www.starbeacon.com/region/ap-news-summary-at-7-22-a-m-est/article_9287b7ab-665a-5fd1-88f3-ff926451361e.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1518-yemen-taiz-marche-frappe-12-morts",
+    "titre": "Yémen : au moins 12 morts dans une frappe sur un marché de Taïz",
+    "portee": "international",
+    "detectee_le": "2026-12-28T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur (frappe de la veille, auteur contesté, bilan non indépendant)",
+    "sources": [
+      "https://www.news4jax.com/news/world/2026/12/28/12-killed-in-airstrike-at-yemeni-market-and-other-mideast-news/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1518-valence-drome-fusillade-1-mort",
+    "titre": "Valence (Drôme) : un mort dans une fusillade à Fontbarlettes",
+    "portee": "france",
+    "detectee_le": "2026-12-28T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur (fait divers de la veille)",
+    "sources": [
+      "https://www.ouest-france.fr/faits-divers/fusillade/valence-une-fusillade-fait-un-mort-trois-personnes-interpellees-et-placees-en-garde-a-vue-40e6b586-02a6-11f2-a58a-82dd8596aa49"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1518-mozambique-marche-attaque-8-morts",
+    "titre": "Mozambique : au moins 8 morts dans une attaque sur un marché le jour de Noël",
+    "portee": "international",
+    "detectee_le": "2026-12-28T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur (événement du 25 décembre)",
+    "sources": [
+      "https://www.news4jax.com/news/world/2026/12/28/gunmen-kill-at-least-8-in-christmas-day-attack-on-mozambique-market-police-say/"
+    ],
+    "plannerUrls": []
   }
 ]
