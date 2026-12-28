@@ -14731,5 +14731,29 @@
       "https://www.ouest-france.fr/monde/cuba/direct-cuba-donald-trump-annonce-que-les-etats-unis-ont-frappe-une-installation-militaire-a-la-havane-4f47cd63-bd03-408e-85f4-d30fe2173a68"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1118-leverkusen-un-mort",
+    "titre": "Allemagne : un mort confirmé dans l'effondrement d'un immeuble à Leverkusen",
+    "portee": "international",
+    "detectee_le": "2026-12-28T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite de l'alerte Leverkusen déjà proposée à 08h18 (en attente de Valentin), bilan pas fortement revu (1 mort, une dizaine de disparus selon la ville)",
+    "sources": [
+      "https://www.lematin.ch/story/allemagne-un-immeuble-s-effondre-un-mort-des-personnes-piegees-103692641"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-1118-afghanistan-seisme-m52",
+    "titre": "Afghanistan : séisme de magnitude 5,2, ressenti en Ouzbékistan",
+    "portee": "international",
+    "detectee_le": "2026-12-28T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun bilan de victimes ; une seule source",
+    "sources": [
+      "https://zamin.uz/fr/ouzbekistan/231016-un-seisme-de-magnitude-5-2-en-afghanistan-egalement-ressenti-en-ouzbekistan.html"
+    ],
+    "plannerUrls": []
   }
 ]
