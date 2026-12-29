@@ -15168,5 +15168,41 @@
       "https://newscord.org/article/building-collapses-toward-istanbul-highway-during-demolition-no-injuries-reporte--Story_20261228_BuildinginIstanbulco106167ed"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-1218-ukraine-nord-est-frappes-3-morts",
+    "titre": "Frappes russes dans le nord-est de l'Ukraine, 3 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-29T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-1218-cuba-ue-slovaquie-chine",
+    "titre": "Cuba : réactions internationales (Chine, UE, Slovaquie)",
+    "portee": "international",
+    "detectee_le": "2026-12-29T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite de l'alerte Cuba déjà proposée le 28/12 à 09h18, réactions sans fait nouveau majeur",
+    "sources": [
+      "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-1218-nigeria-owerri-avion-4-morts",
+    "titre": "Crash d'avion à Owerri (Nigeria), 4 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-29T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source, date non confirmée",
+    "sources": [
+      "https://von.gov.ng/breaking-news-four-dead-one-survives-owerri-plane-crash/"
+    ],
+    "plannerUrls": []
   }
 ]
