@@ -15324,5 +15324,77 @@
       "https://www.ici.fr/auvergne-rhone-alpes/puy-de-dome-63/menat/un-mort-et-quatre-blesses-graves-dans-un-accident-a-menat-dans-le-puy-de-dome-6089340"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "tgv-passagers-bloques-nuit-29-12",
+    "titre": "TGV : des passagers bloqués toute la nuit",
+    "portee": "france",
+    "detectee_le": "2026-12-29T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : incident ferroviaire ponctuel, pas de paralysie nationale ; une seule source",
+    "sources": [
+      "https://www.franceinfo.fr/replay-jt/france-2/13-heures/des-heures-et-des-heures-sans-la-clim-sans-les-toilettes-des-passagers-bloques-toute-la-nuit-dans-un-tgv_8348561.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "espagne-feijoo-charge-gouvernement-29-12",
+    "titre": "Espagne : Felipe VI charge Feijóo de former un gouvernement",
+    "portee": "international",
+    "detectee_le": "2026-12-29T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : politique étrangère, pas un événement majeur pour la France",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "migrants-espagne-bilan-2026-ong",
+    "titre": "Plus de 5 700 migrants morts en route vers l'Espagne en 2026",
+    "portee": "international",
+    "detectee_le": "2026-12-29T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source : bilan annuel d'une ONG, non officiel, pas une breaking news",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/29/over-5700-migrants-died-trying-to-reach-spain-in-2026-caminando-fronteras-says"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "cuba-poutine-solidarite-29-12",
+    "titre": "Cuba : Poutine exprime sa solidarité après les frappes américaines",
+    "portee": "international",
+    "detectee_le": "2026-12-29T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite de l'alerte Cuba déjà proposée le 28/12 à 09h18, réaction sans fait nouveau majeur",
+    "sources": [
+      "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "finlande-radar-anti-drones-29-12",
+    "titre": "Finlande : achat d'un radar anti-drones après un missile russe égaré",
+    "portee": "international",
+    "detectee_le": "2026-12-29T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : décision d'équipement, aucun fait militaire nouveau",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "nord-bavay-accident-mortel-29-12",
+    "titre": "Nord : accident mortel près de Bavay",
+    "portee": "france",
+    "detectee_le": "2026-12-29T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional ; une seule source",
+    "sources": [
+      "https://www.titrespresse.com/34512422603/bavay-accident-route"
+    ],
+    "plannerUrls": []
   }
 ]
