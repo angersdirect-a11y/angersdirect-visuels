@@ -7,7 +7,7 @@
  "blocs": [
   {
    "label": "OÙ",
-   "texte": "Entre Le Plessis-Grammoire et Verrières-en-Anjou"
+   "texte": "La Croix-Mercier, entre Le Plessis-Grammoire et Saint-Barthélemy-d'Anjou"
   },
   {
    "label": "QUAND",
@@ -19,7 +19,7 @@
   },
   {
    "label": "SUR PLACE",
-   "texte": "Les sapeurs-pompiers interviennent, prudence dans le secteur"
+   "texte": "Les sapeurs-pompiers sont intervenus"
   }
  ],
  "format": "story"
