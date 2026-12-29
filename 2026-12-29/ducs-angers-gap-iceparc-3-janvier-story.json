@@ -1,0 +1,12 @@
+{
+ "photo": "outils/photos/ducs-marseille-2026-12-28-engagement.jpg",
+ "credit": "",
+ "rubrique": "SPORT",
+ "titre": "Ducs - Gap, premier match de 2027 à l'IceParc",
+ "points": [
+  {"chiffre": "3 janv.", "texte": "Dimanche, première mise au jeu à 16h30"},
+  {"chiffre": "6-3", "texte": "La victoire des Ducs contre Marseille, lundi 28 décembre"},
+  {"chiffre": "30 déc.", "texte": "Avant Gap, un déplacement à Cergy-Pontoise mercredi à 20h30"}
+ ],
+ "encart": {"label": "PRATIQUE", "texte": "IceParc, avenue de la Constitution à Angers. Billets sur le site des Ducs."}
+}

@@ -1,0 +1,12 @@
+{
+ "photo": "outils/photos/marche-etal-legumes-camion.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "Deux marchés en plus pour le réveillon",
+ "points": [
+  {"chiffre": "31 déc.", "texte": "Jeudi, veille du jour de l'an"},
+  {"chiffre": "Leclerc", "texte": "Le marché de la place Leclerc se tient exceptionnellement"},
+  {"chiffre": "La Fayette", "texte": "Même chose pour le marché de la place La Fayette"}
+ ],
+ "encart": {"label": "BON À SAVOIR", "texte": "Les commerçants viennent selon leurs disponibilités : l'offre peut être bien plus réduite qu'un mercredi ou un samedi."}
+}

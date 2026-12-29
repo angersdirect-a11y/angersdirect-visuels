@@ -482,5 +482,13 @@
   "license": "Unsplash License (libre, sans crédit obligatoire)",
   "page": "https://unsplash.com/photos/SoT4-mZhyhE",
   "usage": "2026-12-28/assurances-v2, photo envoyée par la rédaction"
+ },
+ "marche-etal-legumes-camion": {
+  "source": "pexels",
+  "page": "https://www.pexels.com/photo/local-farmer-s-market-in-grignan-france-39788348/",
+  "author": "Pexels (photo 39788348)",
+  "licence": "Pexels License",
+  "fichier": "outils/photos/marche-etal-legumes-camion.jpg",
+  "usage": "2026-12-29/marches-exceptionnels-31-decembre-angers"
  }
 }
