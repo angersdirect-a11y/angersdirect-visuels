@@ -1,0 +1,29 @@
+{
+ "photo": "outils/photos/boites-paracetamol.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Le paracétamol en chiffres",
+ "points": [
+  {
+   "chiffre": "430 M",
+   "texte": "Plus de 430 millions de boîtes vendues par an en France."
+  },
+  {
+   "chiffre": "6",
+   "texte": "Un peu plus de six boîtes par habitant, bébés compris."
+  },
+  {
+   "chiffre": "15 000 t",
+   "texte": "La capacité annuelle de l'usine de Roussillon, en Isère."
+  },
+  {
+   "chiffre": "2027",
+   "texte": "Premières boîtes au principe actif français en juillet."
+  }
+ ],
+ "encart": {
+  "label": "À NE PAS DÉPASSER",
+  "texte": "3 g par jour sans avis médical, pour un adulte de plus de 50 kg."
+ },
+ "logo": "bas"
+}
