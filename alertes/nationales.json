@@ -15216,5 +15216,41 @@
       "https://www.yahoo.com/news/world/articles/gunmen-kill-least-34-people-103019056.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-1418-californie-temple-sikh-fusillade",
+    "titre": "États-Unis : fusillade dans un temple sikh en Californie",
+    "portee": "international",
+    "detectee_le": "2026-12-29T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : blessés sans bilan officiel, date non confirmée ; titre seul consulté",
+    "sources": [
+      "https://www.yahoo.com/news/us/articles/6-people-hospitalized-shooting-northern-043052337.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-1418-limoges-accident-camion",
+    "titre": "Haute-Vienne : accident mortel près de Limoges",
+    "portee": "france",
+    "detectee_le": "2026-12-29T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional ; une seule source",
+    "sources": [
+      "https://www.titrespresse.com/34499292603/limoges-haute-vienne"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-1418-bretagne-risque-tempete-nouvel-an",
+    "titre": "Bretagne : risque de tempête pour le Nouvel An",
+    "portee": "france",
+    "detectee_le": "2026-12-29T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : prévision, aucune vigilance rouge nationale ; une seule source",
+    "sources": [
+      "https://www.titrespresse.com/34496252603/bretagne-nouvel-cotes"
+    ],
+    "plannerUrls": []
   }
 ]
