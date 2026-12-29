@@ -15082,5 +15082,30 @@
       "https://www.titrespresse.com/34450072603/tf1-jt-semaine"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-0718-cuba-conseil-securite-onu",
+    "titre": "Cuba : réunion d'urgence du Conseil de sécurité de l'ONU après les frappes américaines",
+    "portee": "international",
+    "detectee_le": "2026-12-29T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite de l'alerte Cuba déjà proposée le 28/12 à 09h18, aucun fait nouveau majeur ni bilan officiel",
+    "sources": [
+      "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+      "https://news.sbs.co.kr/english/article.do?news_id=N1008914312"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-0718-deces-bobby-kerr",
+    "titre": "Décès de Bobby Kerr, ancien capitaine de Sunderland",
+    "portee": "international",
+    "detectee_le": "2026-12-29T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas une personnalité de tout premier plan ; une seule source",
+    "sources": [
+      "https://dailydigest.com/archive/2026/12/29/"
+    ],
+    "plannerUrls": []
   }
 ]
