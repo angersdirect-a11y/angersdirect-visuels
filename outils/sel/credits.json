@@ -490,5 +490,17 @@
   "licence": "Pexels License",
   "fichier": "outils/photos/marche-etal-legumes-camion.jpg",
   "usage": "2026-12-29/marches-exceptionnels-31-decembre-angers"
+ },
+ "sapin-neige-guirlande-rue": {
+  "source": "pexels",
+  "page": "https://www.pexels.com/photo/falling-christmas-tree-on-pathway-631954/",
+  "licence": "Licence Pexels (libre, sans crédit obligatoire)",
+  "usage": "2026-12-29/collecte-sapins-angers-huit-points-25-janvier"
+ },
+ "theatre-belle-epoque-loge": {
+  "source": "pexels",
+  "page": "https://www.pexels.com/photo/inside-a-musical-theater-8994700/",
+  "licence": "Licence Pexels (libre, sans crédit obligatoire)",
+  "usage": "2026-12-29/grande-bartholomee-folies-angevines-2-3-janvier"
  }
 }

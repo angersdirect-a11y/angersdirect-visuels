@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/sapin-neige-guirlande-rue.jpg",
+ "credit": "",
+ "rubrique": "ENVIRONNEMENT",
+ "titre": "Où déposer son sapin ?",
+ "points": [
+  {
+   "chiffre": "7 sites",
+   "texte": "Lorraine, Ney, Justices, Fraternité, Marcel-Vigne, La Madeleine, parvis du Quai"
+  },
+  {
+   "chiffre": "4 janv.",
+   "texte": "Le Ralliement s'ajoute, après le marché de Noël"
+  },
+  {
+   "chiffre": "25 janv.",
+   "texte": "Dernier jour pour déposer son sapin"
+  }
+ ],
+ "encart": {
+  "label": "BON À SAVOIR",
+  "texte": "Sapin naturel uniquement, sans décoration, sans neige artificielle ni sac. Il finira en paillage."
+ }
+}

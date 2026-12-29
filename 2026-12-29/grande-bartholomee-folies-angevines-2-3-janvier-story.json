@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/theatre-belle-epoque-loge.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "La Grande Bartholomée se fait attendre",
+ "points": [
+  {
+   "chiffre": "2 janv.",
+   "texte": "Samedi, séance à 20h"
+  },
+  {
+   "chiffre": "3 janv.",
+   "texte": "Dimanche, séance à 16h"
+  },
+  {
+   "chiffre": "1h20",
+   "texte": "D'humour musical, pour toute la famille"
+  },
+  {
+   "chiffre": "10-18 €",
+   "texte": "Réservation conseillée"
+  }
+ ],
+ "encart": {
+  "label": "OÙ ?",
+  "texte": "Les Folies Angevines, 6 avenue Montaigne, à Angers"
+ }
+}
