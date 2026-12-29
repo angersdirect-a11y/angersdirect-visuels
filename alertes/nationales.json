@@ -15204,5 +15204,17 @@
       "https://von.gov.ng/breaking-news-four-dead-one-survives-owerri-plane-crash/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-mozambique-niassa-attaque-eglise",
+    "titre": "Mozambique : au moins 34 morts dans l'attaque d'une église (Niassa)",
+    "portee": "international",
+    "detectee_le": "2026-12-29T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source (bilan d'une ONG, non officiel), attaque du 20 décembre",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/gunmen-kill-least-34-people-103019056.html"
+    ],
+    "plannerUrls": []
   }
 ]
