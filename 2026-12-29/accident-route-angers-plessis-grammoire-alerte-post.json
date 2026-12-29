@@ -1,0 +1,22 @@
+{
+ "modele": "trafic",
+ "photo": "2026-12-29/accident-route-angers-plessis-grammoire-photo.jpg",
+ "cadrage": "42% 50%",
+ "tag": "ALERTE · ACCIDENT",
+ "titre": "Une voiture sur le toit route\u00a0d'Angers",
+ "blocs": [
+  {
+   "label": "OÙ",
+   "texte": "Entre Le Plessis-Grammoire et Verrières-en-Anjou"
+  },
+  {
+   "label": "QUAND",
+   "texte": "Mardi 29 décembre, vers 13h"
+  },
+  {
+   "label": "BILAN",
+   "texte": "L'occupant de la voiture est sain et sauf"
+  }
+ ],
+ "format": "post"
+}
