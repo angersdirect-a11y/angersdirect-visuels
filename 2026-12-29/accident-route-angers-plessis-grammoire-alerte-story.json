@@ -1,9 +1,9 @@
 {
  "modele": "trafic",
- "photo": "2026-12-29/accident-route-angers-plessis-grammoire-photo.jpg",
- "cadrage": "42% 50%",
+ "photo": "2026-12-29/accident-route-angers-plessis-grammoire-pompiers-photo.jpg",
+ "cadrage": "45% 50%",
  "tag": "ALERTE · ACCIDENT",
- "titre": "Une voiture sur le toit route\u00a0d'Angers",
+ "titre": "Une voiture sur le toit route d'Angers",
  "blocs": [
   {
    "label": "OÙ",
@@ -18,8 +18,8 @@
    "texte": "L'occupant de la voiture est sain et sauf"
   },
   {
-   "label": "CIRCULATION",
-   "texte": "Véhicule et débris sur la chaussée : prudence dans le secteur"
+   "label": "SUR PLACE",
+   "texte": "Les sapeurs-pompiers interviennent, prudence dans le secteur"
   }
  ],
  "format": "story"
