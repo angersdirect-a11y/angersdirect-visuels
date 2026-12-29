@@ -15107,5 +15107,41 @@
       "https://dailydigest.com/archive/2026/12/29/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-0818-ormuz-trois-petroliers-mines",
+    "titre": "Ormuz : l'Iran dit que trois pétroliers ont heurté des mines",
+    "portee": "international",
+    "detectee_le": "2026-12-29T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite d'un événement déjà examiné, revendication iranienne seule, aucune victime signalée ni confirmation indépendante",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-0818-usa-tempete-cote-est-morts",
+    "titre": "États-Unis : tempête sur la côte Est, plusieurs morts",
+    "portee": "international",
+    "detectee_le": "2026-12-29T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : intempérie à l'étranger, bilan non lu (article non lisible) ; une seule source",
+    "sources": [
+      "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-0818-ethiopie-soudan-102-civils",
+    "titre": "Frontière Éthiopie-Soudan : un groupe rebelle revendique 102 civils tués",
+    "portee": "international",
+    "detectee_le": "2026-12-29T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "une seule source : revendication d'une partie, bilan non officiel",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163"
+    ],
+    "plannerUrls": []
   }
 ]
