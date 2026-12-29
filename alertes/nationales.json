@@ -15143,5 +15143,30 @@
       "https://www.aa.com.tr/en/world/morning-briefing-dec-29-2026/4174163"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-1118-nigeria-camion-41-morts",
+    "titre": "Nigeria : un accident de camion fait au moins 41 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-29T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas d'impact en France, une seule source lisible",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-29/truck-crash-kills-at-least-41-in-nigeria"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-28-istanbul-immeuble-demolition-autoroute",
+    "titre": "Istanbul : un immeuble en démolition s'effondre vers une autoroute",
+    "portee": "international",
+    "detectee_le": "2026-12-29T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun blessé signalé, faits du 28/12",
+    "sources": [
+      "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition",
+      "https://newscord.org/article/building-collapses-toward-istanbul-highway-during-demolition-no-injuries-reporte--Story_20261228_BuildinginIstanbulco106167ed"
+    ],
+    "plannerUrls": []
   }
 ]
