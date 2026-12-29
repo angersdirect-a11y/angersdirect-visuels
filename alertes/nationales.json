@@ -15450,7 +15450,7 @@
   "titre": "Leverkusen : quatre morts, une enquête vise un habitant",
   "portee": "international",
   "detectee_le": "2026-12-29T21:18:00+01:00",
-  "statut": "maj",
+  "statut": "proposee",
   "mise_a_jour_de": "2026-12-28-leverkusen-immeuble-effondre",
   "raison": "MISE À JOUR proposée à Valentin (statut proposee) : bilan passé à 4 morts, enquête du parquet de Cologne pour explosion volontaire présumée",
   "sources": [
@@ -15459,7 +15459,8 @@
    "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101596586/hauseinsturz-in-leverkusen-schwerer-verdacht-wird-laut-opfer-zahl-steigt.html",
    "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"
   ],
-  "plannerUrls": []
+  "plannerUrls": [],
+  "type": "maj"
  },
  {
   "id": "2026-12-29-2118-ukraine-russie-:-éch",
