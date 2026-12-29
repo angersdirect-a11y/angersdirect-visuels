@@ -15252,5 +15252,77 @@
       "https://www.titrespresse.com/34496252603/bretagne-nouvel-cotes"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-1818-cuba-guterres-droit-international",
+    "titre": "Cuba : Guterres juge les frappes américaines contraires au droit international",
+    "portee": "international",
+    "detectee_le": "2026-12-29T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite de l'alerte Cuba déjà proposée le 28/12 à 09h18, réaction sans fait nouveau majeur",
+    "sources": [
+      "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-1818-ukraine-zelensky-attaque-avant-treve",
+    "titre": "Ukraine : Zelensky redoute une attaque massive avant la trêve du Nouvel An",
+    "portee": "international",
+    "detectee_le": "2026-12-29T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : avertissement, aucun fait militaire",
+    "sources": [
+      "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-1818-paraguay-crue-record",
+    "titre": "Paraguay : crue record du fleuve, évacuations",
+    "portee": "international",
+    "detectee_le": "2026-12-29T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun bilan humain ; une seule source",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-1818-ormuz-drone-marin-indien",
+    "titre": "Ormuz : un marin indien tué par une frappe de drone",
+    "portee": "international",
+    "detectee_le": "2026-12-29T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source",
+    "sources": [
+      "https://afreeque.com/fr/news/un-marin-tue-par-une-frappe-de-drone-dans-le-detroit-d-ormuz"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-1818-californie-seisme-3-1",
+    "titre": "Californie : séisme de magnitude 3,1 au large de Redondo Beach",
+    "portee": "international",
+    "detectee_le": "2026-12-29T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun dégât",
+    "sources": [
+      "https://nypost.com/2026/12/29/us-news/preliminary-3-1-earthquake-hits-off-coast-of-redondo-beach/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-1818-menat-accident-1-mort",
+    "titre": "Puy-de-Dôme : un mort et quatre blessés graves dans un accident à Menat",
+    "portee": "france",
+    "detectee_le": "2026-12-29T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional ; une seule source",
+    "sources": [
+      "https://www.ici.fr/auvergne-rhone-alpes/puy-de-dome-63/menat/un-mort-et-quatre-blesses-graves-dans-un-accident-a-menat-dans-le-puy-de-dome-6089340"
+    ],
+    "plannerUrls": []
   }
 ]
