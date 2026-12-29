@@ -15509,5 +15509,17 @@
       "https://www.ouest-france.fr/faits-divers/accidents/en-vendee-les-pompiers-prennent-en-charge-neuf-victimes-dans-une-collision-entre-une-voiture-et-un-minibus-5b87e1a4-03a9-11f2-9efb-48a3d252f214"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-29-2318-yemen-mokha-frappe-35-morts",
+    "titre": "Yémen : frappe saoudienne sur Mokha, au moins 35 morts selon les Houthis",
+    "portee": "international",
+    "detectee_le": "2026-12-29T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, frappe du 28/12, bilan des seuls Houthis non vérifié",
+    "sources": [
+      "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html"
+    ],
+    "plannerUrls": []
   }
 ]
