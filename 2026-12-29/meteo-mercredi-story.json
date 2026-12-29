@@ -1,0 +1,22 @@
+{
+ "type": "meteo_story",
+ "jour": "Mercredi 30 décembre",
+ "creneaux": [
+  {
+   "label": "Matin",
+   "icone": "nuage",
+   "temp": 11
+  },
+  {
+   "label": "Après-midi",
+   "icone": "pluie",
+   "temp": 11
+  },
+  {
+   "label": "Soir",
+   "icone": "eclaircies",
+   "temp": 9
+  }
+ ],
+ "bas": "Min. 8° · Max. 12° · Vent 20 km/h · Pluie 90 %"
+}
