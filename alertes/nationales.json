@@ -15396,5 +15396,53 @@
       "https://www.titrespresse.com/34512422603/bavay-accident-route"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "grece-reseaux-sociaux-moins-15-ans",
+    "titre": "Grèce : interdiction des réseaux sociaux aux moins de 15 ans dès janvier 2027",
+    "portee": "international",
+    "detectee_le": "2026-12-29T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-evening"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "emily-in-paris-production-36-millions",
+    "titre": "Emily in Paris : 36 millions d'euros de production en France",
+    "portee": "france",
+    "detectee_le": "2026-12-29T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.euronews.com/2026/12/29/french-government-thanks-emily-in-paris-for-36-million-in-production-spending"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "slovaquie-bloque-declaration-ue-cuba",
+    "titre": "Cuba : la Slovaquie bloque une déclaration des 27",
+    "portee": "international",
+    "detectee_le": "2026-12-29T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-evening"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "haute-marne-villiers-en-lieu-accident",
+    "titre": "Haute-Marne : deux morts dans un accident à Villiers-en-Lieu",
+    "portee": "france",
+    "detectee_le": "2026-12-29T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://jhm.fr/deux-morts-dans-un-accident-a-villiers-en-lieu/"
+    ],
+    "plannerUrls": []
   }
 ]
