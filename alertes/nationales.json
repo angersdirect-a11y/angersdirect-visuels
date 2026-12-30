@@ -15729,5 +15729,41 @@
       "https://www.euronews.com/video/2026/12/30/rubble-flames-and-smoke-the-aftermath-of-deadly-russian-strikes-on-zaporizhzhia"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "leverkusen-bilan-huit-morts-2026-12-30",
+    "titre": "Leverkusen : le bilan de l'effondrement passe à huit morts, piste d'une explosion volontaire",
+    "portee": "international",
+    "detectee_le": "2026-12-30T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "déjà proposée le 29/12, pas de fait nouveau majeur",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-30/death-toll-rises-to-seven-in-deadly-building-collapse-in-germany"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "cuba-trump-pourparlers-2026-12-30",
+    "titre": "Cuba : Trump salue des pourparlers « extrêmement bons »",
+    "portee": "international",
+    "detectee_le": "2026-12-30T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-midday"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "vigilance-jaune-vents-2026-12-30",
+    "titre": "Vents violents et crues : vigilances jaunes dans plusieurs départements",
+    "portee": "france",
+    "detectee_le": "2026-12-30T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.cnews.fr/france/2026-12-30/vents-violents-voici-les-8-departements-places-en-vigilance-jaune-ce-mercredi"
+    ],
+    "plannerUrls": []
   }
 ]
