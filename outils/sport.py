@@ -108,7 +108,7 @@ def score(f, H=1350):
     def buts(l, align):
         return ''.join(f'<div style="text-align:{align}">{e(x)}</div>' for x in l)
     stats = ''
-    y = 940
+    y = f.get('stats_y', 940)  # plus bas quand un club a 5 buteurs ou plus
     for s in f.get('stats', []):
         tot = (s['vdom'] + s['vext']) or 1
         wl, wr = int(460 * s['vdom'] / tot), int(460 * s['vext'] / tot)

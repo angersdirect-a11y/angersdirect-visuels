@@ -1,0 +1,47 @@
+{
+ "sport": "hockey",
+ "competition": "Ligue Magnus",
+ "journee": "26e journée",
+ "dom": {
+  "nom": "Jokers de Cergy",
+  "logo": ""
+ },
+ "ext": {
+  "nom": "Ducs d'Angers",
+  "logo": ""
+ },
+ "score": [
+  2,
+  5
+ ],
+ "buteurs_dom": [
+  "L. Macklin 14'",
+  "T. Suire 58'"
+ ],
+ "buteurs_ext": [
+  "P. Halley 2'",
+  "J. Hervé 26'",
+  "S. Atkinson 27'",
+  "J. Charbonneau 45'",
+  "B. Maia 47'"
+ ],
+ "stats_y": 1062,
+ "stats": [
+  {
+   "label": "TIRS",
+   "dom": "23",
+   "ext": "28",
+   "vdom": 23,
+   "vext": 28
+  },
+  {
+   "label": "PÉNALITÉS",
+   "dom": "0 min",
+   "ext": "4 min",
+   "vdom": 0,
+   "vext": 4
+  }
+ ],
+ "pied": "Toute l'actu angevine sur angersdirect.fr",
+ "type": "score_story"
+}
