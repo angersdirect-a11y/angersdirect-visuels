@@ -16031,5 +16031,17 @@
       "https://france3-regions.franceinfo.fr/normandie/orne/un-mort-et-deux-blesses-dont-un-grave-apres-un-accident-de-la-route-dans-l-orne-3473525.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-2218-owerri-bilan-cinq-morts",
+    "titre": "Nigeria : le bilan du crash d'Owerri passe à cinq morts",
+    "portee": "international",
+    "detectee_le": "2026-12-30T22:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : petit appareil, événement du 29/12 déjà écarté, hors fenêtre",
+    "sources": [
+      "https://nairametrics.com/2026/12/30/owerri-crash-xejet-first-officer-dies-bringing-death-toll-to-five/"
+    ],
+    "plannerUrls": []
   }
 ]
