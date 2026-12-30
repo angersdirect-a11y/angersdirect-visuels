@@ -15958,5 +15958,42 @@
       "https://www.euronews.com/video/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-tempete-eric-1er-janvier-prevision",
+    "titre": "Tempête Éric attendue le 1er janvier en France",
+    "portee": "france",
+    "detectee_le": "2026-12-30T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur à ce stade : prévision, aucune vigilance rouge annoncée par Météo-France ; volet TER Pays de la Loire déjà traité localement",
+    "sources": [
+      "https://www.ici.fr/infos/meteo/vents-jusqu-a-130-km-h-pluies-soutenues-un-risque-de-tempete-ce-vendredi-1er-janvier-7243811",
+      "https://memo.leocare.eu/fr/tempete-eric/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-russie-ukraine-echange-700-prisonniers",
+    "titre": "Russie-Ukraine : 700 prisonniers échangés de chaque côté avant la trêve",
+    "portee": "international",
+    "detectee_le": "2026-12-30T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, heure non vérifiée, non recoupé",
+    "sources": [
+      "https://fr.euronews.com/2026/12/30/russie-ukraine-700-prisonniers-echanges-de-chaque-cote-avant-la-treve"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-kremlin-negociations-abou-dhabi-janvier",
+    "titre": "Ukraine : le Kremlin envisage un nouveau cycle de négociations en janvier à Abou Dhabi",
+    "portee": "international",
+    "detectee_le": "2026-12-30T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : simple déclaration d'intention",
+    "sources": [
+      "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html"
+    ],
+    "plannerUrls": []
   }
 ]
