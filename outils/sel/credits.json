@@ -502,5 +502,11 @@
   "page": "https://www.pexels.com/photo/inside-a-musical-theater-8994700/",
   "licence": "Licence Pexels (libre, sans crédit obligatoire)",
   "usage": "2026-12-29/grande-bartholomee-folies-angevines-2-3-janvier"
+ },
+ "silhouettes-theatre-rideau-rouge": {
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/p6rNTdAPbuk",
+  "licence": "Licence Unsplash (Kyle Head), photo fournie par la rédaction",
+  "usage": "2027-01-08/agenda/improfolies"
  }
 }

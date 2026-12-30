@@ -1,0 +1,29 @@
+{
+ "photo": "outils/sel/silhouettes-theatre-rideau-rouge.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Du théâtre d'impro aux P'tites Folies",
+ "points": [
+  {
+   "chiffre": "10 janv.",
+   "texte": "Ce dimanche"
+  },
+  {
+   "chiffre": "17h",
+   "texte": "Début du spectacle"
+  },
+  {
+   "chiffre": "1h30",
+   "texte": "D'improvisation avec Impro'Explo, un spectacle des Improfolies"
+  },
+  {
+   "chiffre": "Libre",
+   "texte": "Participation libre, réservation conseillée"
+  }
+ ],
+ "encart": {
+  "label": "OÙ ?",
+  "texte": "Les P'tites Folies, 24 avenue Pasteur, à Angers"
+ },
+ "logo": "bas"
+}
