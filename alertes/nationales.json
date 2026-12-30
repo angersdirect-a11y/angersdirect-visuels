@@ -15886,5 +15886,41 @@
       "https://www.titrespresse.com/34640802603/paula-jacques-inter"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-lecornu-vague-cyberattaques",
+    "titre": "France : Sébastien Lecornu face à une vague de cyberattaques « sans précédent »",
+    "portee": "france",
+    "detectee_le": "2026-12-30T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration du Premier ministre, aucune panne grand public ni mesure concrète annoncée",
+    "sources": [
+      "https://www.europe1.fr/politique/face-a-une-vague-de-cyberattaques-sans-precedent-lecornu-veut-accelerer-1265986"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-nouvelle-caledonie-cyberattaque-gouvernement",
+    "titre": "Nouvelle-Calédonie : le gouvernement victime d'une cyberattaque",
+    "portee": "france",
+    "detectee_le": "2026-12-30T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : incident local, une seule source",
+    "sources": [
+      "https://la1ere.franceinfo.fr/nouvellecaledonie/le-gouvernement-de-la-nouvelle-caledonie-victime-d-une-cyberattaque-des-donnees-personnelles-compromises-1771754.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-deces-philomena-lee",
+    "titre": "Irlande : décès de Philomena Lee à 93 ans",
+    "portee": "international",
+    "detectee_le": "2026-12-30T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas une personnalité de tout premier plan",
+    "sources": [
+      "https://bbc.bm/irish-adoption-rights-campaigner-philomena-lee-dies-aged-93"
+    ],
+    "plannerUrls": []
   }
 ]
