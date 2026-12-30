@@ -15644,5 +15644,65 @@
       "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/doubs/explosion-dans-une-maison-a-metabief-un-homme-de-23-ans-grievement-blesse-3473132.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "bresil-santos-gardien-bateau-30-12",
+    "titre": "Brésil : accident de bateau, trois morts, un gardien de Santos disparu",
+    "portee": "international",
+    "detectee_le": "2026-12-30T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers à l'étranger ; bilan non officiel, une seule source",
+    "sources": [
+      "https://kiosknews.app/story/703d1aad8b2664c3"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "cuba-pape-dialogue-30-12",
+    "titre": "Cuba : le pape appelle à un dialogue constructif",
+    "portee": "international",
+    "detectee_le": "2026-12-30T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite de l'alerte Cuba déjà proposée le 28/12 à 09h18, réaction sans fait nouveau majeur",
+    "sources": [
+      "https://franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "japon-aomori-seisme-4-9-30-12",
+    "titre": "Japon : séisme de magnitude 4,9 à Aomori",
+    "portee": "international",
+    "detectee_le": "2026-12-30T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun dégât, pas de tsunami",
+    "sources": [
+      "https://infoslocalesaujapon.org/seisme/seisme-du-30-decembre-2026-pref-daomori/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "google-gemini-vol-code-30-12",
+    "titre": "Google confirme le vol de code de modèles Gemini",
+    "portee": "international",
+    "detectee_le": "2026-12-30T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://kiosknews.app/story/e0bc17527adb36fe"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "nigeria-lagos-concert-3-morts-30-12",
+    "titre": "Nigeria : trois morts lors d'un concert à Lagos",
+    "portee": "international",
+    "detectee_le": "2026-12-30T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source",
+    "sources": [
+      "https://kiosknews.app/article/e3326107f1f0b105"
+    ],
+    "plannerUrls": []
   }
 ]
