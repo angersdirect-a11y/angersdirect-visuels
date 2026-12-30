@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/famille-plage-dos.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Donner de l'argent à ses enfants : les règles",
+ "points": [
+  {
+   "chiffre": "100 000",
+   "texte": "Euros par parent et par enfant, sans impôt, tous les 15 ans"
+  },
+  {
+   "chiffre": "31 865",
+   "texte": "Euros en plus, pour un don familial, sous conditions d'âge"
+  },
+  {
+   "chiffre": "1 mois",
+   "texte": "Pour déclarer le don, en ligne : c'est celui qui reçoit qui déclare"
+  }
+ ],
+ "encart": {
+  "label": "PAS À DÉCLARER",
+  "texte": "Les cadeaux d'usage raisonnables : anniversaire, mariage, naissance."
+ },
+ "logo": "bas"
+}

@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/boule-facettes-violet.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Réveillon du 31 à Angers : concerts, cabaret, dîners",
+ "points": [
+  {
+   "chiffre": "22 €",
+   "texte": "Du swing au Grand Théâtre avec l'Umlaut Big Band, à 16h et 19h"
+  },
+  {
+   "chiffre": "130 €",
+   "texte": "Le dîner-cabaret de Loire & Sens, aux Garennes-sur-Loire"
+  },
+  {
+   "chiffre": "120 €",
+   "texte": "Le dîner dansant des Jardins de l'Anjou, à La Pommeraye"
+  }
+ ],
+ "encart": {
+  "label": "POUR RENTRER",
+  "texte": "Les derniers bus et trams passent vers 19h30 en centre-ville."
+ },
+ "logo": "bas"
+}

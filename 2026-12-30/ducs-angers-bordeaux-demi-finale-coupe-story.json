@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/ducs-anglet-2026-11-14.jpg",
+ "credit": "",
+ "rubrique": "SPORT",
+ "titre": "Ducs d'Angers : un match pour aller à Bercy",
+ "points": [
+  {
+   "chiffre": "5 janv.",
+   "texte": "Demi-finale à Bordeaux, à 20h15, patinoire de Mériadeck"
+  },
+  {
+   "chiffre": "5-2",
+   "texte": "La victoire des Ducs à Anglet en quart de finale"
+  },
+  {
+   "chiffre": "4",
+   "texte": "Coupes de France déjà gagnées par Angers, la dernière en 2025"
+  }
+ ],
+ "encart": {
+  "label": "LA FINALE",
+  "texte": "Dimanche 24 janvier à Bercy, contre Rouen ou Gap."
+ },
+ "logo": "bas"
+}

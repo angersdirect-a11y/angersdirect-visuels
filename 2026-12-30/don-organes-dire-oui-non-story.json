@@ -1,0 +1,25 @@
+{
+ "photo": "outils/photos/don-organes-mains-coeur.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Don d'organes : comment dire oui, comment dire non",
+ "points": [
+  {
+   "chiffre": "OUI",
+   "texte": "Aucune démarche : on est donneur tant qu'on n'a pas dit non"
+  },
+  {
+   "chiffre": "NON",
+   "texte": "Registre national des refus, en ligne ou par courrier"
+  },
+  {
+   "chiffre": "13 ans",
+   "texte": "L'âge à partir duquel on peut s'inscrire au registre"
+  }
+ ],
+ "encart": {
+  "label": "À TOUT MOMENT",
+  "texte": "Vous pouvez changer d'avis. Parlez-en à vos proches."
+ },
+ "logo": "bas"
+}
