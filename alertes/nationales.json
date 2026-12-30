@@ -15521,5 +15521,55 @@
       "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-0718-1",
+    "titre": "Ukraine : missiles sur Kiev avant la trêve du Nouvel An, 1 mort près de Boryspil",
+    "portee": "international",
+    "detectee_le": "2026-12-30T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade majeure",
+    "sources": [
+      "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+      "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-frappes-sur-kiev-crainte-dune-attaque-massive-cinq-morts-a-zaporijia-le-point-sur-la-nuit-b8c9a130-024c-11f2-a58a-82dd8596aa49"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-0718-2",
+    "titre": "Cyberattaque : les sites de l'Assemblée nationale et des élections législatives défigurés",
+    "portee": "france",
+    "detectee_le": "2026-12-30T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : défiguration de sites dans la nuit, aucune confirmation officielle ni vol de données établi",
+    "sources": [
+      "https://franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html",
+      "https://frenchbreaches.com/blog/assemblee-nationale-site-internet-pirate"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-0718-3",
+    "titre": "Japon : séisme de magnitude 4,9 dans la préfecture d'Aomori",
+    "portee": "international",
+    "detectee_le": "2026-12-30T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun dégât, pas de tsunami",
+    "sources": [
+      "https://infoslocalesaujapon.org/seisme/seisme-du-30-decembre-2026-pref-daomori/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-0718-4",
+    "titre": "Taïwan répond à Trump après ses propos sur l'île",
+    "portee": "international",
+    "detectee_le": "2026-12-30T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : réaction diplomatique",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-morning"
+    ],
+    "plannerUrls": []
   }
 ]
