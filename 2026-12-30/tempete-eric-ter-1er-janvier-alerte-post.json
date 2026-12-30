@@ -1,0 +1,24 @@
+{
+ "modele": "trafic",
+ "tag": "INFO TRAFIC",
+ "titre": "Aucun TER en Pays de la Loire vendredi 1er janvier",
+ "blocs": [
+  {
+   "label": "QUOI",
+   "texte": "Tempête Éric : tous les TER à l'arrêt toute la journée, à la demande de SNCF Réseau"
+  },
+  {
+   "label": "OÙ",
+   "texte": "Tout le réseau TER de la région, gares d'Angers comprises"
+  },
+  {
+   "label": "REPRISE",
+   "texte": "Progressive à partir du samedi 2 janvier, selon les dégâts"
+  },
+  {
+   "label": "CONSEILS",
+   "texte": "Avancer ou repousser son trajet, vérifier son train avant de partir"
+  }
+ ],
+ "format": "post"
+}
