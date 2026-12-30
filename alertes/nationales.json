@@ -15607,5 +15607,42 @@
       "https://www.aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "allemagne-leverkusen-bilan-7-morts",
+    "titre": "Leverkusen : le bilan de l'effondrement passe à sept morts",
+    "portee": "international",
+    "detectee_le": "2026-12-30T10:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "mise à jour déjà proposée le 29/12 à 21h18 (une seule mise à jour par événement) ; bilan non recoupé",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-30/death-toll-rises-to-seven-in-deadly-building-collapse-in-germany"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "nigeria-owerri-crash-avion-29-12",
+    "titre": "Nigeria : crash d'un avion à Owerri, quatre morts",
+    "portee": "international",
+    "detectee_le": "2026-12-30T10:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : petit appareil, événement du 29/12 hors fenêtre de 3 heures",
+    "sources": [
+      "https://von.gov.ng/breaking-news-four-dead-one-survives-owerri-plane-crash/",
+      "https://allafrica.com/stories/202612290161.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "metabief-explosion-maison-30-12",
+    "titre": "Doubs : explosion dans une maison à Métabief, un blessé grave",
+    "portee": "france",
+    "detectee_le": "2026-12-30T10:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional ; une seule source",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/doubs/explosion-dans-une-maison-a-metabief-un-homme-de-23-ans-grievement-blesse-3473132.html"
+    ],
+    "plannerUrls": []
   }
 ]
