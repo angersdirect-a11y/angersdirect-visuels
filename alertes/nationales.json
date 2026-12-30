@@ -15825,5 +15825,29 @@
       "https://france3-regions.franceinfo.fr/normandie/orne/alencon/grave-accident-apres-un-refus-d-obtemperer-a-alencon-la-victime-hors-de-danger-quatre-hommes-sur-cinq-mis-en-examen-3473270.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-hormuz-marin-indien-tue-cape-dao",
+    "titre": "Ormuz : un marin indien tué après une attaque contre le MV Cape Dao",
+    "portee": "international",
+    "detectee_le": "2026-12-30T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite de la série d'attaques à Ormuz, heure non vérifiée, non recoupé",
+    "sources": [
+      "https://gulfnews.com/world/asia/india/indian-seafarer-killed-as-mv-cape-dao-torpedoed-near-strait-of-hormuz-embassy-union-demands-accountability-1.500685432"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-californie-tempete-inondations",
+    "titre": "Californie : inondations au nord de San Francisco, fortes neiges attendues",
+    "portee": "international",
+    "detectee_le": "2026-12-30T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : intempéries sans bilan humain",
+    "sources": [
+      "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
+    ],
+    "plannerUrls": []
   }
 ]
