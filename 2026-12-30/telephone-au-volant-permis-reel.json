@@ -1,0 +1,69 @@
+{
+ "duree_scene": 3.6,
+ "graine": 3,
+ "scenes": [
+  {
+   "type": "photo",
+   "photo": "2026-12-30/telephone-au-volant-permis-reel-photo.jpg",
+   "mode": "haut",
+   "rubrique": "SOCIÉTÉ",
+   "titre": "Téléphone au volant : [un mois sans permis]",
+   "sous_titre": "En Maine-et-Loire, dès le 1er janvier 2027"
+  },
+  {
+   "type": "texte",
+   "rubrique": "SOCIÉTÉ",
+   "chiffre": "42 morts",
+   "titre": "Sur les routes du [Maine-et-Loire] en 2026",
+   "lignes": [
+    "Bilan au 29 décembre.",
+    "Il y en avait eu 46 en 2025."
+   ]
+  },
+  {
+   "type": "texte",
+   "rubrique": "SOCIÉTÉ",
+   "chiffre": "80 %",
+   "titre": "Des conducteurs utilisent leur [téléphone au volant]",
+   "lignes": [
+    "Ils sont près de 80 % à le reconnaître,",
+    "dans toute la France."
+   ]
+  },
+  {
+   "type": "texte",
+   "rubrique": "SOCIÉTÉ",
+   "chiffre": "x 3",
+   "titre": "Le risque d'accident [est triplé]",
+   "lignes": [
+    "Quand on manipule son téléphone",
+    "en conduisant."
+   ]
+  },
+  {
+   "type": "photo",
+   "photo": "2026-12-30/telephone-au-volant-permis-reel-prefecture.jpg",
+   "cadrage": "50% 50%",
+   "rubrique": "SOCIÉTÉ",
+   "titre": "En récidive : [trois mois] sans permis",
+   "sous_titre": "C'est la préfecture qui décide, après le contrôle"
+  },
+  {
+   "type": "texte",
+   "rubrique": "SOCIÉTÉ",
+   "chiffre": "135 €",
+   "titre": "D'amende et [trois points] en moins",
+   "lignes": [
+    "Ils s'ajoutent à la suspension du permis."
+   ]
+  },
+  {
+   "type": "photo",
+   "photo": "outils/photos/avocate-justice-photo.jpg",
+   "cadrage": "88% 50%",
+   "rubrique": "SOCIÉTÉ",
+   "titre": "Vous pouvez [contester]",
+   "sous_titre": "Nos explications sur angersdirect.fr"
+  }
+ ]
+}

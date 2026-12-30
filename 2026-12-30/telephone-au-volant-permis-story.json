@@ -1,0 +1,29 @@
+{
+ "photo": "outils/photos/telephone-au-volant-conductrice.jpg",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Téléphone au volant : un mois sans permis",
+ "points": [
+  {
+   "chiffre": "1 mois",
+   "texte": "De suspension dès la première fois en Maine-et-Loire"
+  },
+  {
+   "chiffre": "3 mois",
+   "texte": "En cas de récidive"
+  },
+  {
+   "chiffre": "135 €",
+   "texte": "D'amende et trois points en moins, en plus de la suspension"
+  },
+  {
+   "chiffre": "42",
+   "texte": "Morts sur les routes du département en 2026, au 29 décembre"
+  }
+ ],
+ "encart": {
+  "label": "À PARTIR DU",
+  "texte": "1er janvier 2027. La décision peut être contestée."
+ },
+ "logo": "bas"
+}
