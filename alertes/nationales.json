@@ -16043,5 +16043,17 @@
       "https://nairametrics.com/2026/12/30/owerri-crash-xejet-first-officer-dies-bringing-death-toll-to-five/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-2318-demission-sabrina-roubache",
+    "titre": "Gouvernement : démission de Sabrina Roubache, ministre déléguée à l'Enseignement professionnel",
+    "portee": "france",
+    "detectee_le": "2026-12-30T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : départ d'une ministre déléguée, pas une chute du gouvernement ; une seule source lue",
+    "sources": [
+      "https://www.bfmtv.com/politique/gouvernement/sabrina-roubache-ministre-deleguee-a-l-enseignement-professionnel-quitte-le-gouvernement_AN-202612300519.html"
+    ],
+    "plannerUrls": []
   }
 ]
