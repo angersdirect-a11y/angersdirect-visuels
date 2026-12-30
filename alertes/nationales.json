@@ -15777,5 +15777,53 @@
       "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-midday"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "russie-koursk-10-morts-attaque-ukrainienne-20261230",
+    "titre": "Russie : dix morts dans une attaque ukrainienne dans la région de Koursk",
+    "portee": "international",
+    "detectee_le": "2026-12-30T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, bilan du seul gouverneur russe, une seule source",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-30/ten-people-killed-in-ukrainian-attack-on-russias-kursk-region-governor-says"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "yemen-frappe-saoudienne-12-morts-20261230",
+    "titre": "Yémen : une frappe saoudienne fait 12 morts selon les Houthis",
+    "portee": "international",
+    "detectee_le": "2026-12-30T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, bilan des seuls Houthis non vérifié",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-30/saudi-airstrike-kills-12-people-in-yemen-houthi-health-ministry-says"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "iran-scientifique-assassine-tasnim-20261230",
+    "titre": "Iran : Tasnim attribue à Israël l'assassinat d'un scientifique",
+    "portee": "international",
+    "detectee_le": "2026-12-30T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : événement du 22/12 hors fenêtre, attribution d'une seule agence iranienne",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-30/iranian-scientist-was-assassinated-by-israel-tasnim-news-agency-reports"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "alencon-refus-obtemperer-mises-en-examen-20261230",
+    "titre": "Alençon : accident après un refus d'obtempérer, quatre mises en examen",
+    "portee": "france",
+    "detectee_le": "2026-12-30T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/normandie/orne/alencon/grave-accident-apres-un-refus-d-obtemperer-a-alencon-la-victime-hors-de-danger-quatre-hommes-sur-cinq-mis-en-examen-3473270.html"
+    ],
+    "plannerUrls": []
   }
 ]
