@@ -1,0 +1,24 @@
+{
+ "photo": "2026-12-31/ce-qui-change-1er-janvier-photo-story.jpg",
+ "credit": "",
+ "rubrique": "VIE PRATIQUE",
+ "titre": "Ce qui change à Angers, du timbre au logement",
+ "points": [
+  {
+   "chiffre": "1,67 €",
+   "texte": "Le nouveau prix de la lettre verte"
+  },
+  {
+   "chiffre": "+3,9 %",
+   "texte": "La hausse du prix repère du gaz"
+  },
+  {
+   "chiffre": "1,40 €",
+   "texte": "La hausse maximale de certains paquets de cigarettes"
+  }
+ ],
+ "encart": {
+  "label": "À ANGERS",
+  "texte": "Soclova teste l'échange de logement entre ses locataires."
+ }
+}

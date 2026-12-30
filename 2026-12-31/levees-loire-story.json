@@ -1,0 +1,24 @@
+{
+ "photo": "2026-12-31/levees-loire-photo.jpg",
+ "credit": "",
+ "rubrique": "ENVIRONNEMENT",
+ "titre": "Les levées de la Loire, huit siècles face aux crues",
+ "points": [
+  {
+   "chiffre": "XIIe s.",
+   "texte": "Les premières digues, les turcies, apparaissent dans le val d'Anjou"
+  },
+  {
+   "chiffre": "70 km",
+   "texte": "La grande levée d'Anjou, jusqu'aux Ponts-de-Cé"
+  },
+  {
+   "chiffre": "7,08 m",
+   "texte": "La Loire à Saumur en juin 1856, son record connu"
+  }
+ ],
+ "encart": {
+  "label": "APRÈS 1856",
+  "texte": "On cesse de rehausser les levées : des déversoirs laissent l'eau s'étaler."
+ }
+}
