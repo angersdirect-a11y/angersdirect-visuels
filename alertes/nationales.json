@@ -15922,5 +15922,41 @@
       "https://bbc.bm/irish-adoption-rights-campaigner-philomena-lee-dies-aged-93"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "syrie-damas-explosion-voiture-20261230",
+    "titre": "Syrie : explosion d'une voiture à Damas, trois morts",
+    "portee": "international",
+    "detectee_le": "2026-12-30T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur ; une seule source lue",
+    "sources": [
+      "https://franceinfo.fr/monde/revolte-en-syrie/en-syrie-l-explosion-d-une-voiture-a-damas-fait-trois-morts-et-sept-blesses_8343326.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "rabat-cardinal-demission-20261230",
+    "titre": "Rabat : démission du cardinal López Romero",
+    "portee": "international",
+    "detectee_le": "2026-12-30T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/30/spanish-cardinal-lopez-romero-quits-as-rabat-archbishop-after-sexual-assault-claims"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "turquie-s400-retrait-20261230",
+    "titre": "Turquie : tous les S-400 russes ont quitté le pays",
+    "portee": "international",
+    "detectee_le": "2026-12-30T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets"
+    ],
+    "plannerUrls": []
   }
 ]
