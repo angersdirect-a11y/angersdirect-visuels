@@ -15765,5 +15765,17 @@
       "https://www.cnews.fr/france/2026-12-30/vents-violents-voici-les-8-departements-places-en-vigilance-jaune-ce-mercredi"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-cuba-ambassadeur-frappe-irak",
+    "titre": "Cuba : l'ambassadeur cubain compare la frappe américaine à la guerre d'Irak",
+    "portee": "international",
+    "detectee_le": "2026-12-30T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : interview, suite de l'alerte Cuba déjà proposée le 28/12",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-midday"
+    ],
+    "plannerUrls": []
   }
 ]
