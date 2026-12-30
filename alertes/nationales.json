@@ -15704,5 +15704,30 @@
       "https://kiosknews.app/article/e3326107f1f0b105"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-ukraine-panne-reseau-mineurs-kryvyi-rih",
+    "titre": "Ukraine : panne du réseau électrique après des frappes, 223 mineurs bloqués à Kryvyi Rih",
+    "portee": "international",
+    "detectee_le": "2026-12-30T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours (frappes de la nuit déjà écartées), aucune victime parmi les mineurs, sauvetage en cours ; panne nationale non confirmée officiellement",
+    "sources": [
+      "https://www.freemalaysiatoday.com/category/world/2026/12/30/ukrainian-miners-trapped-by-blackout-after-russian-strike",
+      "https://en.h.ua/index.php/2026/12/30/ukraine-system-wide-power-grid-failure"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-ukraine-frappes-zaporijia",
+    "titre": "Ukraine : frappes russes meurtrières sur Zaporijia",
+    "portee": "international",
+    "detectee_le": "2026-12-30T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, pas d'escalade ; aucun bilan lu",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/30/rubble-flames-and-smoke-the-aftermath-of-deadly-russian-strikes-on-zaporizhzhia"
+    ],
+    "plannerUrls": []
   }
 ]
