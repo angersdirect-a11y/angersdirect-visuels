@@ -15571,5 +15571,41 @@
       "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-morning"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "ormuz-deux-petroliers-30-12",
+    "titre": "Ormuz : deux pétroliers en feu selon les Gardiens de la révolution",
+    "portee": "international",
+    "detectee_le": "2026-12-30T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une série déjà écartée, aucun bilan, source iranienne seule",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "japon-seisme-5-1-30-12",
+    "titre": "Japon : séisme de magnitude 5,1 dans le nord du pays",
+    "portee": "international",
+    "detectee_le": "2026-12-30T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun dégât ni tsunami signalé",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "usa-f16-tucson-29-12",
+    "titre": "Arizona : collision au sol de deux F-16 à Tucson",
+    "portee": "international",
+    "detectee_le": "2026-12-30T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun blessé",
+    "sources": [
+      "https://www.aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271"
+    ],
+    "plannerUrls": []
   }
 ]
