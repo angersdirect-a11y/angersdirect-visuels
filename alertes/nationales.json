@@ -15995,5 +15995,41 @@
       "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-cachemire-neige-25-morts",
+    "titre": "Cachemire indien : au moins 25 morts après une semaine de neige record",
+    "portee": "international",
+    "detectee_le": "2026-12-30T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : bilan cumulé sur une semaine, dépêche de 16h18, une seule source lue",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/heaviest-snowfall-decades-kills-25-151846174.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-mont-sur-meurthe-train",
+    "titre": "Meurthe-et-Moselle : une personne percutée par un train à Mont-sur-Meurthe",
+    "portee": "france",
+    "detectee_le": "2026-12-30T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/grand-est/meurthe-et-moselle/nancy/accident-ferroviaire-a-mont-sur-meurthe-en-meurthe-et-moselle-3473519.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-orne-accident-route",
+    "titre": "Orne : un mort et deux blessés dans un accident de la route",
+    "portee": "france",
+    "detectee_le": "2026-12-30T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers régional",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/normandie/orne/un-mort-et-deux-blesses-dont-un-grave-apres-un-accident-de-la-route-dans-l-orne-3473525.html"
+    ],
+    "plannerUrls": []
   }
 ]
