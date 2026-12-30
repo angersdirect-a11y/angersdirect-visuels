@@ -1,0 +1,24 @@
+{
+ "modele": "trafic",
+ "tag": "TRAVAUX · CIRCULATION",
+ "format": "story",
+ "titre": "Bus : la ligne 2 déviée pendant plus de six semaines",
+ "blocs": [
+  {
+   "label": "QUAND",
+   "texte": "Du mercredi 6 janvier au vendredi 19 février 2027, toute la journée"
+  },
+  {
+   "label": "OÙ",
+   "texte": "Rue Larévellière à Angers, dans les deux sens (travaux sur le réseau d'eaux)"
+  },
+  {
+   "label": "ARRÊTS NON DESSERVIS",
+   "texte": "Arceau, AFPA, Cimetière de l'Est"
+  },
+  {
+   "label": "ARRÊTS DE REPORT",
+   "texte": "Camélia, Isoret, Gillier, Daguenet, Jérusalem"
+  }
+ ]
+}

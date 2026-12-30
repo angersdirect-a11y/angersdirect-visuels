@@ -1,0 +1,24 @@
+{
+ "modele": "trafic",
+ "tag": "TRAVAUX · CIRCULATION",
+ "format": "post",
+ "titre": "Bus : la ligne 2 déviée du 6 janvier au 19 février",
+ "blocs": [
+  {
+   "label": "OÙ",
+   "texte": "Rue Larévellière à Angers, dans les deux sens, toute la journée"
+  },
+  {
+   "label": "POURQUOI",
+   "texte": "Travaux sur le réseau d'eaux"
+  },
+  {
+   "label": "ARRÊTS NON DESSERVIS",
+   "texte": "Arceau, AFPA, Cimetière de l'Est"
+  },
+  {
+   "label": "ARRÊTS DE REPORT",
+   "texte": "Camélia, Isoret, Gillier, Daguenet, Jérusalem"
+  }
+ ]
+}
