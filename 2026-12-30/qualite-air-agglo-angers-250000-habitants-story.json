@@ -1,0 +1,24 @@
+{
+ "photo": "outils/photos/angers-chateau-vue-aerienne.jpg",
+ "credit": "",
+ "rubrique": "ENVIRONNEMENT",
+ "titre": "Qualité de l'air : Angers passe un cap",
+ "points": [
+  {
+   "chiffre": "250 000",
+   "texte": "Habitants : le seuil que l'agglo dépasse désormais"
+  },
+  {
+   "chiffre": "12",
+   "texte": "Communes concernées, d'Avrillé à Verrières-en-Anjou"
+  },
+  {
+   "chiffre": "PPA",
+   "texte": "Ce seuil impose un plan de protection de l'atmosphère"
+  }
+ ],
+ "encart": {
+  "label": "À RETENIR",
+  "texte": "En vigueur depuis le 28 décembre. Aucune interdiction de circuler en plus."
+ }
+}

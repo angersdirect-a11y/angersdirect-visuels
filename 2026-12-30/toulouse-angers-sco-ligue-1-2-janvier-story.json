@@ -1,0 +1,24 @@
+{
+ "photo": "outils/photos/sco-strasbourg-joueurs-supporters-2026-12-12.jpg",
+ "credit": "",
+ "rubrique": "SPORT",
+ "titre": "Toulouse - Angers SCO, premier match de 2027",
+ "points": [
+  {
+   "chiffre": "2 janv.",
+   "texte": "Samedi, coup d'envoi à 21h"
+  },
+  {
+   "chiffre": "15e",
+   "texte": "Journée de Ligue 1, au Stadium de Toulouse"
+  },
+  {
+   "chiffre": "1-0",
+   "texte": "La victoire du SCO contre Strasbourg, le 12 décembre"
+  }
+ ],
+ "encart": {
+  "label": "LE CONTEXTE",
+  "texte": "Premier match du SCO depuis le 12 décembre, après trois semaines de trêve."
+ }
+}
