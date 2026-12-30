@@ -15849,5 +15849,42 @@
       "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-kiev-explosion-bureaux-akademmistechko",
+    "titre": "Kiev : explosion dans un immeuble de bureaux, quatre blessés",
+    "portee": "international",
+    "detectee_le": "2026-12-30T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : incendie de batteries selon la police, quatre blessés, aucun mort",
+    "sources": [
+      "https://english.nv.ua/nation/kyiv-office-building-explosion-near-akademmistechko-metro-station-injures-four-men-50672111.html",
+      "https://censor.net/en/news/4041415/battery-fire-caused-explosion-at-kyiv-office-centre-four-men-injured-police"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-deces-alain-jerome",
+    "titre": "Mort du journaliste Alain Jérôme",
+    "portee": "france",
+    "detectee_le": "2026-12-30T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas une personnalité de tout premier plan",
+    "sources": [
+      "https://www.beloud.com/news/154795484"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-30-deces-paula-jacques",
+    "titre": "Mort de Paula Jacques, voix de France Inter",
+    "portee": "france",
+    "detectee_le": "2026-12-30T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : pas une personnalité de tout premier plan",
+    "sources": [
+      "https://www.titrespresse.com/34640802603/paula-jacques-inter"
+    ],
+    "plannerUrls": []
   }
 ]
