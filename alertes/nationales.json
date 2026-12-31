@@ -16375,5 +16375,29 @@
       "https://radiolac.ch/actualite/international/explosion-entendue-a-riyad-apres-une-alerte-dune-menace-aerienne"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-russie-lgov-koursk-23-morts",
+    "titre": "Russie : 23 morts dans la frappe ukrainienne sur Lgov (Koursk)",
+    "portee": "international",
+    "detectee_le": "2026-12-31T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, frappe du 30/12 hors fenêtre, bilan des seules autorités russes",
+    "sources": [
+      "https://rtenfrancais.tv/russie/141650-region-koursk-nouvel-an-endeuille-attentat-ukrainien"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-iran-ministre-pret-guerre",
+    "titre": "Iran : le ministre des Affaires étrangères se dit prêt à la guerre",
+    "portee": "international",
+    "detectee_le": "2026-12-31T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration, pas de fait nouveau",
+    "sources": [
+      "https://www.clickorlando.com/news/world/2026/12/31/irans-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/"
+    ],
+    "plannerUrls": []
   }
 ]
