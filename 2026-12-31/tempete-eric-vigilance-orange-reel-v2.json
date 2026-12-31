@@ -1,0 +1,57 @@
+{
+ "duree_scene": 3.4,
+ "musique": false,
+ "scenes": [
+  {
+   "type": "texte",
+   "rubrique": "MÉTÉO",
+   "chiffre": "100 km/h",
+   "titre": "Tempête Éric sur [le Maine-et-Loire]",
+   "lignes": [
+    "Des rafales autour de 100 km/h",
+    "attendues ce vendredi."
+   ]
+  },
+  {
+   "type": "texte",
+   "rubrique": "MÉTÉO",
+   "chiffre": "Orange",
+   "titre": "Vigilance [vent violent]",
+   "lignes": [
+    "Vendredi 1er janvier, en journée.",
+    "Tout le département est concerné."
+   ]
+  },
+  {
+   "type": "texte",
+   "rubrique": "MÉTÉO",
+   "chiffre": "Conseils",
+   "titre": "[Limitez] vos déplacements",
+   "lignes": [
+    "Rentrez ce qui peut s'envoler.",
+    "Attention aux chutes d'arbres."
+   ]
+  },
+  {
+   "type": "texte",
+   "rubrique": "MÉTÉO",
+   "chiffre": "Infos",
+   "titre": "Suivez la vigilance [Météo-France]",
+   "lignes": [
+    "Les horaires peuvent encore évoluer.",
+    "Toute l'actu sur angersdirect.fr"
+   ]
+  }
+ ],
+ "couverture": {
+  "type": "texte",
+  "rubrique": "MÉTÉO",
+  "chiffre": "Tempête",
+  "titre": "Éric : vigilance [orange] vendredi",
+  "lignes": [
+   "Rafales autour de 100 km/h",
+   "en Maine-et-Loire."
+  ]
+ },
+ "duree_couverture": 1.5
+}

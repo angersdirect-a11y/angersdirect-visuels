@@ -23,6 +23,8 @@ Fiche :
     rubrique facultative ; les mots entre crochets s'affichent en bleu.
     Musique : composée automatiquement par musique.py (originale, libre de droits).
     "musique": false pour une piste muette, "graine": 3 pour une autre variante.
+    "couverture": {même format qu'une scène} : écran de résumé affiché dès la toute première image,
+    sans fondu depuis le noir (TikTok prend souvent la 1re image comme miniature). "duree_couverture": 1.5 par défaut.
 """
 import html, json, pathlib, re, subprocess, sys
 from playwright.sync_api import sync_playwright
@@ -114,6 +116,12 @@ def carte_fin(t0):
 def page(fiche):
     d = fiche.get('duree_scene', 3.2)
     t, blocs = 0.0, []
+    if fiche.get('couverture'):
+        # Écran de résumé visible en entier dès la première image (miniature TikTok jamais noire) :
+        # ses animations sont déjà terminées à t=0, puis la scène 1 arrive en fondu par-dessus.
+        c = fiche['couverture']
+        blocs.append((scene_texte if c.get('type', 'texte') == 'texte' else scene_photo)(c, -10.0, 10.0))
+        t = fiche.get('duree_couverture', 1.5)
     for s in fiche['scenes']:
         blocs.append((scene_texte if s['type'] == 'texte' else scene_photo)(s, t, d))
         t += d

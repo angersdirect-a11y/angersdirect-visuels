@@ -1,0 +1,57 @@
+{
+ "duree_scene": 3.4,
+ "musique": false,
+ "scenes": [
+  {
+   "type": "texte",
+   "rubrique": "ACTU",
+   "chiffre": "60",
+   "titre": "morts redoutés au [Cachemire indien]",
+   "lignes": [
+    "Une avalanche a enseveli des maisons",
+    "dans la vallée de Gurez."
+   ]
+  },
+  {
+   "type": "texte",
+   "rubrique": "ACTU",
+   "chiffre": "Gurez",
+   "titre": "Une vallée [coupée du monde]",
+   "lignes": [
+    "District de Bandipora, près de",
+    "la frontière avec le Pakistan."
+   ]
+  },
+  {
+   "type": "texte",
+   "rubrique": "ACTU",
+   "chiffre": "Bilan",
+   "titre": "[Pas encore établi]",
+   "lignes": [
+    "Il devrait avoisiner 60 morts,",
+    "selon le chef du gouvernement régional."
+   ]
+  },
+  {
+   "type": "texte",
+   "rubrique": "ACTU",
+   "chiffre": "Secours",
+   "titre": "Un accès [très difficile]",
+   "lignes": [
+    "La neige bloque la route du village,",
+    "isolé depuis une semaine."
+   ]
+  }
+ ],
+ "couverture": {
+  "type": "texte",
+  "rubrique": "ACTU",
+  "chiffre": "Alerte",
+  "titre": "Avalanche au [Cachemire indien]",
+  "lignes": [
+   "Une soixantaine de morts redoutés",
+   "dans la vallée de Gurez."
+  ]
+ },
+ "duree_couverture": 1.5
+}

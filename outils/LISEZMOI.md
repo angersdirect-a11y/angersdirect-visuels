@@ -155,6 +155,8 @@ Logos : `logos/ducs-angers.png`, `logos/eab.png`, `logos/sco-handball.png`, `log
 Chaque vidéo se termine automatiquement par la carte de fin : bandes de couleur animées, logo, « Le média d'Angers et de sa région », « Suivez-nous » avec Instagram, Facebook, TikTok, YouTube et LinkedIn, @angersdirect et angersdirect.fr.
 Les photos doivent être assez grandes pour du plein cadre 9:16 (au moins 1080 px de haut sur la partie gardée) ; une affiche paysage trop petite rend flou. Musique : `musique.py` compose une boucle pop originale (synthétisée, sans échantillon, donc libre de droits), ajoutée automatiquement ; `"musique": false` dans la fiche pour une vidéo muette.
 
+**Première image jamais noire (règle de Valentin, 31 décembre 2026)** : TikTok prend la première image comme miniature, et les scènes démarrent en fondu depuis le noir. Toujours ajouter dans la fiche un champ `"couverture"` (même format qu'une scène, en général une scène « texte » qui résume la vidéo) : elle est affichée en entier dès la première image pendant `duree_couverture` (1,5 s par défaut), puis la scène 1 arrive en fondu. Exemple : `2026-12-31/cachemire-avalanche-gurez-reel-v2.json`. La première image est aussi exportée en JPG (`…-couverture.jpg`) pour servir de `videoThumbnailUrl` dans Metricool.
+
 Modèle de fiche vidéo : `outils/exemples/video.json` (scène d'accroche sans rubrique, scènes photo avec rubrique, scène « texte » sans photo, mode « haut » pour une image peu haute). Copier la fiche dans le dossier daté, remplacer textes et photos, puis lancer `video.py`. Accroche en question ou chiffre, 4 à 6 scènes de 3,2 s, une idée par scène, titres de 6 mots maximum si possible ; la carte de fin est ajoutée automatiquement.
 
 ## Story « points clés » (`story_points.py`)
