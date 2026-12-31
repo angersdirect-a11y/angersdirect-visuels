@@ -16204,5 +16204,17 @@
       "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-31st-060032936.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-1418-cachemire-avalanche-65-morts",
+    "titre": "Cachemire indien : avalanche de Gurez, plus de 65 morts selon un ministre indien",
+    "portee": "international",
+    "detectee_le": "2026-12-31T14:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "même événement déjà proposé à 11h18 (une soixantaine de morts redoutés), toujours en attente de Valentin ; bilan conforme à l'annonce initiale, pas de fait nouveau majeur",
+    "sources": [
+      "https://www.dawn.com/news/2054992/at-least-65-dead-in-avalanche-in-india-occupied-kashmir-amid-worst-snowfall-in-decades"
+    ],
+    "plannerUrls": []
   }
 ]
