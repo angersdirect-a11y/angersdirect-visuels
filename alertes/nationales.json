@@ -16302,5 +16302,42 @@
       "https://en.apa.az/america/three-killed-in-new-years-eve-attack-on-informal-miners-in-peru-487945"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-1818-pakistan-affrontements-23-soldats",
+    "titre": "Pakistan : 45 militants et 23 soldats tués dans deux affrontements",
+    "portee": "international",
+    "detectee_le": "2026-12-31T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une insurrection en cours, bilan de la seule armée pakistanaise, une seule source",
+    "sources": [
+      "https://www.deccanherald.com/world/pakistan/pakistan-says-45-militants-23-soldiers-killed-in-two-separate-clashes-4273842"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-1818-equateur-avion-militaire-cuenca",
+    "titre": "Équateur : un avion militaire s'écrase sur un bâtiment à Cuenca, au moins deux morts",
+    "portee": "international",
+    "detectee_le": "2026-12-31T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible bilan, faible impact pour le public français",
+    "sources": [
+      "https://www.cbsnews.com/news/ecuador-military-plane-crash-building-deaths/",
+      "https://www.nampa.org/text/23102132"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-1818-strasbourg-cathedrale-interpellations",
+    "titre": "Strasbourg : deux hommes interpellés après des cris dans la cathédrale et une église",
+    "portee": "france",
+    "detectee_le": "2026-12-31T18:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : fait divers sans victime",
+    "sources": [
+      "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html"
+    ],
+    "plannerUrls": []
   }
 ]
