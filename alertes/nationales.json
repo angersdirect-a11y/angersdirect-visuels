@@ -16216,5 +16216,30 @@
       "https://www.dawn.com/news/2054992/at-least-65-dead-in-avalanche-in-india-occupied-kashmir-amid-worst-snowfall-in-decades"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-iran-trump-nouvelles-frappes-envisagees",
+    "titre": "États-Unis : Trump envisagerait une nouvelle vague de frappes sur l'Iran",
+    "portee": "international",
+    "detectee_le": "2026-12-31T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : informations de presse sur une option étudiée, aucune frappe ni décision officielle",
+    "sources": [
+      "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+      "https://www.usnews.com/news/world/articles/2026-12-31/iran-says-new-us-attack-would-threaten-the-whole-region"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-normandie-trains-interrompus",
+    "titre": "Normandie : trafic des trains interrompu entre Le Havre, Rouen, Paris et Caen",
+    "portee": "france",
+    "detectee_le": "2026-12-31T15:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : perturbation régionale, une seule source (titre seul)",
+    "sources": [
+      "https://france3-regions.franceinfo.fr/normandie/seine-maritime/le-trafic-des-trains-est-interrompu-entre-rouen-et-paris-ainsi-qu-entre-rouen-en-caen-3473579.html"
+    ],
+    "plannerUrls": []
   }
 ]
