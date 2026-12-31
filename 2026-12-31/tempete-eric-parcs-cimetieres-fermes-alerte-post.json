@@ -1,0 +1,8 @@
+{"modele": "info", "format": "post", "tag": "ALERTE MÉTÉO",
+ "titre": "Parcs et cimetières d’Angers fermés vendredi",
+ "blocs": [
+  {"label": "QUOI", "texte": "Tempête Éric : la Ville ferme ses parcs, jardins et cimetières"},
+  {"label": "OÙ", "texte": "Jardin des Plantes, Arboretum, parc Saint-Léonard…"},
+  {"label": "QUAND", "texte": "Vendredi 1er janvier"},
+  {"label": "JUSQU’À", "texte": "Réouverture samedi 2 janvier, après contrôle"}
+ ]}
