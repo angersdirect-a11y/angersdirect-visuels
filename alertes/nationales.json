@@ -16180,5 +16180,29 @@
       "https://www.ici.fr/infos/meteo/tempete-eric-56-departements-en-vigilance-orange-ce-vendredi-4626200"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-cachemire-avalanche-bilan-28",
+    "titre": "Cachemire indien : avalanche, au moins 28 morts et 60 disparus",
+    "portee": "international",
+    "detectee_le": "2026-12-31T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "même événement déjà proposé à 11h18 ; bilan non fortement revu, pas de fait nouveau majeur",
+    "sources": [
+      "https://latele.ch/articles/inde-au-moins-28-personnes-auraient-peri-dans-une-avalanche"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-usa-tempetes-cote-ouest",
+    "titre": "États-Unis : tempêtes sur la côte Ouest, Rose Parade reportée",
+    "portee": "international",
+    "detectee_le": "2026-12-31T13:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français, titres seuls",
+    "sources": [
+      "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-31st-060032936.html"
+    ],
+    "plannerUrls": []
   }
 ]
