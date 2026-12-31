@@ -16399,5 +16399,29 @@
       "https://www.clickorlando.com/news/world/2026/12/31/irans-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-cyberattaque-permis-conduire",
+    "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu",
+    "portee": "france",
+    "detectee_le": "2026-12-31T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suspension préventive d'un site, annonce de la mi-journée hors fenêtre de 3 heures, titre seul",
+    "sources": [
+      "https://imazpress.com/toute-l-actu/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nu-ez"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-cuba-drones-mar-a-lago",
+    "titre": "Cuba : Trump dit avoir été informé d'une menace de drones sur Mar-a-Lago",
+    "portee": "international",
+    "detectee_le": "2026-12-31T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déclaration sans fait nouveau, suite de l'alerte Cuba déjà proposée le 28/12",
+    "sources": [
+      "https://www.timesofisrael.com/liveblog-december-31-2026/"
+    ],
+    "plannerUrls": []
   }
 ]
