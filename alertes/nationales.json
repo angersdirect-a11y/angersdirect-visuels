@@ -16266,5 +16266,41 @@
       "https://www.arabnews.pk/world/libyan-red-crescent-rescues-sudanese-migrants-after-deadly-incident-at-sea-3011604"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-1718-ukraine-treve-nouvel-an-tient",
+    "titre": "Russie-Ukraine : la trêve du Nouvel An semble tenir",
+    "portee": "international",
+    "detectee_le": "2026-12-31T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : trêve déjà connue, simple constat sans fait nouveau, une seule source (titre seul)",
+    "sources": [
+      "https://www.rte.ie/news/ukraine/2026/1231/1604397-russia-ukraine-ceasefire/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-soweto-explosion-2-morts",
+    "titre": "Afrique du Sud : explosion à Soweto, au moins 2 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-31T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français, faits du 30/12 au soir hors fenêtre",
+    "sources": [
+      "https://www.citizen.co.za/news/soweto-building-collapse/"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-perou-mineurs-attaque-3-morts",
+    "titre": "Pérou : 3 mineurs informels tués dans une attaque",
+    "portee": "international",
+    "detectee_le": "2026-12-31T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : une seule source (titre seul)",
+    "sources": [
+      "https://en.apa.az/america/three-killed-in-new-years-eve-attack-on-informal-miners-in-peru-487945"
+    ],
+    "plannerUrls": []
   }
 ]
