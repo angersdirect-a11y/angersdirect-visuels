@@ -1,0 +1,8 @@
+{"modele": "info", "format": "post", "tag": "ALERTE MÉTÉO",
+ "titre": "Vigilance orange vent vendredi en Maine-et-Loire",
+ "blocs": [
+  {"label": "QUOI", "texte": "Tempête Éric : rafales de 90 à 110 km/h attendues dans l’intérieur des terres"},
+  {"label": "OÙ", "texte": "Tout le département, comme le reste des Pays de la Loire"},
+  {"label": "QUAND", "texte": "Vendredi 1er janvier, en journée"},
+  {"label": "CONSEILS", "texte": "Tenez-vous informés et suivez les consignes des pouvoirs publics"}
+ ]}
