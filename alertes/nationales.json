@@ -16241,5 +16241,30 @@
       "https://france3-regions.franceinfo.fr/normandie/seine-maritime/le-trafic-des-trains-est-interrompu-entre-rouen-et-paris-ainsi-qu-entre-rouen-en-caen-3473579.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-tempete-eric-63-departements-orange",
+    "titre": "Tempête Éric : vigilance orange étendue à 63 départements pour vendredi",
+    "portee": "france",
+    "detectee_le": "2026-12-31T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : vigilance orange étendue, toujours aucune vigilance rouge de Météo-France, aucune victime ; déjà traitée localement",
+    "sources": [
+      "https://www.ouest-france.fr/meteo/tempete/direct-tempete-eric-forts-vents-pluies-intenses-plus-de-la-moitie-de-lhexagone-placee-en-vigilance-orange-demain-37d1f7ed-a603-4ef2-8cbf-b91c2cd6cb4d",
+      "https://meteofrance.com/actualites/meteo-du-nouvel-an-la-tempete-eric-traverse-le-pays-vendredi-1er-janvier-et-le-temps"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-libye-migrants-soudanais-naufrage",
+    "titre": "Libye : le Croissant-Rouge secourt des migrants soudanais après un incident meurtrier en mer",
+    "portee": "international",
+    "detectee_le": "2026-12-31T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : une seule source (titre seul), bilan non vérifié",
+    "sources": [
+      "https://www.arabnews.pk/world/libyan-red-crescent-rescues-sudanese-migrants-after-deadly-incident-at-sea-3011604"
+    ],
+    "plannerUrls": []
   }
 ]
