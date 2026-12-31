@@ -16055,5 +16055,42 @@
       "https://www.bfmtv.com/politique/gouvernement/sabrina-roubache-ministre-deleguee-a-l-enseignement-professionnel-quitte-le-gouvernement_AN-202612300519.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-turquie-car-ravin-erzurum",
+    "titre": "Turquie : un car chute dans un ravin près d'Erzurum, 23 morts",
+    "portee": "international",
+    "detectee_le": "2026-12-31T07:18:00+01:00",
+    "statut": "proposee",
+    "sources": [
+      "https://www.lematin.ch/story/turquie-au-moins-23-morts-dans-un-accident-d-autocar-103694614",
+      "https://www.yahoo.com/news/world/articles/23-dead-more-two-dozen-055429718.html",
+      "https://www.tribuneindia.com/news/world/23-dead-at-least-25-injured-in-turkey-bus-accident"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-tempete-eric-vigilance-orange",
+    "titre": "Tempête Éric : vigilance orange dans six départements pour vendredi",
+    "portee": "france",
+    "detectee_le": "2026-12-31T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : vigilance orange régionale, pas de vigilance rouge nationale",
+    "sources": [
+      "https://www.ouest-france.fr/meteo/tempete/tempete-eric-six-departements-dont-le-finistere-les-cotes-darmor-et-la-manche-places-en-vigilance-orange-pour-vendredi-f97cc032-04df-11f2-a857-f1736a6d7287"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-soudan-cameraman-drone",
+    "titre": "Soudan : un cameraman tué dans une frappe de drone sur un hôtel",
+    "portee": "international",
+    "detectee_le": "2026-12-31T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une guerre en cours, une seule source",
+    "sources": [
+      "https://www.yahoo.com/news/articles/al-jazeera-says-cameraman-killed-025216933.html"
+    ],
+    "plannerUrls": []
   }
 ]
