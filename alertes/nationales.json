@@ -16339,5 +16339,29 @@
       "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-coree-deces-gene-yoon-fila",
+    "titre": "Corée du Sud : décès de Gene Yoon, patron qui a mondialisé Fila",
+    "portee": "international",
+    "detectee_le": "2026-12-31T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.euronews.com/2026/12/31/south-korean-entrepreneur-gene-yoon-who-globalised-fila-dies-in-south-korea"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-mongolie-intronisation-chef-bouddhiste",
+    "titre": "Mongolie : un garçon de 11 ans intronisé plus haut chef bouddhiste",
+    "portee": "international",
+    "detectee_le": "2026-12-31T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur",
+    "sources": [
+      "https://www.euronews.com/video/2026/12/31/mongolia-enthrones-11-year-old-boy-as-its-highest-buddhist-leader"
+    ],
+    "plannerUrls": []
   }
 ]
