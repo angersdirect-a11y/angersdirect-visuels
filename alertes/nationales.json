@@ -16117,5 +16117,17 @@
       "https://www.taipeitimes.com/News/world/archives/2026/12/31/2003870398"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-serbie-prva-iskra-bilan-0918",
+    "titre": "Serbie : le bilan des explosions de Prva Iskra s'alourdit encore",
+    "portee": "international",
+    "detectee_le": "2026-12-31T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "même événement déjà proposé le 12/12 ; hausse progressive du bilan, pas de fait nouveau majeur ; titre seul",
+    "sources": [
+      "https://lalibre.be/international/europe/2026/12/31/explosions-meurtrieres-en-serbie-le-bilan-salourdit-sur-fond-de-soupcons-visant-la-russie-KJGD3CN74JES3BJ7RTWESFDAJM"
+    ],
+    "plannerUrls": []
   }
 ]
