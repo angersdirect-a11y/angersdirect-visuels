@@ -16092,5 +16092,30 @@
       "https://www.yahoo.com/news/articles/al-jazeera-says-cameraman-killed-025216933.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-0818-java-seisme-6-0",
+    "titre": "Indonésie : séisme de magnitude 6,0 au large de Java",
+    "portee": "international",
+    "detectee_le": "2026-12-31T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime signalée, une seule source (titre seul)",
+    "sources": [
+      "https://www.manilatimes.net/2026/12/31/world/magnitude-60-earthquake-strikes-off-indonesias-java-island/2499423"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-0818-cuba-trump-phase-1",
+    "titre": "Cuba : Trump affirme que la phase 1 des frappes « n'est pas la fin »",
+    "portee": "international",
+    "detectee_le": "2026-12-31T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite de l'alerte Cuba déjà proposée le 28/12 à 09h18, déclaration sans nouvelle frappe confirmée",
+    "sources": [
+      "https://www.usnews.com/news/world/articles/2026-12-31/analysis-trumps-cuba-strikes-open-new-chapter-with-no-clear-endgame",
+      "https://www.taipeitimes.com/News/world/archives/2026/12/31/2003870398"
+    ],
+    "plannerUrls": []
   }
 ]
