@@ -16363,5 +16363,17 @@
       "https://www.euronews.com/video/2026/12/31/mongolia-enthrones-11-year-old-boy-as-its-highest-buddhist-leader"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2026-12-31-riyad-explosion-alerte-aerienne",
+    "titre": "Arabie saoudite : explosion entendue à Riyad après une alerte de menace aérienne",
+    "portee": "international",
+    "detectee_le": "2026-12-31T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur (nuit précédente, aucune victime signalée, hors fenêtre de 3 heures)",
+    "sources": [
+      "https://radiolac.ch/actualite/international/explosion-entendue-a-riyad-apres-une-alerte-dune-menace-aerienne"
+    ],
+    "plannerUrls": []
   }
 ]
