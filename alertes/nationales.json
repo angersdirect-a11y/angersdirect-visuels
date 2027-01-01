@@ -16423,5 +16423,55 @@
       "https://www.timesofisrael.com/liveblog-december-31-2026/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-montataire-explosion-feu-de-joie",
+    "titre": "Oise : explosion à un feu de joie à Montataire, plus de 20 blessés",
+    "portee": "france",
+    "detectee_le": "2027-01-01T07:18:00+01:00",
+    "statut": "proposee",
+    "sources": [
+      "https://www.blick.ch/fr/monde/oise-un-feu-explose-six-blesses-graves-et-immeubles-endommages/w20w2xt",
+      "https://www.ici.fr/hauts-de-france/oise-60/montataire/oise-une-vingtaine-de-blesses-a-montataire-apres-l-allumage-d-un-feu-de-joie-du-nouvel-an-2664574",
+      "https://swedenherald.com/article/20-injured-in-explosion-at-new-years-bonfire-in-france-six-seriously",
+      "https://www.economiematin.fr/saint-sylvestre-2027-france-bilan-nuit-reveillon-incendies"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-saint-sylvestre-bilan-national",
+    "titre": "Nuit du Nouvel An : bilan national véhicules brûlés et interpellations",
+    "portee": "france",
+    "detectee_le": "2027-01-01T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucun bilan officiel du ministère de l'Intérieur publié à 7h18",
+    "sources": [
+      "https://www.economiematin.fr/saint-sylvestre-2027-france-bilan-nuit-reveillon-incendies"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-karachi-tirs-nouvel-an",
+    "titre": "Karachi : tirs de célébration du Nouvel An, 2 enfants tués",
+    "portee": "international",
+    "detectee_le": "2027-01-01T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : faible impact pour le public français, une seule source",
+    "sources": [
+      "https://www.humenglish.com/news/1001767/karachi-two-children-killed-24-injured-in-new-year-aerial-firing"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-inde-seismes-meghalaya-manipur",
+    "titre": "Inde : deux séismes au Meghalaya et au Manipur",
+    "portee": "international",
+    "detectee_le": "2027-01-01T07:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : aucune victime signalée, une seule source",
+    "sources": [
+      "https://newslivetv.com/hours-into-new-years-day-2027-two-early-morning-earthquakes-strike-meghalaya-and-manipur"
+    ],
+    "plannerUrls": []
   }
 ]
