@@ -16535,5 +16535,29 @@
       "https://entrevue.fr/societe/triste-bilan-du-nouvel-an-plus-de-1-100-vehicules-incendies-et-plus-de-500-interpellations-en-france/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-tempete-eric-orange-jour-an",
+    "titre": "Tempête Éric : 63 départements en vigilance orange pour le jour de l'An",
+    "portee": "france",
+    "detectee_le": "2027-01-01T10:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : vigilance orange seulement, aucune vigilance rouge, aucune victime ni bilan officiel de coupures lu ; déjà traitée localement",
+    "sources": [
+      "https://www.sudradio.fr/societe/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-lan"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-usa-droits-douane-vehicules-canadiens",
+    "titre": "États-Unis : hausse des droits de douane sur les véhicules canadiens",
+    "portee": "international",
+    "detectee_le": "2027-01-01T10:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : hors des catégories d'alerte, faible impact direct pour le public français",
+    "sources": [
+      "https://kiosknews.app/briefing/2027-01-01"
+    ],
+    "plannerUrls": []
   }
 ]
