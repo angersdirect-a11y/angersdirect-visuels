@@ -16777,5 +16777,56 @@
     "raison": "trop mineur : une seule source (titre seul), faible impact pour le public français",
     "sources": [],
     "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-tempete-eric-550000-foyers-21h",
+    "titre": "Tempête Éric : vigilance rouge Gironde et Landes maintenue, jusqu'à 550 000 foyers privés d'électricité, deux blessés en Gironde",
+    "portee": "france",
+    "detectee_le": "2027-01-01T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "déjà proposé à 12h18, en attente de Valentin ; coupures revues à la hausse mais aucun décès confirmé, pas de fait nouveau majeur depuis 20h18",
+    "sources": [
+      "https://www.ouest-france.fr/meteo/tempete/direct-tempete-eric-400-000-foyers-prives-delectricite-les-landes-et-de-la-gironde-en-vigilance-rouge-a-partir-de-18-h-21612583-3439-4c02-a407-820a53c73227",
+      "https://www.ici.fr/infos/meteo/direct-tempete-eric-la-gironde-et-les-landes-en-vigilance-rouge-des-rafales-de-vent-a-plus-de-140-km-h-suivez-la-situation-8812219",
+      "https://mesinfos.fr/tempete-eric-enedis-annonce-400-000-foyers-prives-d-electricite-346266.html"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-saint-sylvestre-bilan-officiel",
+    "titre": "Nuit du Nouvel An : 821 véhicules incendiés et 552 interpellations selon le ministère de l'Intérieur",
+    "portee": "france",
+    "detectee_le": "2027-01-01T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : bilan annuel récurrent, déjà écarté à 7h18 et 9h18",
+    "sources": [
+      "https://www.cnews.fr/france/2027-01-01/552-personnes-interpellees-821-vehicules-incendies-le-bilan-des-incidents-du",
+      "https://www.europe1.fr/societe/vehicules-incendies-tirs-de-mortiers-interpellations-le-bilan-de-la-nuit-du-nouvel-an-1267378"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-kashmir-avalanche",
+    "titre": "Inde : avalanche sur un village du Cachemire, au moins 60 à 65 morts",
+    "portee": "international",
+    "detectee_le": "2027-01-01T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour ce passage : événement du 31/12, hors fenêtre de 3 heures, bilans divergents",
+    "sources": [
+      "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-seismes-nord-est-inde-21h",
+    "titre": "Inde : nouveaux séismes au Meghalaya et au Manipur",
+    "portee": "international",
+    "detectee_le": "2027-01-01T21:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : déjà écarté à 7h18, aucune victime signalée",
+    "sources": [
+      "https://english.zeenews.com/india/article-earthquake-today-january-1-2027-meghalaya-manipur-bangladesh-myanmar-gujarat-ncs-3166397"
+    ],
+    "plannerUrls": []
   }
 ]
