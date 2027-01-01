@@ -16680,5 +16680,18 @@
       "https://www.ouest-france.fr/meteo/tempete/direct-tempete-eric-les-vents-violents-commencent-a-balayer-les-cotes-bretonnes-64-departements-en-vigilance-orange-21612583-3439-4c02-a407-820a53c73227"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-tempete-eric-1618",
+    "titre": "Tempête Éric : vigilance rouge Gironde et Landes dès 18h, aucune victime signalée",
+    "portee": "france",
+    "detectee_le": "2027-01-01T16:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "déjà proposé à 12h18, en attente de Valentin ; pas de fait nouveau majeur",
+    "sources": [
+      "https://www.cnews.fr/france/2027-01-01/tempete-eric-les-landes-et-la-gironde-basculent-en-vigilance-rouge-pluie",
+      "https://www.ici.fr/infos/meteo/direct-tempete-eric-la-gironde-et-les-landes-en-vigilance-rouge-des-rafales-de-vent-a-plus-de-140-km-h-suivez-la-situation-8812219"
+    ],
+    "plannerUrls": []
   }
 ]
