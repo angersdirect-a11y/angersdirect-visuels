@@ -16732,5 +16732,50 @@
       "https://www.ici.fr/infos/meteo/direct-tempete-eric-la-gironde-et-les-landes-en-vigilance-rouge-des-rafales-de-vent-a-plus-de-140-km-h-suivez-la-situation-8812219"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-2018-tempete-eric-suivi",
+    "titre": "Tempête Éric : vigilance rouge Gironde et Landes maintenue, coupures d'électricité",
+    "portee": "france",
+    "detectee_le": "2027-01-01T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "déjà proposé à 12h18, en attente de Valentin ; aucun décès confirmé lu, pas de fait nouveau majeur depuis 19h18",
+    "sources": [
+      "https://www.titrespresse.com/34856182603/guyonne-montjou-ollivier"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-2018-cuba-site-bombarde-ouvert",
+    "titre": "Cuba ouvre le site bombardé et reconnaît la fabrication de drones « défensifs »",
+    "portee": "international",
+    "detectee_le": "2027-01-01T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "suite de l'alerte Cuba déjà proposée le 28/12, aucune nouvelle frappe ni bilan officiel",
+    "sources": [
+      "https://www.boursorama.com/actualite-economique/actualites/cuba-ouvre-les-portes-du-site-bombarde-appel-a-l-unite-21a7674525e332866e1933b9bae8d380",
+      "https://www.24heures.ch/direct-attaque-americaine-amnesty-reclame-a-cuba-la-liberation-d-opposants-694762143118"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-2018-deces-louie-perez-los-lobos",
+    "titre": "Décès de Louie Pérez, cofondateur de Los Lobos",
+    "portee": "international",
+    "detectee_le": "2027-01-01T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : personnalité sans notoriété de premier plan en France, une seule source (titre seul)",
+    "sources": [],
+    "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-2018-deces-footballeur-arthur-sales",
+    "titre": "Décès du footballeur Arthur Sales (Mamelodi Sundowns)",
+    "portee": "international",
+    "detectee_le": "2027-01-01T20:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : une seule source (titre seul), faible impact pour le public français",
+    "sources": [],
+    "plannerUrls": []
   }
 ]
