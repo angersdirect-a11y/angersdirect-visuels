@@ -1,0 +1,24 @@
+{
+ "photo": "2027-01-01/tuffeau-photo.png",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Le tuffeau, la pierre blanche qui a bâti l'Anjou",
+ "points": [
+  {
+   "chiffre": "90 M",
+   "texte": "D'années environ : son âge. Il s'est formé dans une mer peu profonde"
+  },
+  {
+   "chiffre": "3",
+   "texte": "Variétés : le blanc des châteaux, le jaune des maisons rurales, le gris pour la chaux"
+  },
+  {
+   "chiffre": "2038",
+   "texte": "L'autorisation d'une carrière de Brézé court jusqu'à cette année-là"
+  }
+ ],
+ "encart": {
+  "label": "OÙ LE VOIR",
+  "texte": "Fontevraud, Saumur, Montsoreau, Turquant et les caves des coteaux."
+ }
+}

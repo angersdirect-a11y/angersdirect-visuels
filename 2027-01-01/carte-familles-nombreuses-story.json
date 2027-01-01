@@ -1,0 +1,24 @@
+{
+ "photo": "2027-01-01/carte-familles-nombreuses-photo.png",
+ "credit": "",
+ "rubrique": "SOCIÉTÉ",
+ "titre": "Familles nombreuses : jusqu'à 75 % de réduction en train",
+ "points": [
+  {
+   "chiffre": "3",
+   "texte": "Enfants à charge au minimum, dont un de moins de 18 ans"
+  },
+  {
+   "chiffre": "30 %",
+   "texte": "De réduction avec trois enfants mineurs, jusqu'à 75 % à partir de six"
+  },
+  {
+   "chiffre": "19 €",
+   "texte": "Pour toute la famille, pendant trois ans"
+  }
+ ],
+ "encart": {
+  "label": "SANS CONDITION DE REVENUS",
+  "texte": "La demande se fait en ligne, la carte numérique sert aussitôt."
+ }
+}
