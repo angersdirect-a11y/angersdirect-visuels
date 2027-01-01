@@ -16828,5 +16828,30 @@
       "https://english.zeenews.com/india/article-earthquake-today-january-1-2027-meghalaya-manipur-bangladesh-myanmar-gujarat-ncs-3166397"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-2218-tempete-eric-suivi",
+    "titre": "Tempête Éric : au moins trois blessés, 550 000 foyers privés d'électricité, vigilance rouge Gironde et Landes",
+    "portee": "nationale",
+    "detectee_le": "2027-01-01T22:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "Suivi déjà traité (passages précédents), aucun fait nouveau majeur : pas de décès signalé, bilan stable.",
+    "sources": [
+      "https://www.franceinfo.fr/replay-jt/france-2/20-heures/tempete-eric-au-moins-deux-blesses-et-550-000-foyers-prives-d-electricite_8352833.html",
+      "https://www.ici.fr/infos/meteo/direct-tempete-eric-la-gironde-et-les-landes-en-vigilance-rouge-des-rafales-de-vent-a-plus-de-140-km-h-suivez-la-situation-8812219"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-2218-new-york-explosion-camion",
+    "titre": "New York : explosion d'un camion dans l'East Village, cinq blessés",
+    "portee": "international",
+    "detectee_le": "2027-01-01T22:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "Fait divers local sans portée majeure pour le grand public français.",
+    "sources": [
+      "https://abc7ny.com/post/east-village-box-truck-explosion-injures-4-10th-street/20218496/"
+    ],
+    "plannerUrls": []
   }
 ]
