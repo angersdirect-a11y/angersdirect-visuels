@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/assurance-habitation-ville-angers-janvier-2027.jpg",
+ "credit": "",
+ "rubrique": "VILLE",
+ "titre": "L'assurance habitation de la Ville arrive",
+ "points": [
+  {
+   "chiffre": "10,02 €",
+   "texte": "Par mois pour un T1 en appartement"
+  },
+  {
+   "chiffre": "28,73 €",
+   "texte": "Par mois pour une maison de type T6"
+  },
+  {
+   "chiffre": "-30 %",
+   "texte": "Environ, par rapport à un contrat classique, selon la Ville"
+  }
+ ],
+ "encart": {
+  "label": "EN PRATIQUE",
+  "texte": "Locataires aux revenus modestes. Accueil en agence, aide pour résilier l'ancien contrat."
+ }
+}
