@@ -16853,5 +16853,19 @@
       "https://abc7ny.com/post/east-village-box-truck-explosion-injures-4-10th-street/20218496/"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-2318-tempete-eric-suivi",
+    "titre": "Tempête Éric : cinq blessés dont deux graves selon un décompte non officiel, 550 000 foyers privés d'électricité",
+    "portee": "france",
+    "detectee_le": "2027-01-01T23:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "Événement déjà traité (alerte proposée à 12h18, non publiable d'office). Pas de fait nouveau majeur confirmé : aucun décès, hausse du nombre de blessés relevée par une seule source.",
+    "sources": [
+      "https://www.cnews.fr/france/2027-01-01/tempete-eric-trois-blesses-dont-un-grave-dans-la-manche-et-en-gironde-550000",
+      "https://www.ici.fr/infos/meteo/direct-tempete-eric-la-gironde-et-les-landes-en-vigilance-rouge-des-rafales-de-vent-a-plus-de-140-km-h-suivez-la-situation-8812219",
+      "https://www.ouest-france.fr/meteo/tempete/direct-tempete-eric-les-vents-violents-commencent-a-balayer-les-cotes-bretonnes-64-departements-en-vigilance-orange-21612583-3439-4c02-a407-820a53c73227"
+    ],
+    "plannerUrls": []
   }
 ]
