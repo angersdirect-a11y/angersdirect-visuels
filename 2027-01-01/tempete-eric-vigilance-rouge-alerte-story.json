@@ -1,0 +1,8 @@
+{"modele": "info", "format": "story", "tag": "FRANCE",
+ "titre": "Tempête Éric : la Gironde et les Landes en vigilance rouge",
+ "blocs": [
+  {"label": "QUOI", "texte": "Vigilance rouge pluie-inondation, le niveau le plus élevé, annonce Météo-France"},
+  {"label": "OÙ", "texte": "Gironde et Landes. 66 autres départements sont en vigilance orange"},
+  {"label": "QUAND", "texte": "Bulletin de Météo-France de 11h30, ce vendredi 1er janvier"},
+  {"label": "ET APRÈS", "texte": "Des rafales jusqu'à 130 km/h attendues entre la Bretagne et le Cotentin"}
+ ]}
