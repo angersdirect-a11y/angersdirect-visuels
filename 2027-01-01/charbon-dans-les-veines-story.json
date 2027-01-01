@@ -1,0 +1,24 @@
+{
+ "photo": "outils/sel/charbon-dans-les-veines.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Du charbon dans les veines au Grand-Théâtre",
+ "points": [
+  {
+   "chiffre": "20h",
+   "texte": "Vendredi 8 janvier, place du Ralliement, durée 1h30"
+  },
+  {
+   "chiffre": "1958",
+   "texte": "Une cité minière du Nord vibre pour la Coupe du monde"
+  },
+  {
+   "chiffre": "5",
+   "texte": "Molières en 2025, dont celui du théâtre privé"
+  }
+ ],
+ "encart": {
+  "label": "PRESQUE COMPLET",
+  "texte": "Dernières places en 1re catégorie, de 37 à 45 €, sur theatres.angers.fr"
+ }
+}
