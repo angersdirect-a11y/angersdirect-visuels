@@ -16719,5 +16719,18 @@
       "https://www.ici.fr/infos/meteo/direct-tempete-eric-la-gironde-et-les-landes-en-vigilance-rouge-des-rafales-de-vent-a-plus-de-140-km-h-suivez-la-situation-8812219"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "tempete-eric-2027-01-01-19h18",
+    "titre": "Tempête Éric : vigilance rouge Gironde et Landes en cours, 400 000 foyers privés d'électricité",
+    "portee": "france",
+    "detectee_le": "2027-01-01T19:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "déjà proposé à 12h18, en attente de Valentin ; aucun décès confirmé lu, pas de fait nouveau majeur depuis 18h18",
+    "sources": [
+      "https://cnews.fr/france/2027-01-01/tempete-eric-laurent-nunez-appelle-la-plus-grande-vigilance-aucune-victime",
+      "https://www.ici.fr/infos/meteo/direct-tempete-eric-la-gironde-et-les-landes-en-vigilance-rouge-des-rafales-de-vent-a-plus-de-140-km-h-suivez-la-situation-8812219"
+    ],
+    "plannerUrls": []
   }
 ]
