@@ -16498,5 +16498,42 @@
       "https://www.ouest-france.fr/hauts-de-france/montataire-60160/au-moins-20-blesses-dont-six-graves-dans-loise-apres-lallumage-dun-feu-de-joie-a-montataire-516d1ed6-0585-11f2-9efb-48a3d252f214"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "ukraine-treve-violation-6-morts-2027-01-01",
+    "titre": "Ukraine : Kiev accuse la Russie d'avoir tué six personnes malgré la trêve",
+    "portee": "international",
+    "detectee_le": "2027-01-01T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : accusation d'une seule partie dans une guerre en cours, bilan non confirmé",
+    "sources": [
+      "https://english.alarabiya.net/News/world/2027/01/01/russia-kills-six-in-violation-of-ceasefire-ukraine-says"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "pakistan-balouchistan-18-soldats-2027-01-01",
+    "titre": "Pakistan : 18 soldats tués dans une attaque au Baloutchistan",
+    "portee": "international",
+    "detectee_le": "2027-01-01T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : suite d'une insurrection en cours, faible impact pour le public français, une seule source",
+    "sources": [
+      "https://english.alarabiya.net/News/world/2027/01/01/militant-attack-kills-18-pakistani-soldiers-in-balochistan"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "saint-sylvestre-bilan-national-2027-01-01",
+    "titre": "Nuit du Nouvel An : bilan national véhicules brûlés et interpellations",
+    "portee": "france",
+    "detectee_le": "2027-01-01T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : bilan annuel récurrent, chiffres divergents selon les titres (800 / 1 100 véhicules), pas de bilan officiel lu",
+    "sources": [
+      "https://www.epochtimes.fr/nuit-de-la-saint%E2%80%91sylvestre-plus-de-800-voitures-brulees-malgre-90-000-forces-de-lordre-deployees-3142884.html",
+      "https://entrevue.fr/societe/triste-bilan-du-nouvel-an-plus-de-1-100-vehicules-incendies-et-plus-de-500-interpellations-en-france/"
+    ],
+    "plannerUrls": []
   }
 ]
