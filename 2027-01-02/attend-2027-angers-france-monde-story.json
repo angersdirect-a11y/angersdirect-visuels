@@ -1,0 +1,13 @@
+{
+ "photo": "2027-01-02/attend-2027-angers-france-monde-photo-story.jpg",
+ "credit": "",
+ "logo": "bas",
+ "rubrique": "ACTU",
+ "titre": "Ce qui nous attend en 2027",
+ "points": [
+  {"chiffre": "11 AVRIL", "texte": "Présidentielle, premier tour. Le second a lieu le 25"},
+  {"chiffre": "8 JUIL.", "texte": "Arrivée du Tour de France à Angers"},
+  {"chiffre": "2 AOÛT", "texte": "Éclipse : 57 % du Soleil caché à Angers"}
+ ],
+ "encart": {"label": "ET AUSSI", "texte": "Impôts, trains, élections dans le monde : tout est dans l'article."}
+}
