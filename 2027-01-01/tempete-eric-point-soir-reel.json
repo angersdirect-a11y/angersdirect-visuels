@@ -1,0 +1,61 @@
+{
+ "duree_scene": 3.6,
+ "musique": false,
+ "duree_couverture": 1.5,
+ "couverture": {
+  "type": "photo",
+  "photo": "2027-01-01/tempete-eric-point-soir-photo.jpg",
+  "rubrique": "ACTU",
+  "titre": "Tempête Éric : [le point] ce soir",
+  "sous_titre": "En Maine-et-Loire, vendredi 1er janvier",
+  "mode": "haut"
+ },
+ "scenes": [
+  {
+   "type": "texte",
+   "rubrique": "ACTU",
+   "chiffre": "6 000",
+   "titre": "Foyers [sans électricité] en Maine-et-Loire",
+   "lignes": [
+    "Environ, selon Enedis à 18h30.",
+    "Ils étaient 6 500 à 15h."
+   ]
+  },
+  {
+   "type": "photo",
+   "photo": "2027-01-01/tempete-eric-point-soir-photo-vent.jpg",
+   "cadrage": "50% 50%",
+   "rubrique": "ACTU",
+   "titre": "La vigilance orange est [levée]",
+   "sous_titre": "Le vent a faibli dans l'après-midi"
+  },
+  {
+   "type": "texte",
+   "rubrique": "ACTU",
+   "chiffre": "Samedi",
+   "titre": "Reprise [progressive] des TER",
+   "lignes": [
+    "Prévue dans la matinée.",
+    "Vérifiez votre train avant de partir."
+   ]
+  },
+  {
+   "type": "photo",
+   "photo": "2027-01-01/tempete-eric-point-soir-photo.jpg",
+   "rubrique": "ACTU",
+   "titre": "Câble au sol : [n'y touchez pas]",
+   "sous_titre": "Danger sur la route : appelez le 18 ou le 112",
+   "mode": "haut"
+  },
+  {
+   "type": "texte",
+   "rubrique": "ACTU",
+   "chiffre": "550 000",
+   "titre": "Foyers coupés [dans toute la France]",
+   "lignes": [
+    "Chiffre d'Enedis à 19h.",
+    "Gironde et Landes : vigilance rouge."
+   ]
+  }
+ ]
+}

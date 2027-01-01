@@ -1,0 +1,24 @@
+{
+ "photo": "2027-01-01/tempete-eric-point-soir-photo.jpg",
+ "credit": "",
+ "rubrique": "ACTU",
+ "titre": "Tempête Éric : le point ce soir en Maine-et-Loire",
+ "points": [
+  {
+   "chiffre": "18h30",
+   "texte": "Environ 6 000 foyers sans électricité selon Enedis, contre 6 500 à 15h"
+  },
+  {
+   "chiffre": "Levée",
+   "texte": "La vigilance orange vent est terminée dans le département"
+  },
+  {
+   "chiffre": "Samedi",
+   "texte": "Reprise progressive des TER prévue le matin. Aucun n'a roulé ce vendredi"
+  }
+ ],
+ "encart": {
+  "label": "ATTENTION",
+  "texte": "Ne touchez jamais un câble électrique tombé au sol."
+ }
+}
