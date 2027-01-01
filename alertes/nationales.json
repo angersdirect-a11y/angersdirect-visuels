@@ -16693,5 +16693,18 @@
       "https://www.ici.fr/infos/meteo/direct-tempete-eric-la-gironde-et-les-landes-en-vigilance-rouge-des-rafales-de-vent-a-plus-de-140-km-h-suivez-la-situation-8812219"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-1718-tempete-eric-400000-foyers",
+    "titre": "Tempête Éric : 400 000 foyers privés d'électricité, un homme gravement blessé dans la Manche",
+    "portee": "france",
+    "detectee_le": "2027-01-01T17:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "déjà proposé à 12h18 (vigilance rouge Gironde et Landes), en attente de Valentin ; coupures revues à la hausse selon Enedis mais aucun décès, pas de fait nouveau majeur ; à reprendre lors de la revérification si Valentin valide",
+    "sources": [
+      "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html",
+      "https://www.ici.fr/infos/meteo/direct-tempete-eric-la-gironde-et-les-landes-en-vigilance-rouge-des-rafales-de-vent-a-plus-de-140-km-h-suivez-la-situation-8812219"
+    ],
+    "plannerUrls": []
   }
 ]
