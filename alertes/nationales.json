@@ -16559,5 +16559,40 @@
       "https://kiosknews.app/briefing/2027-01-01"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-1118-tempete-eric-68-departements",
+    "titre": "Tempête Éric : 68 départements en vigilance orange, rafales à plus de 130 km/h, trains arrêtés en Bretagne et Normandie",
+    "portee": "france",
+    "detectee_le": "2027-01-01T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur : toujours vigilance orange seulement, aucune vigilance rouge, aucune victime ni bilan officiel de coupures ; pas de fait nouveau majeur depuis 10h18 ; déjà traitée localement",
+    "sources": [
+      "https://actu.orange.fr/france/la-tempete-eric-balaye-la-france-appel-a-la-vigilance-CNT000002uk8dW.html",
+      "https://www.ouest-france.fr/meteo/tempete/direct-tempete-eric-les-vents-violents-commencent-a-balayer-les-cotes-bretonnes-64-departements-en-vigilance-orange-21612583-3439-4c02-a407-820a53c73227"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2027-01-01-1118-montataire-bilan-inchange",
+    "titre": "Montataire : bilan inchangé (une vingtaine de blessés dont 6 graves)",
+    "portee": "france",
+    "detectee_le": "2027-01-01T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "déjà proposé à 7h18, toujours en attente de Valentin ; pas de fait nouveau majeur",
+    "sources": [
+      "https://www.ici.fr/hauts-de-france/oise-60/montataire/oise-une-vingtaine-de-blesses-a-montataire-apres-l-allumage-d-un-feu-de-joie-du-nouvel-an-2664574"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "note-metricool-limite-compte-2026-12-31",
+    "titre": "Note interne : publications Metricool du 31/12/2026 toutes en ERROR (limite du compte Metricool atteinte)",
+    "portee": "france",
+    "detectee_le": "2027-01-01T11:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "pas une alerte : Valentin a reçu une notification sur ce problème de compte lors du passage de 11h18 ; inutile de le renotifier",
+    "sources": [],
+    "plannerUrls": []
   }
 ]
