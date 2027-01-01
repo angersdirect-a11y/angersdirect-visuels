@@ -1,0 +1,25 @@
+{
+ "photo": "2027-01-01/billets-euros-photo.jpg",
+ "credit": "",
+ "rubrique": "ÉCONOMIE",
+ "titre": "Nouveaux billets : des oiseaux remplacent les ponts",
+ "logo": "bas",
+ "points": [
+  {
+   "chiffre": "10 €",
+   "texte": "Un martin-pêcheur, près d'une cascade"
+  },
+  {
+   "chiffre": "50 €",
+   "texte": "Une cigogne blanche, au-dessus d'une rivière"
+  },
+  {
+   "chiffre": "2030",
+   "texte": "La BCE espère les mettre en circulation dès cette année-là"
+  }
+ ],
+ "encart": {
+  "label": "VOS BILLETS ACTUELS",
+  "texte": "Ils restent valables : rien à échanger."
+ }
+}
