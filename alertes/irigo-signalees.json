@@ -5,6 +5,11 @@
    "url": "https://www.irigo.fr/se-deplacer/perturbations/alerte-inondations-reseau-irigo-perturbe",
    "titre": "Alerte inondations - Réseau irigo perturbé",
    "signale_le": "2027-01-02T06:40:00+01:00"
+  },
+  {
+   "url": "https://www.irigo.fr/actualites/reseau/inondations-reseau-irigo-perturbe",
+   "titre": "Inondations - Réseau irigo perturbé (même sujet que l'alerte inondations signalée le 02/01 à 6h40 ; ancienne adresse du site)",
+   "signale_le": "2027-01-02T09:30:00+01:00"
   }
  ]
 }
