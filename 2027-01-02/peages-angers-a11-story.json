@@ -1,0 +1,13 @@
+{
+ "photo": "2027-01-02/peages-photo-story.png",
+ "credit": "",
+ "logo": "bas",
+ "rubrique": "ÉCONOMIE",
+ "titre": "Péages à Angers : ce qui change au 1er février",
+ "points": [
+  {"chiffre": "32,90 €", "texte": "Paris-Angers aujourd'hui, par l'A11"},
+  {"chiffre": "33,90 €", "texte": "Environ, avec la limite fixée par l'État"},
+  {"chiffre": "42,60 €", "texte": "Environ, avec la hausse demandée par Vinci"}
+ ],
+ "encart": {"label": "QUI DÉCIDE ?", "texte": "L'État valide les tarifs. Vinci dit qu'il appliquera sa décision."}
+}

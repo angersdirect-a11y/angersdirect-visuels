@@ -544,5 +544,10 @@
   "licence": "Licence Pexels (libre, sans crédit obligatoire)",
   "title": "Micro sur pied, lumières floues",
   "usage": "2027-01-02/clement-viktorovitch-arena-loire-trelaze-9-janvier"
+ },
+ "peages-2027-01-02": {
+  "auteur": "Matthieu Gouin",
+  "source": "https://unsplash.com/photos/1jtExSGqIOE",
+  "licence": "Unsplash"
  }
 }
