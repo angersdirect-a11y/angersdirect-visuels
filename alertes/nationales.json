@@ -16966,5 +16966,19 @@
       "https://www.franceinfo.fr/faits-divers/un-sapeur-pompier-professionnel-est-mort-en-meurthe-et-moselle-lors-d-une-intervention-sur-un-incendie-a-longwy_8353391.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2027-01-02-1218-veille",
+    "titre": "Iran : mort du guide suprême toujours non confirmée officiellement ; pas d'autre événement majeur",
+    "portee": "international",
+    "detectee_le": "2027-01-02T12:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "Iran : suite de l'alerte de 7h18 (story publiée). Mort de Mojtaba Khamenei toujours non confirmée (évaluation israélienne rapportée, estimation de Trump), aucun bilan officiel, pas de cessez-le-feu : pas de fait nouveau majeur. France : aucun événement national majeur repéré (tempête Éric déjà écartée, vigilance rouge levée). Aucun autre événement international majeur.",
+    "sources": [
+      "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+      "https://gulfnews.com/world/mena/israel-tells-us-it-believes-iranian-leader-mojtaba-khamenei-killed-in-airstrike-report-1.500803083",
+      "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+    ],
+    "plannerUrls": []
   }
 ]
