@@ -16922,5 +16922,19 @@
       "https://lecourrier.vn/seisme-au-mexique-deux-deces-et-des-maisons-detruites-pres-de-lepicentre/1308622.html"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2027-01-02-0918-iran-suivi",
+    "titre": "Iran : frappes et ripostes se poursuivent, sort du guide suprême toujours non confirmé",
+    "portee": "international",
+    "detectee_le": "2027-01-02T09:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "Suite de l'alerte de 7h18 (story publiée). Aucune confirmation officielle de la mort de Mojtaba Khamenei, aucun bilan officiel, pas de cessez-le-feu : pas de fait nouveau majeur. Tempête Éric : rien de nouveau confirmé. Aucun autre événement national ou international majeur repéré.",
+    "sources": [
+      "https://www.timesofisrael.com/liveblog-january-2-2027/",
+      "https://www.presse-evasion.fr/article/revue-presse-02-01-2027",
+      "https://www.cnews.fr/monde/2027-01-02/guerre-au-moyen-orient-au-moins-27-provinces-iraniennes-visees-par-les-frappes"
+    ],
+    "plannerUrls": []
   }
 ]
