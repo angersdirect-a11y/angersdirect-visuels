@@ -16867,5 +16867,22 @@
       "https://www.ouest-france.fr/meteo/tempete/direct-tempete-eric-les-vents-violents-commencent-a-balayer-les-cotes-bretonnes-64-departements-en-vigilance-orange-21612583-3439-4c02-a407-820a53c73227"
     ],
     "plannerUrls": []
+  },
+  {
+    "id": "2027-01-02-0718-iran-frappes-etats-unis-israel",
+    "titre": "Iran : les États-Unis et Israël lancent de nouvelles frappes",
+    "portee": "international",
+    "detectee_le": "2027-01-02T07:18:00+01:00",
+    "statut": "story_publiee",
+    "raison": "Escalade majeure : reprise des frappes conjointes américano-israéliennes sur l'Iran dans la nuit du 1er au 2 janvier (Téhéran, Machhad), confirmée par les armées américaine (CENTCOM) et israélienne ; Trump dit avoir visé le guide suprême sans savoir s'il est mort ; Téhéran promet une riposte. Story publiée à 7h25 sur Facebook et Instagram (PUBLISHED). Posts Facebook et Instagram en attente de validation.",
+    "sources": [
+      "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-les-etats-unis-et-israel-frappent-liran-qui-riposte-le-point-sur-la-nuit-41324512-0636-11f2-8d15-f9bf5d599aa3",
+      "https://abcnews.com/Politics/iran-strikes-including-us-mother-bombs-1-bombers/story?id=139305779",
+      "https://gulfnews.com/world/mena/khameneis-fate-unknown-as-us-israel-target-irans-top-leadership-1.500802919",
+      "https://www.timesofisrael.com/liveblog-january-2-2027/"
+    ],
+    "plannerUrls": [
+      "https://app.metricool.com/planner/calendar?blogId=7574505&openWithPostUuid=6837593897962260818"
+    ]
   }
 ]
