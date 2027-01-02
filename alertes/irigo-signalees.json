@@ -1,0 +1,10 @@
+{
+ "description": "Perturbations Irigo repérées par la veille automatique mais dont la page était illisible : signalées une seule fois à Valentin pour traitement manuel.",
+ "signalees": [
+  {
+   "url": "https://www.irigo.fr/se-deplacer/perturbations/alerte-inondations-reseau-irigo-perturbe",
+   "titre": "Alerte inondations - Réseau irigo perturbé",
+   "signale_le": "2027-01-02T06:40:00+01:00"
+  }
+ ]
+}
