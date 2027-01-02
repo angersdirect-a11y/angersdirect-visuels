@@ -16884,5 +16884,43 @@
     "plannerUrls": [
       "https://app.metricool.com/planner/calendar?blogId=7574505&openWithPostUuid=6837593897962260818"
     ]
+  },
+  {
+    "id": "2027-01-02-0818-tempete-eric-suivi",
+    "titre": "Tempête Éric : Gironde et Landes toujours en vigilance rouge pluie-inondation, communes inondées",
+    "portee": "france",
+    "detectee_le": "2027-01-02T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "Événement déjà traité (proposé le 01/01 à 12h18, non publiable d'office). Vigilance rouge maintenue ce samedi matin, communes inondées dans les Landes et environ 300 évacuations en Gironde selon un seul média lu ; aucun décès signalé : pas de fait nouveau majeur confirmé.",
+    "sources": [
+      "https://www.jeanmarcmorandini.com/article-661587-urgent-tempete-eric-les-landes-et-la-gironde-maintenues-en-vigilance-rouge-ce-samedi-matin-12-autres-departements-toujours-en-vigilance-orange.html",
+      "https://www.ici.fr/infos/meteo/tempete-eric-plusieurs-communes-inondees-dans-les-landes-300-personnes-evacuees-en-gironde-9494263"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2027-01-02-0818-iran-suivi",
+    "titre": "Iran : riposte iranienne vers Israël et des pays du Golfe, sort du guide suprême incertain",
+    "portee": "international",
+    "detectee_le": "2027-01-02T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "Suite de l'alerte de 7h18 (story publiée). Sort de Mojtaba Khamenei non confirmé, pas de bilan officiel : pas de fait nouveau majeur justifiant une mise à jour.",
+    "sources": [
+      "https://gulfnews.com/world/mena/khameneis-fate-unknown-as-us-israel-target-irans-top-leadership-1.500802919",
+      "https://www.presse-evasion.fr/article/revue-presse-02-01-2027"
+    ],
+    "plannerUrls": []
+  },
+  {
+    "id": "2027-01-02-0818-mexique-seisme",
+    "titre": "Mexique : séisme, deux morts près de l'épicentre",
+    "portee": "international",
+    "detectee_le": "2027-01-02T08:18:00+01:00",
+    "statut": "ignoree",
+    "raison": "trop mineur pour une alerte nationale ; une seule source lue",
+    "sources": [
+      "https://lecourrier.vn/seisme-au-mexique-deux-deces-et-des-maisons-detruites-pres-de-lepicentre/1308622.html"
+    ],
+    "plannerUrls": []
   }
 ]
