@@ -1,0 +1,13 @@
+{
+ "photo": "2027-01-02/rsa-photo-story.png",
+ "credit": "",
+ "logo": "bas",
+ "rubrique": "VIE PRATIQUE",
+ "titre": "RSA : vous déménagez ? Une seule démarche",
+ "points": [
+  {"chiffre": "1 fois", "texte": "L'adresse se déclare à la Caf ou à la MSA, et c'est tout"},
+  {"chiffre": "Auto", "texte": "France Travail met votre dossier à jour"},
+  {"chiffre": "2029", "texte": "Pas d'actualisation mensuelle jusque-là, sans allocation de France Travail"}
+ ],
+ "encart": {"label": "CE QUI NE CHANGE PAS", "texte": "L'inscription à France Travail reste obligatoire."}
+}

@@ -1,0 +1,11 @@
+{
+ "type": "jdm_story",
+ "journee": "15e journée",
+ "dom": {"nom": "Toulouse FC", "logo": "toulouse-fc"},
+ "ext": {"nom": "Angers SCO", "logo": "angers-sco"},
+ "date": "SAMEDI 2 JANVIER",
+ "heure": "21 H 00",
+ "stade": "Stadium de Toulouse",
+ "diffusion": "",
+ "live": false
+}
