@@ -19,7 +19,7 @@ ESSENTIEL = [
     ("Société", VIOLET[0], "Un chat tatoué « VA » dans l’oreille ? Il n’est pas perdu",
      "VA, pour Ville d’Angers : ces chats sans maître sont stérilisés et suivis par des bénévoles.",
      NP+B+"1e7b9153-24fa-4bd9-bce0-61c86ff6fbf6.webp?w=112&h=84&x=50&y=50", SITE+"/societe/angers-chats-libres-casclaa-sterilisation-chats-errants"),
-    ("Sport", VERT[0], "Le SCO reprend ce soir à Toulouse, avec Belkhdim le marathonien",
+    ("Sport", "#16834A", "Le SCO reprend ce soir à Toulouse, avec Belkhdim le marathonien",
      "Coup d’envoi à 21h. Le milieu angevin a déjà couru 165&nbsp;km en quatorze journées, troisième total de Ligue&nbsp;1.",
      NP+B+"7f62564e-5fac-4a75-b19a-d7116d32c0a4.webp?w=112&h=84&x=10&y=14", SITE+"/sport/angers-sco-yassin-belkhdim-troisieme-distance-parcourue-ligue-1"),
 ]
