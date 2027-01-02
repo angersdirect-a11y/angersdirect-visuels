@@ -37,5 +37,5 @@ SORTIR = [("3","JANV.",NP+B+"37cb44e7-cba6-4b71-b872-7c50774dd408.webp?w=512&h=2
           ("10","JANV.","sortir-improfolies.jpg","Théâtre d’impro aux P’tites Folies","Dimanche à 17h · participation libre",
            SITE+"/evenements/improfolies-impro-explo-ptites-folies-angers-10-janvier-2027")]
 METEO = "📅&nbsp; Semaine du 27 décembre au 2 janvier"
-DATE_TXT, EDITION = "Samedi 2 janvier 2027", "Édition n°&nbsp;6"
+DATE_TXT, EDITION = "Samedi 2 janvier 2027", "Édition n°&nbsp;7"
 PREHEADER = "Téléphone au volant, timbres, loyers : ce qui change à Angers. Et toutes les dates à retenir pour 2027."
