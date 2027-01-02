@@ -1,0 +1,8 @@
+{"duree_scene": 3.8, "musique": false, "duree_couverture": 3.2,
+ "couverture": {"type": "texte", "tag": "INTERNATIONAL", "titre": "L'ambassade américaine à [Bagdad] attaquée par des drones", "lignes": ["En Irak, ce samedi 2 janvier au matin"]},
+ "scenes": [
+  {"type": "texte", "tag": "BAGDAD", "chiffre": "5", "titre": "Attaques de drones [dans la matinée]", "lignes": ["Le décompte est donné par les forces armées irakiennes."]},
+  {"type": "texte", "tag": "BILAN", "titre": "Ni victimes ni dégâts [annoncés] à l'ambassade de Bagdad", "lignes": ["Situation connue ce samedi à midi.", "L'attaque n'est pas revendiquée."]},
+  {"type": "texte", "tag": "ARABIE SAOUDITE", "titre": "L'ambassade américaine à [Riyad] touchée elle aussi", "lignes": ["Des drones l'ont frappée, et un incendie s'est déclaré."]},
+  {"type": "texte", "tag": "LE CONTEXTE", "titre": "Nouvelles frappes [sur l'Iran] dans la nuit", "lignes": ["Les États-Unis et Israël ont relancé leurs bombardements.", "L'Iran riposte dans la région."]}
+ ]}
