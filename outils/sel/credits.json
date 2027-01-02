@@ -537,5 +537,12 @@
  "tempete-eric-point-soir-photo-vent": {
   "source": "Khamkéo / Unsplash, https://unsplash.com/photos/WtwSsqwYlA0 (illustration, pas en Anjou)",
   "licence": "Unsplash License"
+ },
+ "micro-pied-scene-bokeh": {
+  "source": "pexels",
+  "page": "https://www.pexels.com/photo/64057/",
+  "licence": "Licence Pexels (libre, sans crédit obligatoire)",
+  "title": "Micro sur pied, lumières floues",
+  "usage": "2027-01-02/clement-viktorovitch-arena-loire-trelaze-9-janvier"
  }
 }

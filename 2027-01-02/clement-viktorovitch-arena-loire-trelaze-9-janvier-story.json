@@ -1,0 +1,28 @@
+{
+ "photo": "outils/sel/micro-pied-scene-bokeh.jpg",
+ "credit": "",
+ "rubrique": "CULTURE",
+ "titre": "Clément Viktorovitch à l'Arena Loire",
+ "points": [
+  {
+   "chiffre": "20h",
+   "texte": "Samedi 9 janvier, ouverture des portes à 19h"
+  },
+  {
+   "chiffre": "1h30",
+   "texte": "« L'art de ne pas dire », un seul en scène"
+  },
+  {
+   "chiffre": "14 ans",
+   "texte": "L'âge conseillé pour ce spectacle"
+  },
+  {
+   "chiffre": "26 €",
+   "texte": "Le premier prix, jusqu'à 65 € en parterre"
+  }
+ ],
+ "encart": {
+  "label": "EN PRATIQUE",
+  "texte": "Arena Loire, à Trélazé. Places assises et numérotées."
+ }
+}
